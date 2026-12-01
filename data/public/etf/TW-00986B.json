@@ -55,23 +55,23 @@
   ],
   "metrics": {
     "alpha": {
-      "value": 0.2931,
+      "value": -1.3133,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": 0.4581,
+      "value": -1.0906,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 8.2115,
+      "value": 8.3513,
       "unit": "percent"
     },
     "beta": {
-      "value": 0.011,
+      "value": 0.01,
       "unit": "ratio"
     },
     "data_years": {
-      "value": 1.0357,
+      "value": 1.0437,
       "unit": "years"
     },
     "max_drawdown": {
@@ -79,22 +79,22 @@
       "unit": "percent"
     },
     "sharpe_ratio": {
-      "value": -0.1269,
+      "value": -0.3102,
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": 0.4581,
+      "value": -1.0906,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 34.6906,
+      "value": 34.9743,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
-    "date": "2026-11-27",
-    "value": 9.73,
+    "date": "2026-12-01",
+    "value": 9.58,
     "currency": "TWD"
   },
   "trend": [
@@ -1141,21 +1141,29 @@
     {
       "date": "2026-11-27",
       "value": 100.34
+    },
+    {
+      "date": "2026-11-30",
+      "value": 100.34
+    },
+    {
+      "date": "2026-12-01",
+      "value": 98.79
     }
   ],
   "price_history": {
     "first_date": "2025-11-03",
-    "last_date": "2026-11-27",
-    "observations": 261,
+    "last_date": "2026-12-01",
+    "observations": 263,
     "one_year_eligible": true,
     "status": "complete_1y"
   },
   "liquidity": {
-    "as_of": "2026-11-27",
-    "latest_volume": 1000.0,
-    "average_volume_20d": 16050.0,
-    "average_dollar_volume_20d": 156003.5002,
-    "relative_volume_20d": 0.0623,
+    "as_of": "2026-12-01",
+    "latest_volume": 132022.0,
+    "average_volume_20d": 21901.1,
+    "average_dollar_volume_20d": 212049.5376,
+    "relative_volume_20d": 6.0281,
     "currency": "TWD",
     "volume_unit": "shares",
     "observation_count": 20

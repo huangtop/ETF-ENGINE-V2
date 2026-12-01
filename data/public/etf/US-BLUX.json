@@ -55,23 +55,23 @@
   ],
   "metrics": {
     "alpha": {
-      "value": 2.7294,
+      "value": 2.812,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": 10.6445,
+      "value": 10.8285,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 15.4413,
+      "value": 15.4462,
       "unit": "percent"
     },
     "beta": {
-      "value": 0.9692,
+      "value": 0.9693,
       "unit": "ratio"
     },
     "data_years": {
-      "value": 1.4325,
+      "value": 1.4365,
       "unit": "years"
     },
     "max_drawdown": {
@@ -79,22 +79,22 @@
       "unit": "percent"
     },
     "sharpe_ratio": {
-      "value": 0.5922,
+      "value": 0.6039,
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": 10.6445,
+      "value": 10.8285,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 5.2268,
+      "value": 5.2251,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
-    "date": "2026-11-27",
-    "value": 30.662,
+    "date": "2026-11-30",
+    "value": 30.838,
     "currency": "USD"
   },
   "trend": [
@@ -1541,21 +1541,25 @@
     {
       "date": "2026-11-27",
       "value": 121.75
+    },
+    {
+      "date": "2026-11-30",
+      "value": 122.45
     }
   ],
   "price_history": {
     "first_date": "2025-06-24",
-    "last_date": "2026-11-27",
-    "observations": 361,
+    "last_date": "2026-11-30",
+    "observations": 362,
     "one_year_eligible": true,
     "status": "complete_1y"
   },
   "liquidity": {
-    "as_of": "2026-11-27",
-    "latest_volume": 8200.0,
-    "average_volume_20d": 54030.0,
-    "average_dollar_volume_20d": 1670435.0883,
-    "relative_volume_20d": 0.1518,
+    "as_of": "2026-11-30",
+    "latest_volume": 53000.0,
+    "average_volume_20d": 52990.0,
+    "average_dollar_volume_20d": 1635961.3753,
+    "relative_volume_20d": 1.0002,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
