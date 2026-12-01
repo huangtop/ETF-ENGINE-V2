@@ -71,23 +71,23 @@
   ],
   "metrics": {
     "alpha": {
-      "value": 20.3994,
+      "value": 20.043,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": 23.0316,
+      "value": 24.0356,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 39.8653,
+      "value": 39.8586,
       "unit": "percent"
     },
     "beta": {
-      "value": 0.9254,
+      "value": 0.9224,
       "unit": "ratio"
     },
     "data_years": {
-      "value": 3.0159,
+      "value": 3.0198,
       "unit": "years"
     },
     "max_drawdown": {
@@ -95,29 +95,25 @@
       "unit": "percent"
     },
     "sharpe_ratio": {
-      "value": 0.5401,
+      "value": 0.5654,
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": 23.0316,
+      "value": 24.0356,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 37.3864,
+      "value": 37.3927,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
-    "date": "2026-11-30",
-    "value": 41.72,
+    "date": "2026-12-01",
+    "value": 41.8,
     "currency": "USD"
   },
   "trend": [
-    {
-      "date": "2023-11-24",
-      "value": 100.0
-    },
     {
       "date": "2023-11-27",
       "value": 100.0
@@ -3137,21 +3133,25 @@
     {
       "date": "2026-11-30",
       "value": 136.61
+    },
+    {
+      "date": "2026-12-01",
+      "value": 136.87
     }
   ],
   "price_history": {
     "first_date": "2023-07-24",
-    "last_date": "2026-11-30",
-    "observations": 843,
+    "last_date": "2026-12-01",
+    "observations": 844,
     "one_year_eligible": true,
     "status": "complete_1y"
   },
   "liquidity": {
-    "as_of": "2026-11-30",
-    "latest_volume": 398300.0,
-    "average_volume_20d": 340925.0,
-    "average_dollar_volume_20d": 14105243.468,
-    "relative_volume_20d": 1.1683,
+    "as_of": "2026-12-01",
+    "latest_volume": 338023.0,
+    "average_volume_20d": 332631.15,
+    "average_dollar_volume_20d": 13727066.7943,
+    "relative_volume_20d": 1.0162,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20

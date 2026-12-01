@@ -59,23 +59,23 @@
   ],
   "metrics": {
     "alpha": {
-      "value": 2.4749,
+      "value": 2.1588,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": 2.4605,
+      "value": 2.1218,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 0.6499,
+      "value": 0.7234,
       "unit": "percent"
     },
     "beta": {
-      "value": -0.0036,
+      "value": -0.0047,
       "unit": "ratio"
     },
     "data_years": {
-      "value": 3.0159,
+      "value": 3.0198,
       "unit": "years"
     },
     "max_drawdown": {
@@ -83,29 +83,25 @@
       "unit": "percent"
     },
     "sharpe_ratio": {
-      "value": 1.4781,
+      "value": 0.8595,
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": 2.4605,
+      "value": 2.1218,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 15.0708,
+      "value": 15.1037,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
-    "date": "2026-11-30",
-    "value": 100.71,
+    "date": "2026-12-01",
+    "value": 100.4,
     "currency": "USD"
   },
   "trend": [
-    {
-      "date": "2023-11-24",
-      "value": 100.0
-    },
     {
       "date": "2023-11-27",
       "value": 100.0
@@ -3125,21 +3121,25 @@
     {
       "date": "2026-11-30",
       "value": 112.62
+    },
+    {
+      "date": "2026-12-01",
+      "value": 112.28
     }
   ],
   "price_history": {
     "first_date": "2023-07-17",
-    "last_date": "2026-11-30",
-    "observations": 848,
+    "last_date": "2026-12-01",
+    "observations": 849,
     "one_year_eligible": true,
     "status": "complete_1y"
   },
   "liquidity": {
-    "as_of": "2026-11-30",
-    "latest_volume": 38320200.0,
-    "average_volume_20d": 28105380.0,
-    "average_dollar_volume_20d": 2826482099.4268,
-    "relative_volume_20d": 1.3634,
+    "as_of": "2026-12-01",
+    "latest_volume": 45410670.0,
+    "average_volume_20d": 28467278.5,
+    "average_dollar_volume_20d": 2862759452.6589,
+    "relative_volume_20d": 1.5952,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
