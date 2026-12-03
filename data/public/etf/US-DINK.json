@@ -60,32 +60,36 @@
   "metrics": {},
   "bootstrap_status": "ready",
   "latest_price": {
-    "date": "2026-12-01",
-    "value": 25.08,
+    "date": "2026-12-02",
+    "value": 25.01,
     "currency": "USD"
   },
   "trend": [
     {
       "date": "2026-12-01",
       "value": 100.0
+    },
+    {
+      "date": "2026-12-02",
+      "value": 99.72
     }
   ],
   "price_history": {
     "first_date": "2026-12-01",
-    "last_date": "2026-12-01",
-    "observations": 1,
+    "last_date": "2026-12-02",
+    "observations": 2,
     "one_year_eligible": false,
     "status": "insufficient_history"
   },
   "liquidity": {
-    "as_of": "2026-12-01",
-    "latest_volume": 400.0,
-    "average_volume_20d": 400.0,
-    "average_dollar_volume_20d": 10032.0,
-    "relative_volume_20d": 1.0,
+    "as_of": "2026-12-02",
+    "latest_volume": 200.0,
+    "average_volume_20d": 300.0,
+    "average_dollar_volume_20d": 7517.0,
+    "relative_volume_20d": 0.6667,
     "currency": "USD",
     "volume_unit": "shares",
-    "observation_count": 1
+    "observation_count": 2
   },
   "top_holdings": [],
   "holdings_summary": {
