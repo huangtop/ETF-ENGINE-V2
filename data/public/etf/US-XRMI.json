@@ -59,11 +59,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": -1.9015,
+      "value": -1.9003,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": 2.0111,
+      "value": 2.0124,
       "unit": "percent"
     },
     "annualized_volatility": {
@@ -83,11 +83,11 @@
       "unit": "percent"
     },
     "sharpe_ratio": {
-      "value": 0.0653,
+      "value": 0.0654,
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": 2.0111,
+      "value": 2.0124,
       "unit": "percent"
     },
     "tracking_error": {
@@ -98,7 +98,7 @@
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 16.2848,
+    "value": 16.285,
     "currency": "USD"
   },
   "trend": [
@@ -3136,10 +3136,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 7942.0,
-    "average_volume_20d": 26992.1,
-    "average_dollar_volume_20d": 440871.1754,
-    "relative_volume_20d": 0.2942,
+    "latest_volume": 7900.0,
+    "average_volume_20d": 26990.0,
+    "average_dollar_volume_20d": 440837.0564,
+    "relative_volume_20d": 0.2927,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -3149,7 +3149,7 @@
       "etf_id": "US-XRMI",
       "holding_symbol": "AAPL",
       "holding_name": "Apple Inc",
-      "weight": 0.0769884,
+      "weight": 0.0851097,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -3163,7 +3163,7 @@
       "etf_id": "US-XRMI",
       "holding_symbol": "NVDA",
       "holding_name": "NVIDIA Corp",
-      "weight": 0.0758072,
+      "weight": 0.0609045,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
@@ -3177,7 +3177,7 @@
       "etf_id": "US-XRMI",
       "holding_symbol": "MSFT",
       "holding_name": "Microsoft Corp",
-      "weight": 0.0593021,
+      "weight": 0.0596802,
       "as_of": null,
       "source": "yahoo",
       "rank": 3,
@@ -3191,7 +3191,7 @@
       "etf_id": "US-XRMI",
       "holding_symbol": "AMZN",
       "holding_name": "Amazon.com Inc",
-      "weight": 0.0361234,
+      "weight": 0.0418987,
       "as_of": null,
       "source": "yahoo",
       "rank": 4,
@@ -3205,7 +3205,7 @@
       "etf_id": "US-XRMI",
       "holding_symbol": "GOOGL",
       "holding_name": "Alphabet Inc Class A",
-      "weight": 0.0251259,
+      "weight": 0.028572,
       "as_of": null,
       "source": "yahoo",
       "rank": 5,
@@ -3219,7 +3219,7 @@
       "etf_id": "US-XRMI",
       "holding_symbol": "AVGO",
       "holding_name": "Broadcom Inc",
-      "weight": 0.0237268,
+      "weight": 0.0254541,
       "as_of": null,
       "source": "yahoo",
       "rank": 6,
@@ -3233,7 +3233,7 @@
       "etf_id": "US-XRMI",
       "holding_symbol": "META",
       "holding_name": "Meta Platforms Inc Class A",
-      "weight": 0.0207805,
+      "weight": 0.0230418,
       "as_of": null,
       "source": "yahoo",
       "rank": 7,
@@ -3247,7 +3247,7 @@
       "etf_id": "US-XRMI",
       "holding_symbol": "GOOG",
       "holding_name": "Alphabet Inc Class C",
-      "weight": 0.0202265,
+      "weight": 0.0228821,
       "as_of": null,
       "source": "yahoo",
       "rank": 8,
@@ -3259,26 +3259,12 @@
     },
     {
       "etf_id": "US-XRMI",
-      "holding_symbol": "LLY",
-      "holding_name": "Eli Lilly and Co",
-      "weight": 0.0173496,
+      "holding_symbol": "TSLA",
+      "holding_name": "Tesla Inc",
+      "weight": 0.0192389,
       "as_of": null,
       "source": "yahoo",
       "rank": 9,
-      "holding_name_en": "Eli Lilly and Co",
-      "holding_name_zh": null,
-      "display_name": "Eli Lilly and Co",
-      "display_label": "(LLY)Eli Lilly and Co",
-      "bilingual_name": "Eli Lilly and Co"
-    },
-    {
-      "etf_id": "US-XRMI",
-      "holding_symbol": "TSLA",
-      "holding_name": "Tesla Inc",
-      "weight": 0.017226,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 10,
       "holding_name_en": "Tesla Inc",
       "holding_name_zh": "特斯拉",
       "display_name": "特斯拉",
@@ -3287,9 +3273,9 @@
     }
   ],
   "holdings_summary": {
-    "holding_count": 10,
-    "top_10_weight": 0.372656,
-    "top_3_weight": 0.212098
+    "holding_count": 9,
+    "top_10_weight": 0.366782,
+    "top_3_weight": 0.205694
   },
   "research": {
     "tier": "context",

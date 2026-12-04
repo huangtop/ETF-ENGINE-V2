@@ -51,15 +51,15 @@
   ],
   "metrics": {
     "alpha": {
-      "value": 3.9382,
+      "value": 3.963,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 74.6193,
+      "value": 74.6211,
       "unit": "percent"
     },
     "beta": {
-      "value": 3.4311,
+      "value": 3.4312,
       "unit": "ratio"
     },
     "data_years": {
@@ -75,18 +75,18 @@
       "unit": "ratio"
     },
     "total_return_since_inception": {
-      "value": -16.5078,
+      "value": -16.5021,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 59.5241,
+      "value": 59.5263,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 20.2886,
+    "value": 20.29,
     "currency": "USD"
   },
   "trend": [
@@ -388,7 +388,7 @@
     },
     {
       "date": "2026-12-03",
-      "value": 83.49
+      "value": 83.5
     }
   ],
   "price_history": {
@@ -400,10 +400,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 41498.0,
-    "average_volume_20d": 16114.9,
-    "average_dollar_volume_20d": 292418.9644,
-    "relative_volume_20d": 2.5751,
+    "latest_volume": 41500.0,
+    "average_volume_20d": 16115.0,
+    "average_dollar_volume_20d": 292423.8982,
+    "relative_volume_20d": 2.5752,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -413,7 +413,7 @@
       "etf_id": "US-KAIT",
       "holding_symbol": "2330.TW",
       "holding_name": "Taiwan Semiconductor Manufacturing Co Ltd",
-      "weight": 0.085101,
+      "weight": 0.0920107,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -425,26 +425,12 @@
     },
     {
       "etf_id": "US-KAIT",
-      "holding_symbol": "000660.KQ",
-      "holding_name": "SK hynix Inc",
-      "weight": 0.0527431,
+      "holding_symbol": "005930.KQ",
+      "holding_name": "Samsung Electronics Co Ltd",
+      "weight": 0.063807,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
-      "holding_name_en": "SK hynix Inc",
-      "holding_name_zh": null,
-      "display_name": "SK hynix Inc",
-      "display_label": "(000660.KQ)SK hynix Inc",
-      "bilingual_name": "SK hynix Inc"
-    },
-    {
-      "etf_id": "US-KAIT",
-      "holding_symbol": "005930.KQ",
-      "holding_name": "Samsung Electronics Co Ltd",
-      "weight": 0.0521087,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 3,
       "holding_name_en": "Samsung Electronics Co Ltd",
       "holding_name_zh": null,
       "display_name": "Samsung Electronics Co Ltd",
@@ -453,9 +439,23 @@
     },
     {
       "etf_id": "US-KAIT",
+      "holding_symbol": "000660.KQ",
+      "holding_name": "SK hynix Inc",
+      "weight": 0.0576129,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 3,
+      "holding_name_en": "SK hynix Inc",
+      "holding_name_zh": null,
+      "display_name": "SK hynix Inc",
+      "display_label": "(000660.KQ)SK hynix Inc",
+      "bilingual_name": "SK hynix Inc"
+    },
+    {
+      "etf_id": "US-KAIT",
       "holding_symbol": "6857.T",
       "holding_name": "Advantest Corp",
-      "weight": 0.0518198,
+      "weight": 0.0328412,
       "as_of": null,
       "source": "yahoo",
       "rank": 4,
@@ -467,12 +467,40 @@
     },
     {
       "etf_id": "US-KAIT",
-      "holding_symbol": "3017.TW",
-      "holding_name": "Asia Vital Components Co Ltd",
-      "weight": 0.0444536,
+      "holding_symbol": "8035.T",
+      "holding_name": "Tokyo Electron Ltd",
+      "weight": 0.0290453,
       "as_of": null,
       "source": "yahoo",
       "rank": 5,
+      "holding_name_en": "Tokyo Electron Ltd",
+      "holding_name_zh": null,
+      "display_name": "Tokyo Electron Ltd",
+      "display_label": "(8035.T)Tokyo Electron Ltd",
+      "bilingual_name": "Tokyo Electron Ltd"
+    },
+    {
+      "etf_id": "US-KAIT",
+      "holding_symbol": "4063.T",
+      "holding_name": "Shin-Etsu Chemical Co Ltd",
+      "weight": 0.0287756,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 6,
+      "holding_name_en": "Shin-Etsu Chemical Co Ltd",
+      "holding_name_zh": null,
+      "display_name": "Shin-Etsu Chemical Co Ltd",
+      "display_label": "(4063.T)Shin-Etsu Chemical Co Ltd",
+      "bilingual_name": "Shin-Etsu Chemical Co Ltd"
+    },
+    {
+      "etf_id": "US-KAIT",
+      "holding_symbol": "3017.TW",
+      "holding_name": "Asia Vital Components Co Ltd",
+      "weight": 0.0243748,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 7,
       "holding_name_en": "Asia Vital Components Co Ltd",
       "holding_name_zh": "奇鋐",
       "display_name": "奇鋐",
@@ -481,79 +509,51 @@
     },
     {
       "etf_id": "US-KAIT",
-      "holding_symbol": "3324.TWO",
-      "holding_name": "AURAS Technology Co Ltd",
-      "weight": 0.0382057,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 6,
-      "holding_name_en": "AURAS Technology Co Ltd",
-      "holding_name_zh": null,
-      "display_name": "AURAS Technology Co Ltd",
-      "display_label": "(3324.TWO)AURAS Technology Co Ltd",
-      "bilingual_name": "AURAS Technology Co Ltd"
-    },
-    {
-      "etf_id": "US-KAIT",
-      "holding_symbol": "3081.TWO",
-      "holding_name": "LandMark Optoelectronics Corp",
-      "weight": 0.0340404,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 7,
-      "holding_name_en": "LandMark Optoelectronics Corp",
-      "holding_name_zh": "聯亞",
-      "display_name": "聯亞",
-      "display_label": "(3081.TWO)聯亞",
-      "bilingual_name": "LandMark Optoelectronics Corp（聯亞）"
-    },
-    {
-      "etf_id": "US-KAIT",
-      "holding_symbol": "3037.TW",
-      "holding_name": "Unimicron Technology Corp",
-      "weight": 0.0284101,
+      "holding_symbol": "6981.T",
+      "holding_name": "Murata Manufacturing Co Ltd",
+      "weight": 0.0241839,
       "as_of": null,
       "source": "yahoo",
       "rank": 8,
-      "holding_name_en": "Unimicron Technology Corp",
-      "holding_name_zh": "欣興",
-      "display_name": "欣興",
-      "display_label": "(3037.TW)欣興",
-      "bilingual_name": "Unimicron Technology Corp（欣興）"
+      "holding_name_en": "Murata Manufacturing Co Ltd",
+      "holding_name_zh": null,
+      "display_name": "Murata Manufacturing Co Ltd",
+      "display_label": "(6981.T)Murata Manufacturing Co Ltd",
+      "bilingual_name": "Murata Manufacturing Co Ltd"
     },
     {
       "etf_id": "US-KAIT",
-      "holding_symbol": "042700.KQ",
-      "holding_name": "HANMI Semiconductor Co Ltd",
-      "weight": 0.0284005,
+      "holding_symbol": "6920.T",
+      "holding_name": "Lasertec Corp",
+      "weight": 0.0232082,
       "as_of": null,
       "source": "yahoo",
       "rank": 9,
-      "holding_name_en": "HANMI Semiconductor Co Ltd",
+      "holding_name_en": "Lasertec Corp",
       "holding_name_zh": null,
-      "display_name": "HANMI Semiconductor Co Ltd",
-      "display_label": "(042700.KQ)HANMI Semiconductor Co Ltd",
-      "bilingual_name": "HANMI Semiconductor Co Ltd"
+      "display_name": "Lasertec Corp",
+      "display_label": "(6920.T)Lasertec Corp",
+      "bilingual_name": "Lasertec Corp"
     },
     {
       "etf_id": "US-KAIT",
-      "holding_symbol": "8035.T",
-      "holding_name": "Tokyo Electron Ltd",
-      "weight": 0.0282853,
+      "holding_symbol": "009150.KQ",
+      "holding_name": "Samsung Electro-Mechanics Co Ltd",
+      "weight": 0.0227773,
       "as_of": null,
       "source": "yahoo",
       "rank": 10,
-      "holding_name_en": "Tokyo Electron Ltd",
+      "holding_name_en": "Samsung Electro-Mechanics Co Ltd",
       "holding_name_zh": null,
-      "display_name": "Tokyo Electron Ltd",
-      "display_label": "(8035.T)Tokyo Electron Ltd",
-      "bilingual_name": "Tokyo Electron Ltd"
+      "display_name": "Samsung Electro-Mechanics Co Ltd",
+      "display_label": "(009150.KQ)Samsung Electro-Mechanics Co Ltd",
+      "bilingual_name": "Samsung Electro-Mechanics Co Ltd"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.443568,
-    "top_3_weight": 0.189953
+    "top_10_weight": 0.398637,
+    "top_3_weight": 0.213431
   },
   "research": {
     "tier": "context",

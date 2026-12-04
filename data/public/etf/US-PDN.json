@@ -51,15 +51,15 @@
   ],
   "metrics": {
     "alpha": {
-      "value": 1.905,
+      "value": 1.9087,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": 9.5953,
+      "value": 9.5993,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 16.6053,
+      "value": 16.6054,
       "unit": "percent"
     },
     "beta": {
@@ -75,22 +75,22 @@
       "unit": "percent"
     },
     "sharpe_ratio": {
-      "value": 0.4875,
+      "value": 0.4878,
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": 9.5953,
+      "value": 9.5993,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 10.0365,
+      "value": 10.0366,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 44.2484,
+    "value": 44.25,
     "currency": "USD"
   },
   "trend": [
@@ -3128,10 +3128,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 6530.0,
-    "average_volume_20d": 17936.5,
-    "average_dollar_volume_20d": 787435.0391,
-    "relative_volume_20d": 0.3641,
+    "latest_volume": 6500.0,
+    "average_volume_20d": 17935.0,
+    "average_dollar_volume_20d": 787369.1859,
+    "relative_volume_20d": 0.3624,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -3141,7 +3141,7 @@
       "etf_id": "US-PDN",
       "holding_symbol": "TEAM",
       "holding_name": "Atlassian Corp Class A",
-      "weight": 0.0033258,
+      "weight": 0.002613,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -3153,26 +3153,12 @@
     },
     {
       "etf_id": "US-PDN",
-      "holding_symbol": "VARO.ST",
-      "holding_name": "Var Energi ASA",
-      "weight": 0.0027478,
+      "holding_symbol": "GETI-B.ST",
+      "holding_name": "Getinge AB Class B",
+      "weight": 0.002424,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
-      "holding_name_en": "Var Energi ASA",
-      "holding_name_zh": null,
-      "display_name": "Var Energi ASA",
-      "display_label": "(VARO.ST)Var Energi ASA",
-      "bilingual_name": "Var Energi ASA"
-    },
-    {
-      "etf_id": "US-PDN",
-      "holding_symbol": "GETI-B.ST",
-      "holding_name": "Getinge AB Class B",
-      "weight": 0.0024306,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 3,
       "holding_name_en": "Getinge AB Class B",
       "holding_name_zh": null,
       "display_name": "Getinge AB Class B",
@@ -3181,26 +3167,12 @@
     },
     {
       "etf_id": "US-PDN",
-      "holding_symbol": "FRO",
-      "holding_name": "Frontline PLC",
-      "weight": 0.00243,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 4,
-      "holding_name_en": "Frontline PLC",
-      "holding_name_zh": null,
-      "display_name": "Frontline PLC",
-      "display_label": "(FRO)Frontline PLC",
-      "bilingual_name": "Frontline PLC"
-    },
-    {
-      "etf_id": "US-PDN",
       "holding_symbol": "GFL",
       "holding_name": "GFL Environmental Inc",
-      "weight": 0.0024243,
+      "weight": 0.0023951,
       "as_of": null,
       "source": "yahoo",
-      "rank": 5,
+      "rank": 3,
       "holding_name_en": "GFL Environmental Inc",
       "holding_name_zh": null,
       "display_name": "GFL Environmental Inc",
@@ -3209,9 +3181,37 @@
     },
     {
       "etf_id": "US-PDN",
+      "holding_symbol": "SIGN.SW",
+      "holding_name": "SIG Group AG Ordinary Shares",
+      "weight": 0.0023481,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 4,
+      "holding_name_en": "SIG Group AG Ordinary Shares",
+      "holding_name_zh": null,
+      "display_name": "SIG Group AG Ordinary Shares",
+      "display_label": "(SIGN.SW)SIG Group AG Ordinary Shares",
+      "bilingual_name": "SIG Group AG Ordinary Shares"
+    },
+    {
+      "etf_id": "US-PDN",
+      "holding_symbol": "SOP.PA",
+      "holding_name": "Sopra Steria Group SA",
+      "weight": 0.0022556,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 5,
+      "holding_name_en": "Sopra Steria Group SA",
+      "holding_name_zh": null,
+      "display_name": "Sopra Steria Group SA",
+      "display_label": "(SOP.PA)Sopra Steria Group SA",
+      "bilingual_name": "Sopra Steria Group SA"
+    },
+    {
+      "etf_id": "US-PDN",
       "holding_symbol": "6460.T",
       "holding_name": "Sega Sammy Holdings Inc",
-      "weight": 0.0021885,
+      "weight": 0.0022292,
       "as_of": null,
       "source": "yahoo",
       "rank": 6,
@@ -3223,26 +3223,40 @@
     },
     {
       "etf_id": "US-PDN",
-      "holding_symbol": "SOP.PA",
-      "holding_name": "Sopra Steria Group SA",
-      "weight": 0.002176,
+      "holding_symbol": "9684.T",
+      "holding_name": "Square Enix Holdings Co Ltd",
+      "weight": 0.002181,
       "as_of": null,
       "source": "yahoo",
       "rank": 7,
-      "holding_name_en": "Sopra Steria Group SA",
+      "holding_name_en": "Square Enix Holdings Co Ltd",
       "holding_name_zh": null,
-      "display_name": "Sopra Steria Group SA",
-      "display_label": "(SOP.PA)Sopra Steria Group SA",
-      "bilingual_name": "Sopra Steria Group SA"
+      "display_name": "Square Enix Holdings Co Ltd",
+      "display_label": "(9684.T)Square Enix Holdings Co Ltd",
+      "bilingual_name": "Square Enix Holdings Co Ltd"
+    },
+    {
+      "etf_id": "US-PDN",
+      "holding_symbol": "FRO",
+      "holding_name": "Frontline PLC",
+      "weight": 0.0021006,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 8,
+      "holding_name_en": "Frontline PLC",
+      "holding_name_zh": null,
+      "display_name": "Frontline PLC",
+      "display_label": "(FRO)Frontline PLC",
+      "bilingual_name": "Frontline PLC"
     },
     {
       "etf_id": "US-PDN",
       "holding_symbol": "ENX.PA",
       "holding_name": "Euronext NV",
-      "weight": 0.0021417,
+      "weight": 0.0020979,
       "as_of": null,
       "source": "yahoo",
-      "rank": 8,
+      "rank": 9,
       "holding_name_en": "Euronext NV",
       "holding_name_zh": null,
       "display_name": "Euronext NV",
@@ -3251,37 +3265,23 @@
     },
     {
       "etf_id": "US-PDN",
-      "holding_symbol": "SIGN.SW",
-      "holding_name": "SIG Group AG Ordinary Shares",
-      "weight": 0.0020849,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 9,
-      "holding_name_en": "SIG Group AG Ordinary Shares",
-      "holding_name_zh": null,
-      "display_name": "SIG Group AG Ordinary Shares",
-      "display_label": "(SIGN.SW)SIG Group AG Ordinary Shares",
-      "bilingual_name": "SIG Group AG Ordinary Shares"
-    },
-    {
-      "etf_id": "US-PDN",
-      "holding_symbol": "JYSK.CO",
-      "holding_name": "Jyske Bank AS",
-      "weight": 0.0020731,
+      "holding_symbol": "AED.BR",
+      "holding_name": "Aedifica SA",
+      "weight": 0.0020947,
       "as_of": null,
       "source": "yahoo",
       "rank": 10,
-      "holding_name_en": "Jyske Bank AS",
+      "holding_name_en": "Aedifica SA",
       "holding_name_zh": null,
-      "display_name": "Jyske Bank AS",
-      "display_label": "(JYSK.CO)Jyske Bank AS",
-      "bilingual_name": "Jyske Bank AS"
+      "display_name": "Aedifica SA",
+      "display_label": "(AED.BR)Aedifica SA",
+      "bilingual_name": "Aedifica SA"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.024023,
-    "top_3_weight": 0.008504
+    "top_10_weight": 0.022739,
+    "top_3_weight": 0.007432
   },
   "research": {
     "tier": "context",

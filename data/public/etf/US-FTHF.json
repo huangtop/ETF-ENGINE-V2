@@ -51,11 +51,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": 19.9312,
+      "value": 19.931,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": 36.7056,
+      "value": 36.7053,
       "unit": "percent"
     },
     "annualized_volatility": {
@@ -79,7 +79,7 @@
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": 36.7056,
+      "value": 36.7053,
       "unit": "percent"
     },
     "tracking_error": {
@@ -90,7 +90,7 @@
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 41.8241,
+    "value": 41.824,
     "currency": "USD"
   },
   "trend": [
@@ -3116,7 +3116,7 @@
     },
     {
       "date": "2026-12-03",
-      "value": 208.15
+      "value": 208.14
     }
   ],
   "price_history": {
@@ -3128,10 +3128,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 5557.0,
-    "average_volume_20d": 16507.85,
-    "average_dollar_volume_20d": 663801.3359,
-    "relative_volume_20d": 0.3366,
+    "latest_volume": 5600.0,
+    "average_volume_20d": 16510.0,
+    "average_dollar_volume_20d": 663891.2299,
+    "relative_volume_20d": 0.3392,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -3141,7 +3141,7 @@
       "etf_id": "US-FTHF",
       "holding_symbol": "2330.TW",
       "holding_name": "Taiwan Semiconductor Manufacturing Co Ltd",
-      "weight": 0.0800574,
+      "weight": 0.0818956,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -3155,7 +3155,7 @@
       "etf_id": "US-FTHF",
       "holding_symbol": "005930.KQ",
       "holding_name": "Samsung Electronics Co Ltd",
-      "weight": 0.0736808,
+      "weight": 0.0673015,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
@@ -3169,7 +3169,7 @@
       "etf_id": "US-FTHF",
       "holding_symbol": "000660.KQ",
       "holding_name": "SK hynix Inc",
-      "weight": 0.0732684,
+      "weight": 0.0656534,
       "as_of": null,
       "source": "yahoo",
       "rank": 3,
@@ -3181,26 +3181,12 @@
     },
     {
       "etf_id": "US-FTHF",
-      "holding_symbol": "PETR4",
-      "holding_name": "Petroleo Brasileiro SA Petrobras",
-      "weight": 0.0428739,
+      "holding_symbol": "GFI.JO",
+      "holding_name": "Gold Fields Ltd",
+      "weight": 0.0457119,
       "as_of": null,
       "source": "yahoo",
       "rank": 4,
-      "holding_name_en": "Petroleo Brasileiro SA Petrobras",
-      "holding_name_zh": null,
-      "display_name": "Petroleo Brasileiro SA Petrobras",
-      "display_label": "(PETR4)Petroleo Brasileiro SA Petrobras",
-      "bilingual_name": "Petroleo Brasileiro SA Petrobras"
-    },
-    {
-      "etf_id": "US-FTHF",
-      "holding_symbol": "GFI.JO",
-      "holding_name": "Gold Fields Ltd",
-      "weight": 0.0410942,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 5,
       "holding_name_en": "Gold Fields Ltd",
       "holding_name_zh": null,
       "display_name": "Gold Fields Ltd",
@@ -3211,10 +3197,10 @@
       "etf_id": "US-FTHF",
       "holding_symbol": "ITUB4",
       "holding_name": "Itau Unibanco Holding SA",
-      "weight": 0.0360255,
+      "weight": 0.0423405,
       "as_of": null,
       "source": "yahoo",
-      "rank": 6,
+      "rank": 5,
       "holding_name_en": "Itau Unibanco Holding SA",
       "holding_name_zh": null,
       "display_name": "Itau Unibanco Holding SA",
@@ -3223,9 +3209,23 @@
     },
     {
       "etf_id": "US-FTHF",
+      "holding_symbol": "PETR4",
+      "holding_name": "Petroleo Brasileiro SA Petrobras",
+      "weight": 0.0364352,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 6,
+      "holding_name_en": "Petroleo Brasileiro SA Petrobras",
+      "holding_name_zh": null,
+      "display_name": "Petroleo Brasileiro SA Petrobras",
+      "display_label": "(PETR4)Petroleo Brasileiro SA Petrobras",
+      "bilingual_name": "Petroleo Brasileiro SA Petrobras"
+    },
+    {
+      "etf_id": "US-FTHF",
       "holding_symbol": "WEGE3.SA",
       "holding_name": "Weg SA",
-      "weight": 0.0333707,
+      "weight": 0.0362155,
       "as_of": null,
       "source": "yahoo",
       "rank": 7,
@@ -3239,7 +3239,7 @@
       "etf_id": "US-FTHF",
       "holding_symbol": "FALABELLA.SN",
       "holding_name": "Falabella SA",
-      "weight": 0.0284559,
+      "weight": 0.0311052,
       "as_of": null,
       "source": "yahoo",
       "rank": 8,
@@ -3253,7 +3253,7 @@
       "etf_id": "US-FTHF",
       "holding_symbol": "VAL.JO",
       "holding_name": "Valterra Platinum Ltd",
-      "weight": 0.0271156,
+      "weight": 0.0282293,
       "as_of": null,
       "source": "yahoo",
       "rank": 9,
@@ -3265,23 +3265,23 @@
     },
     {
       "etf_id": "US-FTHF",
-      "holding_symbol": "PE&OLES.MX",
-      "holding_name": "Industrias Penoles SAB de CV",
-      "weight": 0.0252388,
+      "holding_symbol": "WALMEX.MX",
+      "holding_name": "Wal - Mart de Mexico SAB de CV",
+      "weight": 0.0269215,
       "as_of": null,
       "source": "yahoo",
       "rank": 10,
-      "holding_name_en": "Industrias Penoles SAB de CV",
+      "holding_name_en": "Wal - Mart de Mexico SAB de CV",
       "holding_name_zh": null,
-      "display_name": "Industrias Penoles SAB de CV",
-      "display_label": "(PE&OLES.MX)Industrias Penoles SAB de CV",
-      "bilingual_name": "Industrias Penoles SAB de CV"
+      "display_name": "Wal - Mart de Mexico SAB de CV",
+      "display_label": "(WALMEX.MX)Wal - Mart de Mexico SAB de CV",
+      "bilingual_name": "Wal - Mart de Mexico SAB de CV"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.461181,
-    "top_3_weight": 0.227007
+    "top_10_weight": 0.46181,
+    "top_3_weight": 0.21485
   },
   "research": {
     "tier": "context",

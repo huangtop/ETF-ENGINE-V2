@@ -1,14 +1,26 @@
 {
   "left_etf_id": "US-ARTY",
   "right_etf_id": "US-SKYY",
-  "overlap_ratio": 0.031793,
-  "shared_holdings_count": 1,
+  "overlap_ratio": 0.097427,
+  "shared_holdings_count": 3,
   "shared_holdings": [
     {
+      "holding_symbol": "IBM",
+      "left_weight": 0.035134,
+      "right_weight": 0.040284,
+      "overlap_weight": 0.035134
+    },
+    {
+      "holding_symbol": "MSFT",
+      "left_weight": 0.033841,
+      "right_weight": 0.036896,
+      "overlap_weight": 0.033841
+    },
+    {
       "holding_symbol": "ORCL",
-      "left_weight": 0.040749,
-      "right_weight": 0.031793,
-      "overlap_weight": 0.031793
+      "left_weight": 0.040972,
+      "right_weight": 0.028452,
+      "overlap_weight": 0.028452
     }
   ]
 }

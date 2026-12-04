@@ -55,23 +55,23 @@
   ],
   "metrics": {
     "alpha": {
-      "value": 3.4748,
+      "value": 2.3139,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": 8.0564,
+      "value": 6.6441,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 12.4601,
+      "value": 12.4254,
       "unit": "percent"
     },
     "beta": {
-      "value": 0.5046,
+      "value": 0.5034,
       "unit": "ratio"
     },
     "data_years": {
-      "value": 1.627,
+      "value": 1.631,
       "unit": "years"
     },
     "max_drawdown": {
@@ -79,22 +79,22 @@
       "unit": "percent"
     },
     "sharpe_ratio": {
-      "value": 0.5262,
+      "value": 0.414,
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": 8.0564,
+      "value": 6.6441,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 12.3771,
+      "value": 12.3631,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
-    "date": "2026-12-02",
-    "value": 29.274,
+    "date": "2026-12-03",
+    "value": 29.185,
     "currency": "USD"
   },
   "trend": [
@@ -1737,21 +1737,25 @@
     {
       "date": "2026-12-02",
       "value": 121.27
+    },
+    {
+      "date": "2026-12-03",
+      "value": 120.9
     }
   ],
   "price_history": {
     "first_date": "2025-04-16",
-    "last_date": "2026-12-02",
-    "observations": 410,
+    "last_date": "2026-12-03",
+    "observations": 411,
     "one_year_eligible": true,
     "status": "complete_1y"
   },
   "liquidity": {
-    "as_of": "2026-12-02",
-    "latest_volume": 400.0,
-    "average_volume_20d": 210.0,
-    "average_dollar_volume_20d": 6152.37,
-    "relative_volume_20d": 1.9048,
+    "as_of": "2026-12-03",
+    "latest_volume": 100.0,
+    "average_volume_20d": 205.0,
+    "average_dollar_volume_20d": 5997.195,
+    "relative_volume_20d": 0.4878,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -1759,26 +1763,12 @@
   "top_holdings": [
     {
       "etf_id": "US-FLAG",
-      "holding_symbol": "MSFT",
-      "holding_name": "Microsoft Corp",
-      "weight": 0.0557681,
+      "holding_symbol": "ABBV",
+      "holding_name": "AbbVie Inc",
+      "weight": 0.0544163,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
-      "holding_name_en": "Microsoft Corp",
-      "holding_name_zh": "微軟",
-      "display_name": "微軟",
-      "display_label": "(MSFT)微軟",
-      "bilingual_name": "Microsoft Corp（微軟）"
-    },
-    {
-      "etf_id": "US-FLAG",
-      "holding_symbol": "ABBV",
-      "holding_name": "AbbVie Inc",
-      "weight": 0.0553969,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 2,
       "holding_name_en": "AbbVie Inc",
       "holding_name_zh": "艾伯維",
       "display_name": "艾伯維",
@@ -1787,26 +1777,12 @@
     },
     {
       "etf_id": "US-FLAG",
-      "holding_symbol": "MRK",
-      "holding_name": "Merck & Co Inc",
-      "weight": 0.053256,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 3,
-      "holding_name_en": "Merck & Co Inc",
-      "holding_name_zh": null,
-      "display_name": "Merck & Co Inc",
-      "display_label": "(MRK)Merck & Co Inc",
-      "bilingual_name": "Merck & Co Inc"
-    },
-    {
-      "etf_id": "US-FLAG",
       "holding_symbol": "LLY",
       "holding_name": "Eli Lilly and Co",
-      "weight": 0.052933,
+      "weight": 0.0518101,
       "as_of": null,
       "source": "yahoo",
-      "rank": 4,
+      "rank": 2,
       "holding_name_en": "Eli Lilly and Co",
       "holding_name_zh": null,
       "display_name": "Eli Lilly and Co",
@@ -1815,9 +1791,37 @@
     },
     {
       "etf_id": "US-FLAG",
+      "holding_symbol": "MSFT",
+      "holding_name": "Microsoft Corp",
+      "weight": 0.0518033,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 3,
+      "holding_name_en": "Microsoft Corp",
+      "holding_name_zh": "微軟",
+      "display_name": "微軟",
+      "display_label": "(MSFT)微軟",
+      "bilingual_name": "Microsoft Corp（微軟）"
+    },
+    {
+      "etf_id": "US-FLAG",
+      "holding_symbol": "MRK",
+      "holding_name": "Merck & Co Inc",
+      "weight": 0.0503856,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 4,
+      "holding_name_en": "Merck & Co Inc",
+      "holding_name_zh": null,
+      "display_name": "Merck & Co Inc",
+      "display_label": "(MRK)Merck & Co Inc",
+      "bilingual_name": "Merck & Co Inc"
+    },
+    {
+      "etf_id": "US-FLAG",
       "holding_symbol": "HD",
       "holding_name": "The Home Depot Inc",
-      "weight": 0.0436867,
+      "weight": 0.0469173,
       "as_of": null,
       "source": "yahoo",
       "rank": 5,
@@ -1829,40 +1833,12 @@
     },
     {
       "etf_id": "US-FLAG",
-      "holding_symbol": "WMT",
-      "holding_name": "Walmart Inc",
-      "weight": 0.0433532,
+      "holding_symbol": "AMZN",
+      "holding_name": "Amazon.com Inc",
+      "weight": 0.0458523,
       "as_of": null,
       "source": "yahoo",
       "rank": 6,
-      "holding_name_en": "Walmart Inc",
-      "holding_name_zh": null,
-      "display_name": "Walmart Inc",
-      "display_label": "(WMT)Walmart Inc",
-      "bilingual_name": "Walmart Inc"
-    },
-    {
-      "etf_id": "US-FLAG",
-      "holding_symbol": "NVDA",
-      "holding_name": "NVIDIA Corp",
-      "weight": 0.0432629,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 7,
-      "holding_name_en": "NVIDIA Corp",
-      "holding_name_zh": "輝達",
-      "display_name": "輝達",
-      "display_label": "(NVDA)輝達",
-      "bilingual_name": "NVIDIA Corp（輝達）"
-    },
-    {
-      "etf_id": "US-FLAG",
-      "holding_symbol": "AMZN",
-      "holding_name": "Amazon.com Inc",
-      "weight": 0.0428039,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 8,
       "holding_name_en": "Amazon.com Inc",
       "holding_name_zh": "亞馬遜",
       "display_name": "亞馬遜",
@@ -1871,9 +1847,37 @@
     },
     {
       "etf_id": "US-FLAG",
+      "holding_symbol": "WMT",
+      "holding_name": "Walmart Inc",
+      "weight": 0.0454173,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 7,
+      "holding_name_en": "Walmart Inc",
+      "holding_name_zh": null,
+      "display_name": "Walmart Inc",
+      "display_label": "(WMT)Walmart Inc",
+      "bilingual_name": "Walmart Inc"
+    },
+    {
+      "etf_id": "US-FLAG",
+      "holding_symbol": "ANET",
+      "holding_name": "Arista Networks Inc",
+      "weight": 0.037482,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 8,
+      "holding_name_en": "Arista Networks Inc",
+      "holding_name_zh": null,
+      "display_name": "Arista Networks Inc",
+      "display_label": "(ANET)Arista Networks Inc",
+      "bilingual_name": "Arista Networks Inc"
+    },
+    {
+      "etf_id": "US-FLAG",
       "holding_symbol": "UNH",
       "holding_name": "UnitedHealth Group Inc",
-      "weight": 0.0423174,
+      "weight": 0.0367457,
       "as_of": null,
       "source": "yahoo",
       "rank": 9,
@@ -1885,23 +1889,23 @@
     },
     {
       "etf_id": "US-FLAG",
-      "holding_symbol": "CSCO",
-      "holding_name": "Cisco Systems Inc",
-      "weight": 0.0372244,
+      "holding_symbol": "VZ",
+      "holding_name": "Verizon Communications Inc",
+      "weight": 0.0354652,
       "as_of": null,
       "source": "yahoo",
       "rank": 10,
-      "holding_name_en": "Cisco Systems Inc",
-      "holding_name_zh": "思科",
-      "display_name": "思科",
-      "display_label": "(CSCO)思科",
-      "bilingual_name": "Cisco Systems Inc（思科）"
+      "holding_name_en": "Verizon Communications Inc",
+      "holding_name_zh": null,
+      "display_name": "Verizon Communications Inc",
+      "display_label": "(VZ)Verizon Communications Inc",
+      "bilingual_name": "Verizon Communications Inc"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.470002,
-    "top_3_weight": 0.164421
+    "top_10_weight": 0.456295,
+    "top_3_weight": 0.15803
   },
   "research": {
     "tier": "context",

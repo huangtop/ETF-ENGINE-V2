@@ -51,11 +51,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": -22.5639,
+      "value": -22.594,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 29.5614,
+      "value": 29.5607,
       "unit": "percent"
     },
     "beta": {
@@ -75,18 +75,18 @@
       "unit": "ratio"
     },
     "total_return_since_inception": {
-      "value": -3.6612,
+      "value": -3.68,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 19.794,
+      "value": 19.7929,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 24.0847,
+    "value": 24.08,
     "currency": "USD"
   },
   "trend": [
@@ -752,7 +752,7 @@
     },
     {
       "date": "2026-12-03",
-      "value": 96.34
+      "value": 96.32
     }
   ],
   "price_history": {
@@ -764,10 +764,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 3970.0,
-    "average_volume_20d": 6283.5,
-    "average_dollar_volume_20d": 146202.6131,
-    "relative_volume_20d": 0.6318,
+    "latest_volume": 4000.0,
+    "average_volume_20d": 6285.0,
+    "average_dollar_volume_20d": 146237.8002,
+    "relative_volume_20d": 0.6364,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -777,7 +777,7 @@
       "etf_id": "US-BCEM",
       "holding_symbol": "2330.TW",
       "holding_name": "Taiwan Semiconductor Manufacturing Co Ltd",
-      "weight": 0.13481921,
+      "weight": 0.1219507,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -791,7 +791,7 @@
       "etf_id": "US-BCEM",
       "holding_symbol": "005930.KQ",
       "holding_name": "Samsung Electronics Co Ltd",
-      "weight": 0.0681364,
+      "weight": 0.04835,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
@@ -803,23 +803,23 @@
     },
     {
       "etf_id": "US-BCEM",
-      "holding_symbol": "000660.KQ",
-      "holding_name": "SK hynix Inc",
-      "weight": 0.0383701,
+      "holding_symbol": "DIVISLAB.NS",
+      "holding_name": "Divi's Laboratories Ltd",
+      "weight": 0.0299459,
       "as_of": null,
       "source": "yahoo",
       "rank": 3,
-      "holding_name_en": "SK hynix Inc",
+      "holding_name_en": "Divi's Laboratories Ltd",
       "holding_name_zh": null,
-      "display_name": "SK hynix Inc",
-      "display_label": "(000660.KQ)SK hynix Inc",
-      "bilingual_name": "SK hynix Inc"
+      "display_name": "Divi's Laboratories Ltd",
+      "display_label": "(DIVISLAB.NS)Divi's Laboratories Ltd",
+      "bilingual_name": "Divi's Laboratories Ltd"
     },
     {
       "etf_id": "US-BCEM",
       "holding_symbol": "TSM",
       "holding_name": "Taiwan Semiconductor Manufacturing Co Ltd ADR",
-      "weight": 0.0244334,
+      "weight": 0.0295973,
       "as_of": null,
       "source": "yahoo",
       "rank": 4,
@@ -831,26 +831,40 @@
     },
     {
       "etf_id": "US-BCEM",
-      "holding_symbol": "DIVISLAB.NS",
-      "holding_name": "Divi's Laboratories Ltd",
-      "weight": 0.024163,
+      "holding_symbol": "000660.KQ",
+      "holding_name": "SK hynix Inc",
+      "weight": 0.0288052,
       "as_of": null,
       "source": "yahoo",
       "rank": 5,
-      "holding_name_en": "Divi's Laboratories Ltd",
+      "holding_name_en": "SK hynix Inc",
       "holding_name_zh": null,
-      "display_name": "Divi's Laboratories Ltd",
-      "display_label": "(DIVISLAB.NS)Divi's Laboratories Ltd",
-      "bilingual_name": "Divi's Laboratories Ltd"
+      "display_name": "SK hynix Inc",
+      "display_label": "(000660.KQ)SK hynix Inc",
+      "bilingual_name": "SK hynix Inc"
+    },
+    {
+      "etf_id": "US-BCEM",
+      "holding_symbol": "BAJFINANCE.BO",
+      "holding_name": "Bajaj Finance Ltd",
+      "weight": 0.0258632,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 6,
+      "holding_name_en": "Bajaj Finance Ltd",
+      "holding_name_zh": null,
+      "display_name": "Bajaj Finance Ltd",
+      "display_label": "(BAJFINANCE.BO)Bajaj Finance Ltd",
+      "bilingual_name": "Bajaj Finance Ltd"
     },
     {
       "etf_id": "US-BCEM",
       "holding_symbol": "ETERNAL.BO",
       "holding_name": "Eternal Ltd",
-      "weight": 0.0227377,
+      "weight": 0.0251829,
       "as_of": null,
       "source": "yahoo",
-      "rank": 6,
+      "rank": 7,
       "holding_name_en": "Eternal Ltd",
       "holding_name_zh": null,
       "display_name": "Eternal Ltd",
@@ -861,10 +875,10 @@
       "etf_id": "US-BCEM",
       "holding_symbol": "BABA",
       "holding_name": "Alibaba Group Holding Ltd ADR",
-      "weight": 0.0217489,
+      "weight": 0.0216352,
       "as_of": null,
       "source": "yahoo",
-      "rank": 7,
+      "rank": 8,
       "holding_name_en": "Alibaba Group Holding Ltd ADR",
       "holding_name_zh": null,
       "display_name": "Alibaba Group Holding Ltd ADR",
@@ -873,51 +887,37 @@
     },
     {
       "etf_id": "US-BCEM",
-      "holding_symbol": "BAJFINANCE.BO",
-      "holding_name": "Bajaj Finance Ltd",
-      "weight": 0.0214487,
+      "holding_symbol": "BHARTIARTL.NS",
+      "holding_name": "Bharti Airtel Ltd",
+      "weight": 0.0195569,
       "as_of": null,
       "source": "yahoo",
-      "rank": 8,
-      "holding_name_en": "Bajaj Finance Ltd",
+      "rank": 9,
+      "holding_name_en": "Bharti Airtel Ltd",
       "holding_name_zh": null,
-      "display_name": "Bajaj Finance Ltd",
-      "display_label": "(BAJFINANCE.BO)Bajaj Finance Ltd",
-      "bilingual_name": "Bajaj Finance Ltd"
+      "display_name": "Bharti Airtel Ltd",
+      "display_label": "(BHARTIARTL.NS)Bharti Airtel Ltd",
+      "bilingual_name": "Bharti Airtel Ltd"
     },
     {
       "etf_id": "US-BCEM",
       "holding_symbol": "0700.HK",
       "holding_name": "Tencent Holdings Ltd",
-      "weight": 0.0201394,
+      "weight": 0.019013,
       "as_of": null,
       "source": "yahoo",
-      "rank": 9,
+      "rank": 10,
       "holding_name_en": "Tencent Holdings Ltd",
       "holding_name_zh": null,
       "display_name": "Tencent Holdings Ltd",
       "display_label": "(0700.HK)Tencent Holdings Ltd",
       "bilingual_name": "Tencent Holdings Ltd"
-    },
-    {
-      "etf_id": "US-BCEM",
-      "holding_symbol": "SCCO",
-      "holding_name": "Southern Copper Corp",
-      "weight": 0.0168331,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 10,
-      "holding_name_en": "Southern Copper Corp",
-      "holding_name_zh": null,
-      "display_name": "Southern Copper Corp",
-      "display_label": "(SCCO)Southern Copper Corp",
-      "bilingual_name": "Southern Copper Corp"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.39283,
-    "top_3_weight": 0.241326
+    "top_10_weight": 0.3699,
+    "top_3_weight": 0.200247
   },
   "research": {
     "tier": "context",

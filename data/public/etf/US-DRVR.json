@@ -55,11 +55,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": 21.1904,
+      "value": 20.9427,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 17.0683,
+      "value": 16.9849,
       "unit": "percent"
     },
     "beta": {
@@ -67,7 +67,7 @@
       "unit": "ratio"
     },
     "data_years": {
-      "value": 0.4087,
+      "value": 0.4127,
       "unit": "years"
     },
     "max_drawdown": {
@@ -83,13 +83,13 @@
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 18.7819,
+      "value": 18.6908,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "value": 26.56,
     "currency": "USD"
   },
@@ -505,21 +505,25 @@
     {
       "date": "2026-12-02",
       "value": 107.84
+    },
+    {
+      "date": "2026-12-03",
+      "value": 107.84
     }
   ],
   "price_history": {
     "first_date": "2026-07-09",
-    "last_date": "2026-12-02",
-    "observations": 103,
+    "last_date": "2026-12-03",
+    "observations": 104,
     "one_year_eligible": false,
     "status": "insufficient_history"
   },
   "liquidity": {
-    "as_of": "2026-12-02",
-    "latest_volume": 1100.0,
-    "average_volume_20d": 375.0,
-    "average_dollar_volume_20d": 9973.9898,
-    "relative_volume_20d": 2.9333,
+    "as_of": "2026-12-03",
+    "latest_volume": 100.0,
+    "average_volume_20d": 355.0,
+    "average_dollar_volume_20d": 9420.8387,
+    "relative_volume_20d": 0.2817,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -527,23 +531,23 @@
   "top_holdings": [
     {
       "etf_id": "US-DRVR",
-      "holding_symbol": "ACN",
-      "holding_name": "Accenture PLC Class A",
-      "weight": 0.0796248,
+      "holding_symbol": "UPS",
+      "holding_name": "United Parcel Service Inc Class B",
+      "weight": 0.0492668,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
-      "holding_name_en": "Accenture PLC Class A",
+      "holding_name_en": "United Parcel Service Inc Class B",
       "holding_name_zh": null,
-      "display_name": "Accenture PLC Class A",
-      "display_label": "(ACN)Accenture PLC Class A",
-      "bilingual_name": "Accenture PLC Class A"
+      "display_name": "United Parcel Service Inc Class B",
+      "display_label": "(UPS)United Parcel Service Inc Class B",
+      "bilingual_name": "United Parcel Service Inc Class B"
     },
     {
       "etf_id": "US-DRVR",
       "holding_symbol": "MO",
       "holding_name": "Altria Group Inc",
-      "weight": 0.0475988,
+      "weight": 0.0446874,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
@@ -555,40 +559,12 @@
     },
     {
       "etf_id": "US-DRVR",
-      "holding_symbol": "BBY",
-      "holding_name": "Best Buy Co Inc",
-      "weight": 0.04169,
+      "holding_symbol": "PAYX",
+      "holding_name": "Paychex Inc",
+      "weight": 0.0379843,
       "as_of": null,
       "source": "yahoo",
       "rank": 3,
-      "holding_name_en": "Best Buy Co Inc",
-      "holding_name_zh": null,
-      "display_name": "Best Buy Co Inc",
-      "display_label": "(BBY)Best Buy Co Inc",
-      "bilingual_name": "Best Buy Co Inc"
-    },
-    {
-      "etf_id": "US-DRVR",
-      "holding_symbol": "UPS",
-      "holding_name": "United Parcel Service Inc Class B",
-      "weight": 0.0412066,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 4,
-      "holding_name_en": "United Parcel Service Inc Class B",
-      "holding_name_zh": null,
-      "display_name": "United Parcel Service Inc Class B",
-      "display_label": "(UPS)United Parcel Service Inc Class B",
-      "bilingual_name": "United Parcel Service Inc Class B"
-    },
-    {
-      "etf_id": "US-DRVR",
-      "holding_symbol": "PAYX",
-      "holding_name": "Paychex Inc",
-      "weight": 0.0374514,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 5,
       "holding_name_en": "Paychex Inc",
       "holding_name_zh": null,
       "display_name": "Paychex Inc",
@@ -597,26 +573,12 @@
     },
     {
       "etf_id": "US-DRVR",
-      "holding_symbol": "PEP",
-      "holding_name": "PepsiCo Inc",
-      "weight": 0.0335896,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 6,
-      "holding_name_en": "PepsiCo Inc",
-      "holding_name_zh": null,
-      "display_name": "PepsiCo Inc",
-      "display_label": "(PEP)PepsiCo Inc",
-      "bilingual_name": "PepsiCo Inc"
-    },
-    {
-      "etf_id": "US-DRVR",
       "holding_symbol": "TROW",
       "holding_name": "T. Rowe Price Group Inc",
-      "weight": 0.0309487,
+      "weight": 0.0379818,
       "as_of": null,
       "source": "yahoo",
-      "rank": 7,
+      "rank": 4,
       "holding_name_en": "T. Rowe Price Group Inc",
       "holding_name_zh": null,
       "display_name": "T. Rowe Price Group Inc",
@@ -625,51 +587,93 @@
     },
     {
       "etf_id": "US-DRVR",
-      "holding_symbol": "MDLZ",
-      "holding_name": "Mondelez International Inc Class A",
-      "weight": 0.0302826,
+      "holding_symbol": "PEP",
+      "holding_name": "PepsiCo Inc",
+      "weight": 0.0373669,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 5,
+      "holding_name_en": "PepsiCo Inc",
+      "holding_name_zh": null,
+      "display_name": "PepsiCo Inc",
+      "display_label": "(PEP)PepsiCo Inc",
+      "bilingual_name": "PepsiCo Inc"
+    },
+    {
+      "etf_id": "US-DRVR",
+      "holding_symbol": "BBY",
+      "holding_name": "Best Buy Co Inc",
+      "weight": 0.0350118,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 6,
+      "holding_name_en": "Best Buy Co Inc",
+      "holding_name_zh": null,
+      "display_name": "Best Buy Co Inc",
+      "display_label": "(BBY)Best Buy Co Inc",
+      "bilingual_name": "Best Buy Co Inc"
+    },
+    {
+      "etf_id": "US-DRVR",
+      "holding_symbol": "NKE",
+      "holding_name": "Nike Inc Class B",
+      "weight": 0.0336111,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 7,
+      "holding_name_en": "Nike Inc Class B",
+      "holding_name_zh": null,
+      "display_name": "Nike Inc Class B",
+      "display_label": "(NKE)Nike Inc Class B",
+      "bilingual_name": "Nike Inc Class B"
+    },
+    {
+      "etf_id": "US-DRVR",
+      "holding_symbol": "RF",
+      "holding_name": "Regions Financial Corp",
+      "weight": 0.0324732,
       "as_of": null,
       "source": "yahoo",
       "rank": 8,
+      "holding_name_en": "Regions Financial Corp",
+      "holding_name_zh": null,
+      "display_name": "Regions Financial Corp",
+      "display_label": "(RF)Regions Financial Corp",
+      "bilingual_name": "Regions Financial Corp"
+    },
+    {
+      "etf_id": "US-DRVR",
+      "holding_symbol": "ACN",
+      "holding_name": "Accenture PLC Class A",
+      "weight": 0.0284709,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 9,
+      "holding_name_en": "Accenture PLC Class A",
+      "holding_name_zh": null,
+      "display_name": "Accenture PLC Class A",
+      "display_label": "(ACN)Accenture PLC Class A",
+      "bilingual_name": "Accenture PLC Class A"
+    },
+    {
+      "etf_id": "US-DRVR",
+      "holding_symbol": "MDLZ",
+      "holding_name": "Mondelez International Inc Class A",
+      "weight": 0.0283741,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 10,
       "holding_name_en": "Mondelez International Inc Class A",
       "holding_name_zh": null,
       "display_name": "Mondelez International Inc Class A",
       "display_label": "(MDLZ)Mondelez International Inc Class A",
       "bilingual_name": "Mondelez International Inc Class A"
-    },
-    {
-      "etf_id": "US-DRVR",
-      "holding_symbol": "TGT",
-      "holding_name": "Target Corp",
-      "weight": 0.0299714,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 9,
-      "holding_name_en": "Target Corp",
-      "holding_name_zh": null,
-      "display_name": "Target Corp",
-      "display_label": "(TGT)Target Corp",
-      "bilingual_name": "Target Corp"
-    },
-    {
-      "etf_id": "US-DRVR",
-      "holding_symbol": "ADP",
-      "holding_name": "Automatic Data Processing Inc",
-      "weight": 0.0293614,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 10,
-      "holding_name_en": "Automatic Data Processing Inc",
-      "holding_name_zh": null,
-      "display_name": "Automatic Data Processing Inc",
-      "display_label": "(ADP)Automatic Data Processing Inc",
-      "bilingual_name": "Automatic Data Processing Inc"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.401725,
-    "top_3_weight": 0.168914
+    "top_10_weight": 0.365228,
+    "top_3_weight": 0.131939
   },
   "research": {
     "tier": "context",

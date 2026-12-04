@@ -51,23 +51,23 @@
   ],
   "metrics": {
     "alpha": {
-      "value": -7.5631,
+      "value": -6.076,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": 2.1603,
+      "value": 3.5857,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 15.4979,
+      "value": 15.3785,
       "unit": "percent"
     },
     "beta": {
-      "value": 0.2047,
+      "value": 0.2008,
       "unit": "ratio"
     },
     "data_years": {
-      "value": 2.9286,
+      "value": 2.9325,
       "unit": "years"
     },
     "max_drawdown": {
@@ -75,29 +75,25 @@
       "unit": "percent"
     },
     "sharpe_ratio": {
-      "value": 0.0426,
+      "value": 0.1356,
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": 2.1603,
+      "value": 3.5857,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 30.5041,
+      "value": 30.5606,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
-    "date": "2026-12-03",
-    "value": 39.25,
+    "date": "2026-12-04",
+    "value": 39.0,
     "currency": "TWD"
   },
   "trend": [
-    {
-      "date": "2023-10-25",
-      "value": 100.0
-    },
     {
       "date": "2023-10-26",
       "value": 100.0
@@ -3117,21 +3113,25 @@
     {
       "date": "2026-12-03",
       "value": 135.16
+    },
+    {
+      "date": "2026-12-04",
+      "value": 134.3
     }
   ],
   "price_history": {
     "first_date": "2023-07-17",
-    "last_date": "2026-12-03",
-    "observations": 824,
+    "last_date": "2026-12-04",
+    "observations": 825,
     "one_year_eligible": true,
     "status": "complete_1y"
   },
   "liquidity": {
-    "as_of": "2026-12-03",
-    "latest_volume": 44503.0,
-    "average_volume_20d": 296754.95,
-    "average_dollar_volume_20d": 11501058.422,
-    "relative_volume_20d": 0.15,
+    "as_of": "2026-12-04",
+    "latest_volume": 133089.0,
+    "average_volume_20d": 277406.65,
+    "average_dollar_volume_20d": 10745694.6395,
+    "relative_volume_20d": 0.4798,
     "currency": "TWD",
     "volume_unit": "shares",
     "observation_count": 20

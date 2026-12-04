@@ -55,15 +55,15 @@
   ],
   "metrics": {
     "alpha": {
-      "value": 1.748,
+      "value": 1.7496,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": 13.9138,
+      "value": 13.9156,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 32.3587,
+      "value": 32.3588,
       "unit": "percent"
     },
     "beta": {
@@ -79,22 +79,22 @@
       "unit": "percent"
     },
     "sharpe_ratio": {
-      "value": 0.3836,
+      "value": 0.3837,
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": 13.9138,
+      "value": 13.9156,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 22.5377,
+      "value": 22.5379,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 33.2435,
+    "value": 33.244,
     "currency": "USD"
   },
   "trend": [
@@ -1864,7 +1864,7 @@
     },
     {
       "date": "2026-12-03",
-      "value": 140.06
+      "value": 140.07
     }
   ],
   "price_history": {
@@ -1876,10 +1876,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 115.0,
-    "average_volume_20d": 815.75,
-    "average_dollar_volume_20d": 25537.96,
-    "relative_volume_20d": 0.141,
+    "latest_volume": 100.0,
+    "average_volume_20d": 815.0,
+    "average_dollar_volume_20d": 25513.0299,
+    "relative_volume_20d": 0.1227,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -1887,26 +1887,12 @@
   "top_holdings": [
     {
       "etf_id": "US-TEMX",
-      "holding_symbol": "005930.KQ",
-      "holding_name": "Samsung Electronics Co Ltd",
-      "weight": 0.12538339,
+      "holding_symbol": "2330.TW",
+      "holding_name": "Taiwan Semiconductor Manufacturing Co Ltd",
+      "weight": 0.11059321,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
-      "holding_name_en": "Samsung Electronics Co Ltd",
-      "holding_name_zh": null,
-      "display_name": "Samsung Electronics Co Ltd",
-      "display_label": "(005930.KQ)Samsung Electronics Co Ltd",
-      "bilingual_name": "Samsung Electronics Co Ltd"
-    },
-    {
-      "etf_id": "US-TEMX",
-      "holding_symbol": "2330.TW",
-      "holding_name": "Taiwan Semiconductor Manufacturing Co Ltd",
-      "weight": 0.1138412,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 2,
       "holding_name_en": "Taiwan Semiconductor Manufacturing Co Ltd",
       "holding_name_zh": "台積電",
       "display_name": "台積電",
@@ -1915,12 +1901,40 @@
     },
     {
       "etf_id": "US-TEMX",
-      "holding_symbol": "000660.KQ",
-      "holding_name": "SK hynix Inc",
-      "weight": 0.0445564,
+      "holding_symbol": "005930.KQ",
+      "holding_name": "Samsung Electronics Co Ltd",
+      "weight": 0.1098279,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 2,
+      "holding_name_en": "Samsung Electronics Co Ltd",
+      "holding_name_zh": null,
+      "display_name": "Samsung Electronics Co Ltd",
+      "display_label": "(005930.KQ)Samsung Electronics Co Ltd",
+      "bilingual_name": "Samsung Electronics Co Ltd"
+    },
+    {
+      "etf_id": "US-TEMX",
+      "holding_symbol": "BAJFINANCE.BO",
+      "holding_name": "Bajaj Finance Ltd",
+      "weight": 0.0420971,
       "as_of": null,
       "source": "yahoo",
       "rank": 3,
+      "holding_name_en": "Bajaj Finance Ltd",
+      "holding_name_zh": null,
+      "display_name": "Bajaj Finance Ltd",
+      "display_label": "(BAJFINANCE.BO)Bajaj Finance Ltd",
+      "bilingual_name": "Bajaj Finance Ltd"
+    },
+    {
+      "etf_id": "US-TEMX",
+      "holding_symbol": "000660.KQ",
+      "holding_name": "SK hynix Inc",
+      "weight": 0.0399611,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 4,
       "holding_name_en": "SK hynix Inc",
       "holding_name_zh": null,
       "display_name": "SK hynix Inc",
@@ -1931,10 +1945,10 @@
       "etf_id": "US-TEMX",
       "holding_symbol": "TSM",
       "holding_name": "Taiwan Semiconductor Manufacturing Co Ltd ADR",
-      "weight": 0.0396846,
+      "weight": 0.0364477,
       "as_of": null,
       "source": "yahoo",
-      "rank": 4,
+      "rank": 5,
       "holding_name_en": "Taiwan Semiconductor Manufacturing Co Ltd ADR",
       "holding_name_zh": "台積電ADR",
       "display_name": "台積電ADR",
@@ -1943,12 +1957,26 @@
     },
     {
       "etf_id": "US-TEMX",
-      "holding_symbol": "DGCXX",
-      "holding_name": "BNY Dreyfus Govt Cash Mgmt Instl",
-      "weight": 0.0375591,
+      "holding_symbol": "BHARTIARTL.NS",
+      "holding_name": "Bharti Airtel Ltd",
+      "weight": 0.0359562,
       "as_of": null,
       "source": "yahoo",
-      "rank": 5,
+      "rank": 6,
+      "holding_name_en": "Bharti Airtel Ltd",
+      "holding_name_zh": null,
+      "display_name": "Bharti Airtel Ltd",
+      "display_label": "(BHARTIARTL.NS)Bharti Airtel Ltd",
+      "bilingual_name": "Bharti Airtel Ltd"
+    },
+    {
+      "etf_id": "US-TEMX",
+      "holding_symbol": "DGCXX",
+      "holding_name": "BNY Dreyfus Govt Cash Mgmt Instl",
+      "weight": 0.0337126,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 7,
       "holding_name_en": "BNY Dreyfus Govt Cash Mgmt Instl",
       "holding_name_zh": null,
       "display_name": "BNY Dreyfus Govt Cash Mgmt Instl",
@@ -1959,10 +1987,10 @@
       "etf_id": "US-TEMX",
       "holding_symbol": "2308.TW",
       "holding_name": "Delta Electronics Inc",
-      "weight": 0.0353918,
+      "weight": 0.0330409,
       "as_of": null,
       "source": "yahoo",
-      "rank": 6,
+      "rank": 8,
       "holding_name_en": "Delta Electronics Inc",
       "holding_name_zh": "台達電",
       "display_name": "台達電",
@@ -1971,26 +1999,12 @@
     },
     {
       "etf_id": "US-TEMX",
-      "holding_symbol": "BAJFINANCE.BO",
-      "holding_name": "Bajaj Finance Ltd",
-      "weight": 0.0343108,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 7,
-      "holding_name_en": "Bajaj Finance Ltd",
-      "holding_name_zh": null,
-      "display_name": "Bajaj Finance Ltd",
-      "display_label": "(BAJFINANCE.BO)Bajaj Finance Ltd",
-      "bilingual_name": "Bajaj Finance Ltd"
-    },
-    {
-      "etf_id": "US-TEMX",
       "holding_symbol": "KSPI",
       "holding_name": "Kaspi.kz JSC ADS",
-      "weight": 0.032784,
+      "weight": 0.0329079,
       "as_of": null,
       "source": "yahoo",
-      "rank": 8,
+      "rank": 9,
       "holding_name_en": "Kaspi.kz JSC ADS",
       "holding_name_zh": null,
       "display_name": "Kaspi.kz JSC ADS",
@@ -2001,35 +2015,21 @@
       "etf_id": "US-TEMX",
       "holding_symbol": "402340.KQ",
       "holding_name": "SK Square",
-      "weight": 0.0319819,
+      "weight": 0.0282252,
       "as_of": null,
       "source": "yahoo",
-      "rank": 9,
+      "rank": 10,
       "holding_name_en": "SK Square",
       "holding_name_zh": null,
       "display_name": "SK Square",
       "display_label": "(402340.KQ)SK Square",
       "bilingual_name": "SK Square"
-    },
-    {
-      "etf_id": "US-TEMX",
-      "holding_symbol": "BHARTIARTL.NS",
-      "holding_name": "Bharti Airtel Ltd",
-      "weight": 0.0314931,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 10,
-      "holding_name_en": "Bharti Airtel Ltd",
-      "holding_name_zh": null,
-      "display_name": "Bharti Airtel Ltd",
-      "display_label": "(BHARTIARTL.NS)Bharti Airtel Ltd",
-      "bilingual_name": "Bharti Airtel Ltd"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.526986,
-    "top_3_weight": 0.283781
+    "top_10_weight": 0.50277,
+    "top_3_weight": 0.262518
   },
   "research": {
     "tier": "context",

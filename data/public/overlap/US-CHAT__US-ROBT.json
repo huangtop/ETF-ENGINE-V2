@@ -1,7 +1,20 @@
 {
   "left_etf_id": "US-CHAT",
   "right_etf_id": "US-ROBT",
-  "overlap_ratio": 0,
-  "shared_holdings_count": 0,
-  "shared_holdings": []
+  "overlap_ratio": 0.038915,
+  "shared_holdings_count": 2,
+  "shared_holdings": [
+    {
+      "holding_symbol": "META",
+      "left_weight": 0.048749,
+      "right_weight": 0.019631,
+      "overlap_weight": 0.019631
+    },
+    {
+      "holding_symbol": "NET",
+      "left_weight": 0.042235,
+      "right_weight": 0.019284,
+      "overlap_weight": 0.019284
+    }
+  ]
 }

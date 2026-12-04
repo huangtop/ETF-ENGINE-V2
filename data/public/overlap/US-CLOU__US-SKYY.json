@@ -1,7 +1,20 @@
 {
   "left_etf_id": "US-CLOU",
   "right_etf_id": "US-SKYY",
-  "overlap_ratio": 0,
-  "shared_holdings_count": 0,
-  "shared_holdings": []
+  "overlap_ratio": 0.054548,
+  "shared_holdings_count": 2,
+  "shared_holdings": [
+    {
+      "holding_symbol": "NET",
+      "left_weight": 0.052319,
+      "right_weight": 0.027848,
+      "overlap_weight": 0.027848
+    },
+    {
+      "holding_symbol": "DOCN",
+      "left_weight": 0.041958,
+      "right_weight": 0.0267,
+      "overlap_weight": 0.0267
+    }
+  ]
 }

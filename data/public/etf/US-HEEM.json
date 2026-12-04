@@ -3128,10 +3128,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 6375.0,
-    "average_volume_20d": 37573.75,
-    "average_dollar_volume_20d": 1376315.0265,
-    "relative_volume_20d": 0.1697,
+    "latest_volume": 6400.0,
+    "average_volume_20d": 37575.0,
+    "average_dollar_volume_20d": 1376363.039,
+    "relative_volume_20d": 0.1703,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -3141,7 +3141,7 @@
       "etf_id": "US-HEEM",
       "holding_symbol": "EEM",
       "holding_name": "iShares MSCI Emerging Markets ETF",
-      "weight": 0.9992266,
+      "weight": 0.0100017,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -3150,12 +3150,26 @@
       "display_name": "iShares MSCI Emerging Markets ETF",
       "display_label": "(EEM)iShares MSCI Emerging Markets ETF",
       "bilingual_name": "iShares MSCI Emerging Markets ETF"
+    },
+    {
+      "etf_id": "US-HEEM",
+      "holding_symbol": "XTSLA",
+      "holding_name": "BlackRock Cash Funds Treasury SL Agency",
+      "weight": 0.0011191,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 2,
+      "holding_name_en": "BlackRock Cash Funds Treasury SL Agency",
+      "holding_name_zh": null,
+      "display_name": "BlackRock Cash Funds Treasury SL Agency",
+      "display_label": "(XTSLA)BlackRock Cash Funds Treasury SL Agency",
+      "bilingual_name": "BlackRock Cash Funds Treasury SL Agency"
     }
   ],
   "holdings_summary": {
-    "holding_count": 1,
-    "top_10_weight": 0.999227,
-    "top_3_weight": 0.999227
+    "holding_count": 2,
+    "top_10_weight": 0.011121,
+    "top_3_weight": 0.011121
   },
   "research": {
     "tier": "context",

@@ -63,11 +63,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": 13.2458,
+      "value": 13.2445,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": 17.6308,
+      "value": 17.6293,
       "unit": "percent"
     },
     "annualized_volatility": {
@@ -87,11 +87,11 @@
       "unit": "percent"
     },
     "sharpe_ratio": {
-      "value": 1.4388,
+      "value": 1.4386,
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": 17.6308,
+      "value": 17.6293,
       "unit": "percent"
     },
     "tracking_error": {
@@ -102,7 +102,7 @@
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 76.881,
+    "value": 76.88,
     "currency": "USD"
   },
   "trend": [
@@ -3140,10 +3140,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 46310.0,
-    "average_volume_20d": 10895.5,
-    "average_dollar_volume_20d": 837281.4533,
-    "relative_volume_20d": 4.2504,
+    "latest_volume": 46300.0,
+    "average_volume_20d": 10895.0,
+    "average_dollar_volume_20d": 837240.6991,
+    "relative_volume_20d": 4.2497,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -3151,40 +3151,12 @@
   "top_holdings": [
     {
       "etf_id": "US-SPVM",
-      "holding_symbol": "PSX",
-      "holding_name": "Phillips 66",
-      "weight": 0.0195608,
+      "holding_symbol": "ALL",
+      "holding_name": "Allstate Corp",
+      "weight": 0.0184339,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
-      "holding_name_en": "Phillips 66",
-      "holding_name_zh": null,
-      "display_name": "Phillips 66",
-      "display_label": "(PSX)Phillips 66",
-      "bilingual_name": "Phillips 66"
-    },
-    {
-      "etf_id": "US-SPVM",
-      "holding_symbol": "MPC",
-      "holding_name": "Marathon Petroleum Corp",
-      "weight": 0.0189838,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 2,
-      "holding_name_en": "Marathon Petroleum Corp",
-      "holding_name_zh": null,
-      "display_name": "Marathon Petroleum Corp",
-      "display_label": "(MPC)Marathon Petroleum Corp",
-      "bilingual_name": "Marathon Petroleum Corp"
-    },
-    {
-      "etf_id": "US-SPVM",
-      "holding_symbol": "ALL",
-      "holding_name": "Allstate Corp",
-      "weight": 0.0177938,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 3,
       "holding_name_en": "Allstate Corp",
       "holding_name_zh": null,
       "display_name": "Allstate Corp",
@@ -3193,40 +3165,12 @@
     },
     {
       "etf_id": "US-SPVM",
-      "holding_symbol": "APA",
-      "holding_name": "APA Corp",
-      "weight": 0.0175046,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 4,
-      "holding_name_en": "APA Corp",
-      "holding_name_zh": null,
-      "display_name": "APA Corp",
-      "display_label": "(APA)APA Corp",
-      "bilingual_name": "APA Corp"
-    },
-    {
-      "etf_id": "US-SPVM",
-      "holding_symbol": "GM",
-      "holding_name": "General Motors Co",
-      "weight": 0.017428,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 5,
-      "holding_name_en": "General Motors Co",
-      "holding_name_zh": null,
-      "display_name": "General Motors Co",
-      "display_label": "(GM)General Motors Co",
-      "bilingual_name": "General Motors Co"
-    },
-    {
-      "etf_id": "US-SPVM",
       "holding_symbol": "TRV",
       "holding_name": "The Travelers Companies Inc",
-      "weight": 0.0169019,
+      "weight": 0.0174338,
       "as_of": null,
       "source": "yahoo",
-      "rank": 6,
+      "rank": 2,
       "holding_name_en": "The Travelers Companies Inc",
       "holding_name_zh": null,
       "display_name": "The Travelers Companies Inc",
@@ -3235,26 +3179,54 @@
     },
     {
       "etf_id": "US-SPVM",
-      "holding_symbol": "VLO",
-      "holding_name": "Valero Energy Corp",
-      "weight": 0.0167031,
+      "holding_symbol": "PSX",
+      "holding_name": "Phillips 66",
+      "weight": 0.0172193,
       "as_of": null,
       "source": "yahoo",
-      "rank": 7,
-      "holding_name_en": "Valero Energy Corp",
+      "rank": 3,
+      "holding_name_en": "Phillips 66",
       "holding_name_zh": null,
-      "display_name": "Valero Energy Corp",
-      "display_label": "(VLO)Valero Energy Corp",
-      "bilingual_name": "Valero Energy Corp"
+      "display_name": "Phillips 66",
+      "display_label": "(PSX)Phillips 66",
+      "bilingual_name": "Phillips 66"
+    },
+    {
+      "etf_id": "US-SPVM",
+      "holding_symbol": "GM",
+      "holding_name": "General Motors Co",
+      "weight": 0.0170461,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 4,
+      "holding_name_en": "General Motors Co",
+      "holding_name_zh": null,
+      "display_name": "General Motors Co",
+      "display_label": "(GM)General Motors Co",
+      "bilingual_name": "General Motors Co"
+    },
+    {
+      "etf_id": "US-SPVM",
+      "holding_symbol": "MPC",
+      "holding_name": "Marathon Petroleum Corp",
+      "weight": 0.0160621,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 5,
+      "holding_name_en": "Marathon Petroleum Corp",
+      "holding_name_zh": null,
+      "display_name": "Marathon Petroleum Corp",
+      "display_label": "(MPC)Marathon Petroleum Corp",
+      "bilingual_name": "Marathon Petroleum Corp"
     },
     {
       "etf_id": "US-SPVM",
       "holding_symbol": "SWK",
       "holding_name": "Stanley Black & Decker Inc",
-      "weight": 0.0148243,
+      "weight": 0.0159812,
       "as_of": null,
       "source": "yahoo",
-      "rank": 8,
+      "rank": 6,
       "holding_name_en": "Stanley Black & Decker Inc",
       "holding_name_zh": null,
       "display_name": "Stanley Black & Decker Inc",
@@ -3263,23 +3235,51 @@
     },
     {
       "etf_id": "US-SPVM",
-      "holding_symbol": "UAL",
-      "holding_name": "United Airlines Holdings Inc",
-      "weight": 0.0144656,
+      "holding_symbol": "TGT",
+      "holding_name": "Target Corp",
+      "weight": 0.0158998,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 7,
+      "holding_name_en": "Target Corp",
+      "holding_name_zh": null,
+      "display_name": "Target Corp",
+      "display_label": "(TGT)Target Corp",
+      "bilingual_name": "Target Corp"
+    },
+    {
+      "etf_id": "US-SPVM",
+      "holding_symbol": "APA",
+      "holding_name": "APA Corp",
+      "weight": 0.0156933,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 8,
+      "holding_name_en": "APA Corp",
+      "holding_name_zh": null,
+      "display_name": "APA Corp",
+      "display_label": "(APA)APA Corp",
+      "bilingual_name": "APA Corp"
+    },
+    {
+      "etf_id": "US-SPVM",
+      "holding_symbol": "MCK",
+      "holding_name": "McKesson Corp",
+      "weight": 0.0155081,
       "as_of": null,
       "source": "yahoo",
       "rank": 9,
-      "holding_name_en": "United Airlines Holdings Inc",
+      "holding_name_en": "McKesson Corp",
       "holding_name_zh": null,
-      "display_name": "United Airlines Holdings Inc",
-      "display_label": "(UAL)United Airlines Holdings Inc",
-      "bilingual_name": "United Airlines Holdings Inc"
+      "display_name": "McKesson Corp",
+      "display_label": "(MCK)McKesson Corp",
+      "bilingual_name": "McKesson Corp"
     },
     {
       "etf_id": "US-SPVM",
       "holding_symbol": "DG",
       "holding_name": "Dollar General Corp",
-      "weight": 0.01435,
+      "weight": 0.0151497,
       "as_of": null,
       "source": "yahoo",
       "rank": 10,
@@ -3292,8 +3292,8 @@
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.168516,
-    "top_3_weight": 0.056338
+    "top_10_weight": 0.164427,
+    "top_3_weight": 0.053087
   },
   "research": {
     "tier": "context",

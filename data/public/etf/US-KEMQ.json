@@ -51,11 +51,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": -19.994,
+      "value": -19.9954,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": -9.8681,
+      "value": -9.8693,
       "unit": "percent"
     },
     "annualized_volatility": {
@@ -79,18 +79,18 @@
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": -9.8681,
+      "value": -9.8693,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 19.9122,
+      "value": 19.9123,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 21.9383,
+    "value": 21.938,
     "currency": "USD"
   },
   "trend": [
@@ -3128,10 +3128,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 708.0,
-    "average_volume_20d": 3110.4,
-    "average_dollar_volume_20d": 66930.1297,
-    "relative_volume_20d": 0.2276,
+    "latest_volume": 700.0,
+    "average_volume_20d": 3110.0,
+    "average_dollar_volume_20d": 66921.3439,
+    "relative_volume_20d": 0.2251,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -3141,7 +3141,7 @@
       "etf_id": "US-KEMQ",
       "holding_symbol": "PDD",
       "holding_name": "PDD Holdings Inc ADR",
-      "weight": 0.0393836,
+      "weight": 0.045239,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -3153,12 +3153,26 @@
     },
     {
       "etf_id": "US-KEMQ",
-      "holding_symbol": "9999.HK",
-      "holding_name": "NetEase Inc Ordinary Shares",
-      "weight": 0.0374793,
+      "holding_symbol": "MEESHO.NS",
+      "holding_name": "Meesho Ltd",
+      "weight": 0.0373952,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
+      "holding_name_en": "Meesho Ltd",
+      "holding_name_zh": null,
+      "display_name": "Meesho Ltd",
+      "display_label": "(MEESHO.NS)Meesho Ltd",
+      "bilingual_name": "Meesho Ltd"
+    },
+    {
+      "etf_id": "US-KEMQ",
+      "holding_symbol": "9999.HK",
+      "holding_name": "NetEase Inc Ordinary Shares",
+      "weight": 0.0361384,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 3,
       "holding_name_en": "NetEase Inc Ordinary Shares",
       "holding_name_zh": null,
       "display_name": "NetEase Inc Ordinary Shares",
@@ -3167,37 +3181,23 @@
     },
     {
       "etf_id": "US-KEMQ",
-      "holding_symbol": "2330.TW",
-      "holding_name": "Taiwan Semiconductor Manufacturing Co Ltd",
-      "weight": 0.0369657,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 3,
-      "holding_name_en": "Taiwan Semiconductor Manufacturing Co Ltd",
-      "holding_name_zh": "台積電",
-      "display_name": "台積電",
-      "display_label": "(2330.TW)台積電",
-      "bilingual_name": "Taiwan Semiconductor Manufacturing Co Ltd（台積電）"
-    },
-    {
-      "etf_id": "US-KEMQ",
-      "holding_symbol": "PRX.AS",
-      "holding_name": "Prosus NV Ordinary Shares - Class N",
-      "weight": 0.0363214,
+      "holding_symbol": "ETERNAL.BO",
+      "holding_name": "Eternal Ltd",
+      "weight": 0.03567,
       "as_of": null,
       "source": "yahoo",
       "rank": 4,
-      "holding_name_en": "Prosus NV Ordinary Shares - Class N",
+      "holding_name_en": "Eternal Ltd",
       "holding_name_zh": null,
-      "display_name": "Prosus NV Ordinary Shares - Class N",
-      "display_label": "(PRX.AS)Prosus NV Ordinary Shares - Class N",
-      "bilingual_name": "Prosus NV Ordinary Shares - Class N"
+      "display_name": "Eternal Ltd",
+      "display_label": "(ETERNAL.BO)Eternal Ltd",
+      "bilingual_name": "Eternal Ltd"
     },
     {
       "etf_id": "US-KEMQ",
       "holding_symbol": "3690.HK",
       "holding_name": "Meituan Class B",
-      "weight": 0.0354348,
+      "weight": 0.0349485,
       "as_of": null,
       "source": "yahoo",
       "rank": 5,
@@ -3209,26 +3209,12 @@
     },
     {
       "etf_id": "US-KEMQ",
-      "holding_symbol": "9988.HK",
-      "holding_name": "Alibaba Group Holding Ltd Ordinary Shares",
-      "weight": 0.0353948,
+      "holding_symbol": "0700.HK",
+      "holding_name": "Tencent Holdings Ltd",
+      "weight": 0.0336349,
       "as_of": null,
       "source": "yahoo",
       "rank": 6,
-      "holding_name_en": "Alibaba Group Holding Ltd Ordinary Shares",
-      "holding_name_zh": null,
-      "display_name": "Alibaba Group Holding Ltd Ordinary Shares",
-      "display_label": "(9988.HK)Alibaba Group Holding Ltd Ordinary Shares",
-      "bilingual_name": "Alibaba Group Holding Ltd Ordinary Shares"
-    },
-    {
-      "etf_id": "US-KEMQ",
-      "holding_symbol": "0700.HK",
-      "holding_name": "Tencent Holdings Ltd",
-      "weight": 0.0349753,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 7,
       "holding_name_en": "Tencent Holdings Ltd",
       "holding_name_zh": null,
       "display_name": "Tencent Holdings Ltd",
@@ -3237,12 +3223,40 @@
     },
     {
       "etf_id": "US-KEMQ",
-      "holding_symbol": "MELI",
-      "holding_name": "MercadoLibre Inc",
-      "weight": 0.0337149,
+      "holding_symbol": "9988.HK",
+      "holding_name": "Alibaba Group Holding Ltd Ordinary Shares",
+      "weight": 0.0333353,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 7,
+      "holding_name_en": "Alibaba Group Holding Ltd Ordinary Shares",
+      "holding_name_zh": null,
+      "display_name": "Alibaba Group Holding Ltd Ordinary Shares",
+      "display_label": "(9988.HK)Alibaba Group Holding Ltd Ordinary Shares",
+      "bilingual_name": "Alibaba Group Holding Ltd Ordinary Shares"
+    },
+    {
+      "etf_id": "US-KEMQ",
+      "holding_symbol": "2330.TW",
+      "holding_name": "Taiwan Semiconductor Manufacturing Co Ltd",
+      "weight": 0.0329023,
       "as_of": null,
       "source": "yahoo",
       "rank": 8,
+      "holding_name_en": "Taiwan Semiconductor Manufacturing Co Ltd",
+      "holding_name_zh": "台積電",
+      "display_name": "台積電",
+      "display_label": "(2330.TW)台積電",
+      "bilingual_name": "Taiwan Semiconductor Manufacturing Co Ltd（台積電）"
+    },
+    {
+      "etf_id": "US-KEMQ",
+      "holding_symbol": "MELI",
+      "holding_name": "MercadoLibre Inc",
+      "weight": 0.0328372,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 9,
       "holding_name_en": "MercadoLibre Inc",
       "holding_name_zh": null,
       "display_name": "MercadoLibre Inc",
@@ -3251,37 +3265,23 @@
     },
     {
       "etf_id": "US-KEMQ",
-      "holding_symbol": "000660.KQ",
-      "holding_name": "SK hynix Inc",
-      "weight": 0.0313395,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 9,
-      "holding_name_en": "SK hynix Inc",
-      "holding_name_zh": null,
-      "display_name": "SK hynix Inc",
-      "display_label": "(000660.KQ)SK hynix Inc",
-      "bilingual_name": "SK hynix Inc"
-    },
-    {
-      "etf_id": "US-KEMQ",
-      "holding_symbol": "ETERNAL.BO",
-      "holding_name": "Eternal Ltd",
-      "weight": 0.0304659,
+      "holding_symbol": "PRX.AS",
+      "holding_name": "Prosus NV Ordinary Shares - Class N",
+      "weight": 0.0327429,
       "as_of": null,
       "source": "yahoo",
       "rank": 10,
-      "holding_name_en": "Eternal Ltd",
+      "holding_name_en": "Prosus NV Ordinary Shares - Class N",
       "holding_name_zh": null,
-      "display_name": "Eternal Ltd",
-      "display_label": "(ETERNAL.BO)Eternal Ltd",
-      "bilingual_name": "Eternal Ltd"
+      "display_name": "Prosus NV Ordinary Shares - Class N",
+      "display_label": "(PRX.AS)Prosus NV Ordinary Shares - Class N",
+      "bilingual_name": "Prosus NV Ordinary Shares - Class N"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.351475,
-    "top_3_weight": 0.113829
+    "top_10_weight": 0.354844,
+    "top_3_weight": 0.118773
   },
   "research": {
     "tier": "context",

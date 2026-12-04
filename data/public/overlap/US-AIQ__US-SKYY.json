@@ -1,26 +1,32 @@
 {
   "left_etf_id": "US-AIQ",
   "right_etf_id": "US-SKYY",
-  "overlap_ratio": 0.097064,
-  "shared_holdings_count": 3,
+  "overlap_ratio": 0.127025,
+  "shared_holdings_count": 4,
   "shared_holdings": [
     {
       "holding_symbol": "MSFT",
-      "left_weight": 0.039772,
-      "right_weight": 0.035501,
-      "overlap_weight": 0.035501
-    },
-    {
-      "holding_symbol": "ORCL",
-      "left_weight": 0.031653,
-      "right_weight": 0.031793,
-      "overlap_weight": 0.031653
+      "left_weight": 0.038924,
+      "right_weight": 0.036896,
+      "overlap_weight": 0.036896
     },
     {
       "holding_symbol": "AMZN",
-      "left_weight": 0.02991,
-      "right_weight": 0.031881,
-      "overlap_weight": 0.02991
+      "left_weight": 0.033758,
+      "right_weight": 0.038264,
+      "overlap_weight": 0.033758
+    },
+    {
+      "holding_symbol": "GOOGL",
+      "left_weight": 0.028324,
+      "right_weight": 0.033413,
+      "overlap_weight": 0.028324
+    },
+    {
+      "holding_symbol": "ORCL",
+      "left_weight": 0.028047,
+      "right_weight": 0.028452,
+      "overlap_weight": 0.028047
     }
   ]
 }

@@ -51,11 +51,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": -3.5881,
+      "value": -3.5877,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": 7.9086,
+      "value": 7.9091,
       "unit": "percent"
     },
     "annualized_volatility": {
@@ -79,7 +79,7 @@
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": 7.9086,
+      "value": 7.9091,
       "unit": "percent"
     },
     "tracking_error": {
@@ -90,7 +90,7 @@
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 24.3019,
+    "value": 24.302,
     "currency": "USD"
   },
   "trend": [
@@ -1368,10 +1368,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 2973.0,
-    "average_volume_20d": 4633.65,
-    "average_dollar_volume_20d": 106281.0681,
-    "relative_volume_20d": 0.6416,
+    "latest_volume": 3000.0,
+    "average_volume_20d": 4635.0,
+    "average_dollar_volume_20d": 106313.8905,
+    "relative_volume_20d": 0.6472,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -1381,7 +1381,7 @@
       "etf_id": "US-AGIQ",
       "holding_symbol": "TSLA",
       "holding_name": "Tesla Inc",
-      "weight": 0.0729341,
+      "weight": 0.0798425,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -1393,12 +1393,26 @@
     },
     {
       "etf_id": "US-AGIQ",
-      "holding_symbol": "CRWD",
-      "holding_name": "CrowdStrike Holdings Inc Class A",
-      "weight": 0.0634158,
+      "holding_symbol": "PANW",
+      "holding_name": "Palo Alto Networks Inc",
+      "weight": 0.0646693,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
+      "holding_name_en": "Palo Alto Networks Inc",
+      "holding_name_zh": "Palo Alto Networks",
+      "display_name": "Palo Alto Networks",
+      "display_label": "(PANW)Palo Alto Networks",
+      "bilingual_name": "Palo Alto Networks Inc（Palo Alto Networks）"
+    },
+    {
+      "etf_id": "US-AGIQ",
+      "holding_symbol": "CRWD",
+      "holding_name": "CrowdStrike Holdings Inc Class A",
+      "weight": 0.0630176,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 3,
       "holding_name_en": "CrowdStrike Holdings Inc Class A",
       "holding_name_zh": "CrowdStrike",
       "display_name": "CrowdStrike",
@@ -1409,10 +1423,10 @@
       "etf_id": "US-AGIQ",
       "holding_symbol": "ISRG",
       "holding_name": "Intuitive Surgical Inc",
-      "weight": 0.0590239,
+      "weight": 0.0619811,
       "as_of": null,
       "source": "yahoo",
-      "rank": 3,
+      "rank": 4,
       "holding_name_en": "Intuitive Surgical Inc",
       "holding_name_zh": "直覺外科",
       "display_name": "直覺外科",
@@ -1421,37 +1435,23 @@
     },
     {
       "etf_id": "US-AGIQ",
-      "holding_symbol": "NVDA",
-      "holding_name": "NVIDIA Corp",
-      "weight": 0.0574226,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 4,
-      "holding_name_en": "NVIDIA Corp",
-      "holding_name_zh": "輝達",
-      "display_name": "輝達",
-      "display_label": "(NVDA)輝達",
-      "bilingual_name": "NVIDIA Corp（輝達）"
-    },
-    {
-      "etf_id": "US-AGIQ",
-      "holding_symbol": "PLTR",
-      "holding_name": "Palantir Technologies Inc Ordinary Shares - Class A",
-      "weight": 0.0568887,
+      "holding_symbol": "GOOG",
+      "holding_name": "Alphabet Inc Class C",
+      "weight": 0.0594901,
       "as_of": null,
       "source": "yahoo",
       "rank": 5,
-      "holding_name_en": "Palantir Technologies Inc Ordinary Shares - Class A",
-      "holding_name_zh": "Palantir Technologies",
-      "display_name": "Palantir Technologies",
-      "display_label": "(PLTR)Palantir Technologies",
-      "bilingual_name": "Palantir Technologies Inc Ordinary Shares - Class A（Palantir Technologies）"
+      "holding_name_en": "Alphabet Inc Class C",
+      "holding_name_zh": "Alphabet C類股",
+      "display_name": "Alphabet C類股",
+      "display_label": "(GOOG)Alphabet C類股",
+      "bilingual_name": "Alphabet Inc Class C（Alphabet C類股）"
     },
     {
       "etf_id": "US-AGIQ",
       "holding_symbol": "TMO",
       "holding_name": "Thermo Fisher Scientific Inc",
-      "weight": 0.0562419,
+      "weight": 0.0587209,
       "as_of": null,
       "source": "yahoo",
       "rank": 6,
@@ -1463,65 +1463,65 @@
     },
     {
       "etf_id": "US-AGIQ",
-      "holding_symbol": "PANW",
-      "holding_name": "Palo Alto Networks Inc",
-      "weight": 0.0553664,
+      "holding_symbol": "QCOM",
+      "holding_name": "Qualcomm Inc",
+      "weight": 0.0578532,
       "as_of": null,
       "source": "yahoo",
       "rank": 7,
-      "holding_name_en": "Palo Alto Networks Inc",
-      "holding_name_zh": "Palo Alto Networks",
-      "display_name": "Palo Alto Networks",
-      "display_label": "(PANW)Palo Alto Networks",
-      "bilingual_name": "Palo Alto Networks Inc（Palo Alto Networks）"
-    },
-    {
-      "etf_id": "US-AGIQ",
-      "holding_symbol": "GOOG",
-      "holding_name": "Alphabet Inc Class C",
-      "weight": 0.0536214,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 8,
-      "holding_name_en": "Alphabet Inc Class C",
-      "holding_name_zh": "Alphabet C類股",
-      "display_name": "Alphabet C類股",
-      "display_label": "(GOOG)Alphabet C類股",
-      "bilingual_name": "Alphabet Inc Class C（Alphabet C類股）"
-    },
-    {
-      "etf_id": "US-AGIQ",
-      "holding_symbol": "ILMN",
-      "holding_name": "Illumina Inc",
-      "weight": 0.0528202,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 9,
-      "holding_name_en": "Illumina Inc",
-      "holding_name_zh": null,
-      "display_name": "Illumina Inc",
-      "display_label": "(ILMN)Illumina Inc",
-      "bilingual_name": "Illumina Inc"
-    },
-    {
-      "etf_id": "US-AGIQ",
-      "holding_symbol": "QCOM",
-      "holding_name": "Qualcomm Inc",
-      "weight": 0.0527848,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 10,
       "holding_name_en": "Qualcomm Inc",
       "holding_name_zh": "高通",
       "display_name": "高通",
       "display_label": "(QCOM)高通",
       "bilingual_name": "Qualcomm Inc（高通）"
+    },
+    {
+      "etf_id": "US-AGIQ",
+      "holding_symbol": "PLTR",
+      "holding_name": "Palantir Technologies Inc Ordinary Shares - Class A",
+      "weight": 0.0550434,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 8,
+      "holding_name_en": "Palantir Technologies Inc Ordinary Shares - Class A",
+      "holding_name_zh": "Palantir Technologies",
+      "display_name": "Palantir Technologies",
+      "display_label": "(PLTR)Palantir Technologies",
+      "bilingual_name": "Palantir Technologies Inc Ordinary Shares - Class A（Palantir Technologies）"
+    },
+    {
+      "etf_id": "US-AGIQ",
+      "holding_symbol": "ANET",
+      "holding_name": "Arista Networks Inc",
+      "weight": 0.0503042,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 9,
+      "holding_name_en": "Arista Networks Inc",
+      "holding_name_zh": null,
+      "display_name": "Arista Networks Inc",
+      "display_label": "(ANET)Arista Networks Inc",
+      "bilingual_name": "Arista Networks Inc"
+    },
+    {
+      "etf_id": "US-AGIQ",
+      "holding_symbol": "DE",
+      "holding_name": "Deere & Co",
+      "weight": 0.0499481,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 10,
+      "holding_name_en": "Deere & Co",
+      "holding_name_zh": null,
+      "display_name": "Deere & Co",
+      "display_label": "(DE)Deere & Co",
+      "bilingual_name": "Deere & Co"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.58052,
-    "top_3_weight": 0.195374
+    "top_10_weight": 0.60087,
+    "top_3_weight": 0.207529
   },
   "research": {
     "tier": "context",

@@ -55,11 +55,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": 8.8639,
+      "value": 8.8676,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": 15.3019,
+      "value": 15.3062,
       "unit": "percent"
     },
     "annualized_volatility": {
@@ -79,11 +79,11 @@
       "unit": "percent"
     },
     "sharpe_ratio": {
-      "value": 0.9459,
+      "value": 0.9462,
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": 15.3019,
+      "value": 15.3062,
       "unit": "percent"
     },
     "tracking_error": {
@@ -94,7 +94,7 @@
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 77.7971,
+    "value": 77.8,
     "currency": "USD"
   },
   "trend": [
@@ -3132,10 +3132,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 10597.0,
-    "average_volume_20d": 11314.85,
-    "average_dollar_volume_20d": 877940.0969,
-    "relative_volume_20d": 0.9366,
+    "latest_volume": 10600.0,
+    "average_volume_20d": 11315.0,
+    "average_dollar_volume_20d": 877953.3071,
+    "relative_volume_20d": 0.9368,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -3143,26 +3143,12 @@
   "top_holdings": [
     {
       "etf_id": "US-ISCV",
-      "holding_symbol": "SWKS",
-      "holding_name": "Skyworks Solutions Inc",
-      "weight": 0.0066701,
+      "holding_symbol": "BBY",
+      "holding_name": "Best Buy Co Inc",
+      "weight": 0.0066058,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
-      "holding_name_en": "Skyworks Solutions Inc",
-      "holding_name_zh": null,
-      "display_name": "Skyworks Solutions Inc",
-      "display_label": "(SWKS)Skyworks Solutions Inc",
-      "bilingual_name": "Skyworks Solutions Inc"
-    },
-    {
-      "etf_id": "US-ISCV",
-      "holding_symbol": "BBY",
-      "holding_name": "Best Buy Co Inc",
-      "weight": 0.0060583,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 2,
       "holding_name_en": "Best Buy Co Inc",
       "holding_name_zh": null,
       "display_name": "Best Buy Co Inc",
@@ -3171,26 +3157,54 @@
     },
     {
       "etf_id": "US-ISCV",
-      "holding_symbol": "APA",
-      "holding_name": "APA Corp",
-      "weight": 0.005759,
+      "holding_symbol": "SWKS",
+      "holding_name": "Skyworks Solutions Inc",
+      "weight": 0.006571,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 2,
+      "holding_name_en": "Skyworks Solutions Inc",
+      "holding_name_zh": null,
+      "display_name": "Skyworks Solutions Inc",
+      "display_label": "(SWKS)Skyworks Solutions Inc",
+      "bilingual_name": "Skyworks Solutions Inc"
+    },
+    {
+      "etf_id": "US-ISCV",
+      "holding_symbol": "RGA",
+      "holding_name": "Reinsurance Group of America Inc",
+      "weight": 0.0058181,
       "as_of": null,
       "source": "yahoo",
       "rank": 3,
-      "holding_name_en": "APA Corp",
+      "holding_name_en": "Reinsurance Group of America Inc",
       "holding_name_zh": null,
-      "display_name": "APA Corp",
-      "display_label": "(APA)APA Corp",
-      "bilingual_name": "APA Corp"
+      "display_name": "Reinsurance Group of America Inc",
+      "display_label": "(RGA)Reinsurance Group of America Inc",
+      "bilingual_name": "Reinsurance Group of America Inc"
+    },
+    {
+      "etf_id": "US-ISCV",
+      "holding_symbol": "JLL",
+      "holding_name": "Jones Lang LaSalle Inc",
+      "weight": 0.0055978,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 4,
+      "holding_name_en": "Jones Lang LaSalle Inc",
+      "holding_name_zh": null,
+      "display_name": "Jones Lang LaSalle Inc",
+      "display_label": "(JLL)Jones Lang LaSalle Inc",
+      "bilingual_name": "Jones Lang LaSalle Inc"
     },
     {
       "etf_id": "US-ISCV",
       "holding_symbol": "HST",
       "holding_name": "Host Hotels & Resorts Inc",
-      "weight": 0.0055526,
+      "weight": 0.0055468,
       "as_of": null,
       "source": "yahoo",
-      "rank": 4,
+      "rank": 5,
       "holding_name_en": "Host Hotels & Resorts Inc",
       "holding_name_zh": null,
       "display_name": "Host Hotels & Resorts Inc",
@@ -3201,10 +3215,10 @@
       "etf_id": "US-ISCV",
       "holding_symbol": "CRL",
       "holding_name": "Charles River Laboratories International Inc",
-      "weight": 0.005546,
+      "weight": 0.0054326,
       "as_of": null,
       "source": "yahoo",
-      "rank": 5,
+      "rank": 6,
       "holding_name_en": "Charles River Laboratories International Inc",
       "holding_name_zh": null,
       "display_name": "Charles River Laboratories International Inc",
@@ -3213,54 +3227,26 @@
     },
     {
       "etf_id": "US-ISCV",
-      "holding_symbol": "RGA",
-      "holding_name": "Reinsurance Group of America Inc",
-      "weight": 0.0054931,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 6,
-      "holding_name_en": "Reinsurance Group of America Inc",
-      "holding_name_zh": null,
-      "display_name": "Reinsurance Group of America Inc",
-      "display_label": "(RGA)Reinsurance Group of America Inc",
-      "bilingual_name": "Reinsurance Group of America Inc"
-    },
-    {
-      "etf_id": "US-ISCV",
-      "holding_symbol": "DINO",
-      "holding_name": "HF Sinclair Corp",
-      "weight": 0.0054604,
+      "holding_symbol": "SWK",
+      "holding_name": "Stanley Black & Decker Inc",
+      "weight": 0.0054248,
       "as_of": null,
       "source": "yahoo",
       "rank": 7,
-      "holding_name_en": "HF Sinclair Corp",
+      "holding_name_en": "Stanley Black & Decker Inc",
       "holding_name_zh": null,
-      "display_name": "HF Sinclair Corp",
-      "display_label": "(DINO)HF Sinclair Corp",
-      "bilingual_name": "HF Sinclair Corp"
-    },
-    {
-      "etf_id": "US-ISCV",
-      "holding_symbol": "JLL",
-      "holding_name": "Jones Lang LaSalle Inc",
-      "weight": 0.0053924,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 8,
-      "holding_name_en": "Jones Lang LaSalle Inc",
-      "holding_name_zh": null,
-      "display_name": "Jones Lang LaSalle Inc",
-      "display_label": "(JLL)Jones Lang LaSalle Inc",
-      "bilingual_name": "Jones Lang LaSalle Inc"
+      "display_name": "Stanley Black & Decker Inc",
+      "display_label": "(SWK)Stanley Black & Decker Inc",
+      "bilingual_name": "Stanley Black & Decker Inc"
     },
     {
       "etf_id": "US-ISCV",
       "holding_symbol": "GEN",
       "holding_name": "Gen Digital Inc",
-      "weight": 0.0051588,
+      "weight": 0.0053753,
       "as_of": null,
       "source": "yahoo",
-      "rank": 9,
+      "rank": 8,
       "holding_name_en": "Gen Digital Inc",
       "holding_name_zh": null,
       "display_name": "Gen Digital Inc",
@@ -3269,23 +3255,37 @@
     },
     {
       "etf_id": "US-ISCV",
-      "holding_symbol": "SWK",
-      "holding_name": "Stanley Black & Decker Inc",
-      "weight": 0.0050612,
+      "holding_symbol": "AIZ",
+      "holding_name": "Assurant Inc",
+      "weight": 0.0052957,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 9,
+      "holding_name_en": "Assurant Inc",
+      "holding_name_zh": null,
+      "display_name": "Assurant Inc",
+      "display_label": "(AIZ)Assurant Inc",
+      "bilingual_name": "Assurant Inc"
+    },
+    {
+      "etf_id": "US-ISCV",
+      "holding_symbol": "JAZZ",
+      "holding_name": "Jazz Pharmaceuticals PLC",
+      "weight": 0.0052739,
       "as_of": null,
       "source": "yahoo",
       "rank": 10,
-      "holding_name_en": "Stanley Black & Decker Inc",
+      "holding_name_en": "Jazz Pharmaceuticals PLC",
       "holding_name_zh": null,
-      "display_name": "Stanley Black & Decker Inc",
-      "display_label": "(SWK)Stanley Black & Decker Inc",
-      "bilingual_name": "Stanley Black & Decker Inc"
+      "display_name": "Jazz Pharmaceuticals PLC",
+      "display_label": "(JAZZ)Jazz Pharmaceuticals PLC",
+      "bilingual_name": "Jazz Pharmaceuticals PLC"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.056152,
-    "top_3_weight": 0.018487
+    "top_10_weight": 0.056942,
+    "top_3_weight": 0.018995
   },
   "research": {
     "tier": "context",

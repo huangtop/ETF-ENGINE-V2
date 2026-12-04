@@ -51,11 +51,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": -35.1516,
+      "value": -35.149,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 29.7266,
+      "value": 29.7264,
       "unit": "percent"
     },
     "beta": {
@@ -75,18 +75,18 @@
       "unit": "ratio"
     },
     "total_return_since_inception": {
-      "value": -22.2906,
+      "value": -22.2886,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 21.9379,
+      "value": 21.9376,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 19.7615,
+    "value": 19.762,
     "currency": "USD"
   },
   "trend": [
@@ -1052,10 +1052,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 383.0,
-    "average_volume_20d": 949.15,
-    "average_dollar_volume_20d": 19761.8629,
-    "relative_volume_20d": 0.4035,
+    "latest_volume": 400.0,
+    "average_volume_20d": 950.0,
+    "average_dollar_volume_20d": 19778.6702,
+    "relative_volume_20d": 0.4211,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -1065,7 +1065,7 @@
       "etf_id": "US-TKNQ",
       "holding_symbol": "BHYP",
       "holding_name": "Bitwise Hyperliquid ETF",
-      "weight": 0.0534235,
+      "weight": 0.045879,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -1079,7 +1079,7 @@
       "etf_id": "US-TKNQ",
       "holding_symbol": "GLNK",
       "holding_name": "Grayscale Chainlink Trust ETF",
-      "weight": 0.0468053,
+      "weight": 0.0458389,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
@@ -1093,7 +1093,7 @@
       "etf_id": "US-TKNQ",
       "holding_symbol": "BSOL",
       "holding_name": "Bitwise Solana Staking ETF",
-      "weight": 0.0466303,
+      "weight": 0.0420863,
       "as_of": null,
       "source": "yahoo",
       "rank": 3,
@@ -1107,7 +1107,7 @@
       "etf_id": "US-TKNQ",
       "holding_symbol": "ETHA",
       "holding_name": "iShares Ethereum Trust ETF",
-      "weight": 0.0453446,
+      "weight": 0.0397465,
       "as_of": null,
       "source": "yahoo",
       "rank": 4,
@@ -1121,7 +1121,7 @@
       "etf_id": "US-TKNQ",
       "holding_symbol": "XRP",
       "holding_name": "Bitwise XRP ETF",
-      "weight": 0.0444921,
+      "weight": 0.0396324,
       "as_of": null,
       "source": "yahoo",
       "rank": 5,
@@ -1135,7 +1135,7 @@
       "etf_id": "US-TKNQ",
       "holding_symbol": "HBR",
       "holding_name": "Canary HBAR ETF",
-      "weight": 0.0420541,
+      "weight": 0.0355494,
       "as_of": null,
       "source": "yahoo",
       "rank": 6,
@@ -1147,26 +1147,12 @@
     },
     {
       "etf_id": "US-TKNQ",
-      "holding_symbol": "VAVX",
-      "holding_name": "VanEck Avalanche ETF",
-      "weight": 0.0119625,
+      "holding_symbol": "BLK",
+      "holding_name": "BlackRock Inc",
+      "weight": 0.0131969,
       "as_of": null,
       "source": "yahoo",
       "rank": 7,
-      "holding_name_en": "VanEck Avalanche ETF",
-      "holding_name_zh": null,
-      "display_name": "VanEck Avalanche ETF",
-      "display_label": "(VAVX)VanEck Avalanche ETF",
-      "bilingual_name": "VanEck Avalanche ETF"
-    },
-    {
-      "etf_id": "US-TKNQ",
-      "holding_symbol": "BLK",
-      "holding_name": "BlackRock Inc",
-      "weight": 0.0108379,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 8,
       "holding_name_en": "BlackRock Inc",
       "holding_name_zh": null,
       "display_name": "BlackRock Inc",
@@ -1176,36 +1162,50 @@
     {
       "etf_id": "US-TKNQ",
       "holding_symbol": "TW",
-      "holding_name": "Tradeweb Markets Inc",
-      "weight": 0.0104161,
+      "holding_name": "Tradeweb Markets Inc Class A",
+      "weight": 0.0130888,
       "as_of": null,
       "source": "yahoo",
-      "rank": 9,
-      "holding_name_en": "Tradeweb Markets Inc",
+      "rank": 8,
+      "holding_name_en": "Tradeweb Markets Inc Class A",
       "holding_name_zh": null,
-      "display_name": "Tradeweb Markets Inc",
-      "display_label": "(TW)Tradeweb Markets Inc",
-      "bilingual_name": "Tradeweb Markets Inc"
+      "display_name": "Tradeweb Markets Inc Class A",
+      "display_label": "(TW)Tradeweb Markets Inc Class A",
+      "bilingual_name": "Tradeweb Markets Inc Class A"
     },
     {
       "etf_id": "US-TKNQ",
-      "holding_symbol": "DB1.DE",
-      "holding_name": "Deutsche Boerse AG",
-      "weight": 0.0101372,
+      "holding_symbol": "02318",
+      "holding_name": "Ping An Insurance (Group) Co. of China Ltd Class H",
+      "weight": 0.0130223,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 9,
+      "holding_name_en": "Ping An Insurance (Group) Co. of China Ltd Class H",
+      "holding_name_zh": null,
+      "display_name": "Ping An Insurance (Group) Co. of China Ltd Class H",
+      "display_label": "(02318)Ping An Insurance (Group) Co. of China Ltd Class H",
+      "bilingual_name": "Ping An Insurance (Group) Co. of China Ltd Class H"
+    },
+    {
+      "etf_id": "US-TKNQ",
+      "holding_symbol": "LSEG.L",
+      "holding_name": "London Stock Exchange Group PLC",
+      "weight": 0.012447,
       "as_of": null,
       "source": "yahoo",
       "rank": 10,
-      "holding_name_en": "Deutsche Boerse AG",
+      "holding_name_en": "London Stock Exchange Group PLC",
       "holding_name_zh": null,
-      "display_name": "Deutsche Boerse AG",
-      "display_label": "(DB1.DE)Deutsche Boerse AG",
-      "bilingual_name": "Deutsche Boerse AG"
+      "display_name": "London Stock Exchange Group PLC",
+      "display_label": "(LSEG.L)London Stock Exchange Group PLC",
+      "bilingual_name": "London Stock Exchange Group PLC"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.322104,
-    "top_3_weight": 0.146859
+    "top_10_weight": 0.300488,
+    "top_3_weight": 0.133804
   },
   "research": {
     "tier": "context",

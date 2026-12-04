@@ -55,11 +55,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": 16.5189,
+      "value": 16.5194,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": 20.0303,
+      "value": 20.031,
       "unit": "percent"
     },
     "annualized_volatility": {
@@ -79,11 +79,11 @@
       "unit": "percent"
     },
     "sharpe_ratio": {
-      "value": 1.6165,
+      "value": 1.6166,
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": 20.0303,
+      "value": 20.031,
       "unit": "percent"
     },
     "tracking_error": {
@@ -94,7 +94,7 @@
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 38.1078,
+    "value": 38.108,
     "currency": "USD"
   },
   "trend": [
@@ -3108,10 +3108,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 747.0,
-    "average_volume_20d": 1712.35,
-    "average_dollar_volume_20d": 65589.8604,
-    "relative_volume_20d": 0.4362,
+    "latest_volume": 700.0,
+    "average_volume_20d": 1710.0,
+    "average_dollar_volume_20d": 65500.3141,
+    "relative_volume_20d": 0.4094,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -3121,7 +3121,7 @@
       "etf_id": "US-DIVG",
       "holding_symbol": "VICI",
       "holding_name": "VICI Properties Inc Ordinary Shares",
-      "weight": 0.0259949,
+      "weight": 0.0262597,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -3135,7 +3135,7 @@
       "etf_id": "US-DIVG",
       "holding_symbol": "GIS",
       "holding_name": "General Mills Inc",
-      "weight": 0.0248599,
+      "weight": 0.0250539,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
@@ -3149,7 +3149,7 @@
       "etf_id": "US-DIVG",
       "holding_symbol": "MO",
       "holding_name": "Altria Group Inc",
-      "weight": 0.0221137,
+      "weight": 0.0217637,
       "as_of": null,
       "source": "yahoo",
       "rank": 3,
@@ -3163,7 +3163,7 @@
       "etf_id": "US-DIVG",
       "holding_symbol": "VZ",
       "holding_name": "Verizon Communications Inc",
-      "weight": 0.0181787,
+      "weight": 0.0192939,
       "as_of": null,
       "source": "yahoo",
       "rank": 4,
@@ -3175,12 +3175,26 @@
     },
     {
       "etf_id": "US-DIVG",
-      "holding_symbol": "KIM",
-      "holding_name": "Kimco Realty Corp",
-      "weight": 0.016812,
+      "holding_symbol": "ARES",
+      "holding_name": "Ares Management Corp Ordinary Shares - Class A",
+      "weight": 0.0178083,
       "as_of": null,
       "source": "yahoo",
       "rank": 5,
+      "holding_name_en": "Ares Management Corp Ordinary Shares - Class A",
+      "holding_name_zh": null,
+      "display_name": "Ares Management Corp Ordinary Shares - Class A",
+      "display_label": "(ARES)Ares Management Corp Ordinary Shares - Class A",
+      "bilingual_name": "Ares Management Corp Ordinary Shares - Class A"
+    },
+    {
+      "etf_id": "US-DIVG",
+      "holding_symbol": "KIM",
+      "holding_name": "Kimco Realty Corp",
+      "weight": 0.0176095,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 6,
       "holding_name_en": "Kimco Realty Corp",
       "holding_name_zh": null,
       "display_name": "Kimco Realty Corp",
@@ -3189,23 +3203,9 @@
     },
     {
       "etf_id": "US-DIVG",
-      "holding_symbol": "OKE",
-      "holding_name": "ONEOK Inc",
-      "weight": 0.0168053,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 6,
-      "holding_name_en": "ONEOK Inc",
-      "holding_name_zh": null,
-      "display_name": "ONEOK Inc",
-      "display_label": "(OKE)ONEOK Inc",
-      "bilingual_name": "ONEOK Inc"
-    },
-    {
-      "etf_id": "US-DIVG",
       "holding_symbol": "PAYX",
       "holding_name": "Paychex Inc",
-      "weight": 0.0165372,
+      "weight": 0.0170862,
       "as_of": null,
       "source": "yahoo",
       "rank": 7,
@@ -3217,26 +3217,12 @@
     },
     {
       "etf_id": "US-DIVG",
-      "holding_symbol": "ARES",
-      "holding_name": "Ares Management Corp Ordinary Shares - Class A",
-      "weight": 0.0164748,
+      "holding_symbol": "ES",
+      "holding_name": "Eversource Energy",
+      "weight": 0.0170297,
       "as_of": null,
       "source": "yahoo",
       "rank": 8,
-      "holding_name_en": "Ares Management Corp Ordinary Shares - Class A",
-      "holding_name_zh": null,
-      "display_name": "Ares Management Corp Ordinary Shares - Class A",
-      "display_label": "(ARES)Ares Management Corp Ordinary Shares - Class A",
-      "bilingual_name": "Ares Management Corp Ordinary Shares - Class A"
-    },
-    {
-      "etf_id": "US-DIVG",
-      "holding_symbol": "ES",
-      "holding_name": "Eversource Energy",
-      "weight": 0.0160643,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 9,
       "holding_name_en": "Eversource Energy",
       "holding_name_zh": null,
       "display_name": "Eversource Energy",
@@ -3245,9 +3231,23 @@
     },
     {
       "etf_id": "US-DIVG",
+      "holding_symbol": "OMC",
+      "holding_name": "Omnicom Group Inc",
+      "weight": 0.0166612,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 9,
+      "holding_name_en": "Omnicom Group Inc",
+      "holding_name_zh": null,
+      "display_name": "Omnicom Group Inc",
+      "display_label": "(OMC)Omnicom Group Inc",
+      "bilingual_name": "Omnicom Group Inc"
+    },
+    {
+      "etf_id": "US-DIVG",
       "holding_symbol": "PEP",
       "holding_name": "PepsiCo Inc",
-      "weight": 0.0158962,
+      "weight": 0.0165307,
       "as_of": null,
       "source": "yahoo",
       "rank": 10,
@@ -3260,8 +3260,8 @@
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.189737,
-    "top_3_weight": 0.072969
+    "top_10_weight": 0.195097,
+    "top_3_weight": 0.073077
   },
   "research": {
     "tier": "context",

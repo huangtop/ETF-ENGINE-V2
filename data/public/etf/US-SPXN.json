@@ -55,11 +55,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": -0.0904,
+      "value": -0.0903,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": 9.4501,
+      "value": 9.4503,
       "unit": "percent"
     },
     "annualized_volatility": {
@@ -83,7 +83,7 @@
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": 9.4501,
+      "value": 9.4503,
       "unit": "percent"
     },
     "tracking_error": {
@@ -94,7 +94,7 @@
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 80.6619,
+    "value": 80.662,
     "currency": "USD"
   },
   "trend": [
@@ -3132,10 +3132,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 5813.0,
-    "average_volume_20d": 75370.65,
-    "average_dollar_volume_20d": 5884928.2092,
-    "relative_volume_20d": 0.0771,
+    "latest_volume": 5800.0,
+    "average_volume_20d": 75370.0,
+    "average_dollar_volume_20d": 5884875.8077,
+    "relative_volume_20d": 0.077,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -3145,7 +3145,7 @@
       "etf_id": "US-SPXN",
       "holding_symbol": "AAPL",
       "holding_name": "Apple Inc",
-      "weight": 0.08934829,
+      "weight": 0.0953018,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -3159,7 +3159,7 @@
       "etf_id": "US-SPXN",
       "holding_symbol": "NVDA",
       "holding_name": "NVIDIA Corp",
-      "weight": 0.0879738,
+      "weight": 0.0680992,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
@@ -3173,7 +3173,7 @@
       "etf_id": "US-SPXN",
       "holding_symbol": "MSFT",
       "holding_name": "Microsoft Corp",
-      "weight": 0.0688455,
+      "weight": 0.0667341,
       "as_of": null,
       "source": "yahoo",
       "rank": 3,
@@ -3187,7 +3187,7 @@
       "etf_id": "US-SPXN",
       "holding_symbol": "AMZN",
       "holding_name": "Amazon.com Inc",
-      "weight": 0.0419085,
+      "weight": 0.0468483,
       "as_of": null,
       "source": "yahoo",
       "rank": 4,
@@ -3201,7 +3201,7 @@
       "etf_id": "US-SPXN",
       "holding_symbol": "GOOGL",
       "holding_name": "Alphabet Inc Class A",
-      "weight": 0.02917,
+      "weight": 0.0319499,
       "as_of": null,
       "source": "yahoo",
       "rank": 5,
@@ -3215,7 +3215,7 @@
       "etf_id": "US-SPXN",
       "holding_symbol": "AVGO",
       "holding_name": "Broadcom Inc",
-      "weight": 0.0275566,
+      "weight": 0.0284609,
       "as_of": null,
       "source": "yahoo",
       "rank": 6,
@@ -3229,7 +3229,7 @@
       "etf_id": "US-SPXN",
       "holding_symbol": "META",
       "holding_name": "Meta Platforms Inc Class A",
-      "weight": 0.0240929,
+      "weight": 0.0257665,
       "as_of": null,
       "source": "yahoo",
       "rank": 7,
@@ -3243,7 +3243,7 @@
       "etf_id": "US-SPXN",
       "holding_symbol": "GOOG",
       "holding_name": "Alphabet Inc Class C",
-      "weight": 0.0234906,
+      "weight": 0.0255838,
       "as_of": null,
       "source": "yahoo",
       "rank": 8,
@@ -3255,37 +3255,37 @@
     },
     {
       "etf_id": "US-SPXN",
-      "holding_symbol": "LLY",
-      "holding_name": "Eli Lilly and Co",
-      "weight": 0.020151,
+      "holding_symbol": "TSLA",
+      "holding_name": "Tesla Inc",
+      "weight": 0.0215097,
       "as_of": null,
       "source": "yahoo",
       "rank": 9,
-      "holding_name_en": "Eli Lilly and Co",
-      "holding_name_zh": null,
-      "display_name": "Eli Lilly and Co",
-      "display_label": "(LLY)Eli Lilly and Co",
-      "bilingual_name": "Eli Lilly and Co"
-    },
-    {
-      "etf_id": "US-SPXN",
-      "holding_symbol": "TSLA",
-      "holding_name": "Tesla Inc",
-      "weight": 0.0200155,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 10,
       "holding_name_en": "Tesla Inc",
       "holding_name_zh": "特斯拉",
       "display_name": "特斯拉",
       "display_label": "(TSLA)特斯拉",
       "bilingual_name": "Tesla Inc（特斯拉）"
+    },
+    {
+      "etf_id": "US-SPXN",
+      "holding_symbol": "LLY",
+      "holding_name": "Eli Lilly and Co",
+      "weight": 0.0205793,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 10,
+      "holding_name_en": "Eli Lilly and Co",
+      "holding_name_zh": null,
+      "display_name": "Eli Lilly and Co",
+      "display_label": "(LLY)Eli Lilly and Co",
+      "bilingual_name": "Eli Lilly and Co"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.432553,
-    "top_3_weight": 0.246168
+    "top_10_weight": 0.430834,
+    "top_3_weight": 0.230135
   },
   "research": {
     "tier": "context",

@@ -55,11 +55,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": -28.6999,
+      "value": -28.7742,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 32.8196,
+      "value": 32.8167,
       "unit": "percent"
     },
     "beta": {
@@ -79,18 +79,18 @@
       "unit": "ratio"
     },
     "total_return_since_inception": {
-      "value": -10.7854,
+      "value": -10.8004,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 18.7144,
+      "value": 18.7097,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 21.9137,
+    "value": 21.91,
     "currency": "USD"
   },
   "trend": [
@@ -328,7 +328,7 @@
     },
     {
       "date": "2026-12-03",
-      "value": 89.21
+      "value": 89.2
     }
   ],
   "price_history": {
@@ -340,10 +340,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 8.0,
-    "average_volume_20d": 95.4,
-    "average_dollar_volume_20d": 2029.8655,
-    "relative_volume_20d": 0.0839,
+    "latest_volume": 100.0,
+    "average_volume_20d": 100.0,
+    "average_dollar_volume_20d": 2130.65,
+    "relative_volume_20d": 1.0,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -353,7 +353,7 @@
       "etf_id": "US-GEMQ",
       "holding_symbol": "2330.TW",
       "holding_name": "Taiwan Semiconductor Manufacturing Co Ltd",
-      "weight": 0.1651106,
+      "weight": 0.16209249,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -367,7 +367,7 @@
       "etf_id": "US-GEMQ",
       "holding_symbol": "005930.KQ",
       "holding_name": "Samsung Electronics Co Ltd",
-      "weight": 0.08367989,
+      "weight": 0.0740626,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
@@ -381,7 +381,7 @@
       "etf_id": "US-GEMQ",
       "holding_symbol": "000660.KQ",
       "holding_name": "SK hynix Inc",
-      "weight": 0.0544111,
+      "weight": 0.0492714,
       "as_of": null,
       "source": "yahoo",
       "rank": 3,
@@ -395,7 +395,7 @@
       "etf_id": "US-GEMQ",
       "holding_symbol": "0700.HK",
       "holding_name": "Tencent Holdings Ltd",
-      "weight": 0.0269608,
+      "weight": 0.0260954,
       "as_of": null,
       "source": "yahoo",
       "rank": 4,
@@ -409,7 +409,7 @@
       "etf_id": "US-GEMQ",
       "holding_symbol": "9988.HK",
       "holding_name": "Alibaba Group Holding Ltd Ordinary Shares",
-      "weight": 0.0179574,
+      "weight": 0.01697,
       "as_of": null,
       "source": "yahoo",
       "rank": 5,
@@ -423,7 +423,7 @@
       "etf_id": "US-GEMQ",
       "holding_symbol": "2454.TW",
       "holding_name": "MediaTek Inc",
-      "weight": 0.0135143,
+      "weight": 0.0154607,
       "as_of": null,
       "source": "yahoo",
       "rank": 6,
@@ -437,7 +437,7 @@
       "etf_id": "US-GEMQ",
       "holding_symbol": "01398",
       "holding_name": "Industrial And Commercial Bank Of China Ltd Class H",
-      "weight": 0.0127964,
+      "weight": 0.0128442,
       "as_of": null,
       "source": "yahoo",
       "rank": 7,
@@ -449,26 +449,12 @@
     },
     {
       "etf_id": "US-GEMQ",
-      "holding_symbol": "3017.TW",
-      "holding_name": "Asia Vital Components Co Ltd",
-      "weight": 0.0106837,
+      "holding_symbol": "03988",
+      "holding_name": "Bank Of China Ltd Class H",
+      "weight": 0.0107296,
       "as_of": null,
       "source": "yahoo",
       "rank": 8,
-      "holding_name_en": "Asia Vital Components Co Ltd",
-      "holding_name_zh": "奇鋐",
-      "display_name": "奇鋐",
-      "display_label": "(3017.TW)奇鋐",
-      "bilingual_name": "Asia Vital Components Co Ltd（奇鋐）"
-    },
-    {
-      "etf_id": "US-GEMQ",
-      "holding_symbol": "03988",
-      "holding_name": "Bank Of China Ltd Class H",
-      "weight": 0.0104888,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 9,
       "holding_name_en": "Bank Of China Ltd Class H",
       "holding_name_zh": null,
       "display_name": "Bank Of China Ltd Class H",
@@ -479,21 +465,35 @@
       "etf_id": "US-GEMQ",
       "holding_symbol": "1180.SR",
       "holding_name": "Saudi National Bank",
-      "weight": 0.0096167,
+      "weight": 0.0100143,
       "as_of": null,
       "source": "yahoo",
-      "rank": 10,
+      "rank": 9,
       "holding_name_en": "Saudi National Bank",
       "holding_name_zh": null,
       "display_name": "Saudi National Bank",
       "display_label": "(1180.SR)Saudi National Bank",
       "bilingual_name": "Saudi National Bank"
+    },
+    {
+      "etf_id": "US-GEMQ",
+      "holding_symbol": "2222.SR",
+      "holding_name": "Saudi Arabian Oil Co",
+      "weight": 0.0094801,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 10,
+      "holding_name_en": "Saudi Arabian Oil Co",
+      "holding_name_zh": null,
+      "display_name": "Saudi Arabian Oil Co",
+      "display_label": "(2222.SR)Saudi Arabian Oil Co",
+      "bilingual_name": "Saudi Arabian Oil Co"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.40522,
-    "top_3_weight": 0.303202
+    "top_10_weight": 0.387021,
+    "top_3_weight": 0.285426
   },
   "research": {
     "tier": "context",

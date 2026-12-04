@@ -51,11 +51,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": 8.6143,
+      "value": 8.615,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": 11.5369,
+      "value": 11.5376,
       "unit": "percent"
     },
     "annualized_volatility": {
@@ -75,11 +75,11 @@
       "unit": "percent"
     },
     "sharpe_ratio": {
-      "value": 1.0084,
+      "value": 1.0085,
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": 11.5369,
+      "value": 11.5376,
       "unit": "percent"
     },
     "tracking_error": {
@@ -90,7 +90,7 @@
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 47.3227,
+    "value": 47.323,
     "currency": "USD"
   },
   "trend": [
@@ -3128,10 +3128,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 6071.0,
-    "average_volume_20d": 6348.55,
-    "average_dollar_volume_20d": 296712.65,
-    "relative_volume_20d": 0.9563,
+    "latest_volume": 6100.0,
+    "average_volume_20d": 6350.0,
+    "average_dollar_volume_20d": 296781.3598,
+    "relative_volume_20d": 0.9606,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -3139,26 +3139,12 @@
   "top_holdings": [
     {
       "etf_id": "US-SMMV",
-      "holding_symbol": "PNW",
-      "holding_name": "Pinnacle West Capital Corp",
-      "weight": 0.0149132,
+      "holding_symbol": "RNR",
+      "holding_name": "RenaissanceRe Holdings Ltd",
+      "weight": 0.01427,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
-      "holding_name_en": "Pinnacle West Capital Corp",
-      "holding_name_zh": null,
-      "display_name": "Pinnacle West Capital Corp",
-      "display_label": "(PNW)Pinnacle West Capital Corp",
-      "bilingual_name": "Pinnacle West Capital Corp"
-    },
-    {
-      "etf_id": "US-SMMV",
-      "holding_symbol": "RNR",
-      "holding_name": "RenaissanceRe Holdings Ltd",
-      "weight": 0.0140635,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 2,
       "holding_name_en": "RenaissanceRe Holdings Ltd",
       "holding_name_zh": null,
       "display_name": "RenaissanceRe Holdings Ltd",
@@ -3169,10 +3155,10 @@
       "etf_id": "US-SMMV",
       "holding_symbol": "OHI",
       "holding_name": "Omega Healthcare Investors Inc",
-      "weight": 0.0138456,
+      "weight": 0.0139044,
       "as_of": null,
       "source": "yahoo",
-      "rank": 3,
+      "rank": 2,
       "holding_name_en": "Omega Healthcare Investors Inc",
       "holding_name_zh": null,
       "display_name": "Omega Healthcare Investors Inc",
@@ -3183,10 +3169,10 @@
       "etf_id": "US-SMMV",
       "holding_symbol": "THG",
       "holding_name": "The Hanover Insurance Group Inc",
-      "weight": 0.0126569,
+      "weight": 0.0130057,
       "as_of": null,
       "source": "yahoo",
-      "rank": 4,
+      "rank": 3,
       "holding_name_en": "The Hanover Insurance Group Inc",
       "holding_name_zh": null,
       "display_name": "The Hanover Insurance Group Inc",
@@ -3195,26 +3181,12 @@
     },
     {
       "etf_id": "US-SMMV",
-      "holding_symbol": "OGE",
-      "holding_name": "OGE Energy Corp",
-      "weight": 0.012062,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 5,
-      "holding_name_en": "OGE Energy Corp",
-      "holding_name_zh": null,
-      "display_name": "OGE Energy Corp",
-      "display_label": "(OGE)OGE Energy Corp",
-      "bilingual_name": "OGE Energy Corp"
-    },
-    {
-      "etf_id": "US-SMMV",
       "holding_symbol": "ADC",
       "holding_name": "Agree Realty Corp",
-      "weight": 0.0120374,
+      "weight": 0.0129527,
       "as_of": null,
       "source": "yahoo",
-      "rank": 6,
+      "rank": 4,
       "holding_name_en": "Agree Realty Corp",
       "holding_name_zh": null,
       "display_name": "Agree Realty Corp",
@@ -3223,9 +3195,37 @@
     },
     {
       "etf_id": "US-SMMV",
+      "holding_symbol": "PNW",
+      "holding_name": "Pinnacle West Capital Corp",
+      "weight": 0.0128524,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 5,
+      "holding_name_en": "Pinnacle West Capital Corp",
+      "holding_name_zh": null,
+      "display_name": "Pinnacle West Capital Corp",
+      "display_label": "(PNW)Pinnacle West Capital Corp",
+      "bilingual_name": "Pinnacle West Capital Corp"
+    },
+    {
+      "etf_id": "US-SMMV",
+      "holding_symbol": "OGE",
+      "holding_name": "OGE Energy Corp",
+      "weight": 0.012501,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 6,
+      "holding_name_en": "OGE Energy Corp",
+      "holding_name_zh": null,
+      "display_name": "OGE Energy Corp",
+      "display_label": "(OGE)OGE Energy Corp",
+      "bilingual_name": "OGE Energy Corp"
+    },
+    {
+      "etf_id": "US-SMMV",
       "holding_symbol": "IDA",
       "holding_name": "Idacorp Inc",
-      "weight": 0.0120373,
+      "weight": 0.0119259,
       "as_of": null,
       "source": "yahoo",
       "rank": 7,
@@ -3237,23 +3237,23 @@
     },
     {
       "etf_id": "US-SMMV",
-      "holding_symbol": "NYT",
-      "holding_name": "New York Times Co Class A",
-      "weight": 0.0115935,
+      "holding_symbol": "CHE",
+      "holding_name": "Chemed Corp",
+      "weight": 0.0106506,
       "as_of": null,
       "source": "yahoo",
       "rank": 8,
-      "holding_name_en": "New York Times Co Class A",
+      "holding_name_en": "Chemed Corp",
       "holding_name_zh": null,
-      "display_name": "New York Times Co Class A",
-      "display_label": "(NYT)New York Times Co Class A",
-      "bilingual_name": "New York Times Co Class A"
+      "display_name": "Chemed Corp",
+      "display_label": "(CHE)Chemed Corp",
+      "bilingual_name": "Chemed Corp"
     },
     {
       "etf_id": "US-SMMV",
       "holding_symbol": "BJ",
       "holding_name": "BJ's Wholesale Club Holdings Inc",
-      "weight": 0.0109041,
+      "weight": 0.0100741,
       "as_of": null,
       "source": "yahoo",
       "rank": 9,
@@ -3265,23 +3265,23 @@
     },
     {
       "etf_id": "US-SMMV",
-      "holding_symbol": "CHE",
-      "holding_name": "Chemed Corp",
-      "weight": 0.0103416,
+      "holding_symbol": "CTRE",
+      "holding_name": "CareTrust REIT Inc",
+      "weight": 0.0098092,
       "as_of": null,
       "source": "yahoo",
       "rank": 10,
-      "holding_name_en": "Chemed Corp",
+      "holding_name_en": "CareTrust REIT Inc",
       "holding_name_zh": null,
-      "display_name": "Chemed Corp",
-      "display_label": "(CHE)Chemed Corp",
-      "bilingual_name": "Chemed Corp"
+      "display_name": "CareTrust REIT Inc",
+      "display_label": "(CTRE)CareTrust REIT Inc",
+      "bilingual_name": "CareTrust REIT Inc"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.124455,
-    "top_3_weight": 0.042822
+    "top_10_weight": 0.121946,
+    "top_3_weight": 0.04118
   },
   "research": {
     "tier": "context",

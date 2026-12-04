@@ -55,11 +55,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": 1.1961,
+      "value": 1.1964,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": 8.9719,
+      "value": 8.9722,
       "unit": "percent"
     },
     "annualized_volatility": {
@@ -83,7 +83,7 @@
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": 8.9719,
+      "value": 8.9722,
       "unit": "percent"
     },
     "tracking_error": {
@@ -94,7 +94,7 @@
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 31.3459,
+    "value": 31.346,
     "currency": "USD"
   },
   "trend": [
@@ -1752,10 +1752,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 316.0,
-    "average_volume_20d": 385.8,
-    "average_dollar_volume_20d": 12000.9253,
-    "relative_volume_20d": 0.8191,
+    "latest_volume": 300.0,
+    "average_volume_20d": 385.0,
+    "average_dollar_volume_20d": 11975.8501,
+    "relative_volume_20d": 0.7792,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -1765,7 +1765,7 @@
       "etf_id": "US-EGLE",
       "holding_symbol": "MSFT",
       "holding_name": "Microsoft Corp",
-      "weight": 0.11774571,
+      "weight": 0.1140412,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -1779,7 +1779,7 @@
       "etf_id": "US-EGLE",
       "holding_symbol": "NVDA",
       "holding_name": "NVIDIA Corp",
-      "weight": 0.0955947,
+      "weight": 0.0739368,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
@@ -1793,7 +1793,7 @@
       "etf_id": "US-EGLE",
       "holding_symbol": "AMZN",
       "holding_name": "Amazon.com Inc",
-      "weight": 0.0533737,
+      "weight": 0.0596142,
       "as_of": null,
       "source": "yahoo",
       "rank": 3,
@@ -1805,23 +1805,23 @@
     },
     {
       "etf_id": "US-EGLE",
-      "holding_symbol": "MU",
-      "holding_name": "Micron Technology Inc",
-      "weight": 0.030136,
+      "holding_symbol": "TSLA",
+      "holding_name": "Tesla Inc",
+      "weight": 0.0273441,
       "as_of": null,
       "source": "yahoo",
       "rank": 4,
-      "holding_name_en": "Micron Technology Inc",
-      "holding_name_zh": "美光科技",
-      "display_name": "美光科技",
-      "display_label": "(MU)美光科技",
-      "bilingual_name": "Micron Technology Inc（美光科技）"
+      "holding_name_en": "Tesla Inc",
+      "holding_name_zh": "特斯拉",
+      "display_name": "特斯拉",
+      "display_label": "(TSLA)特斯拉",
+      "bilingual_name": "Tesla Inc（特斯拉）"
     },
     {
       "etf_id": "US-EGLE",
       "holding_symbol": "LLY",
       "holding_name": "Eli Lilly and Co",
-      "weight": 0.0257098,
+      "weight": 0.0262379,
       "as_of": null,
       "source": "yahoo",
       "rank": 5,
@@ -1833,26 +1833,12 @@
     },
     {
       "etf_id": "US-EGLE",
-      "holding_symbol": "TSLA",
-      "holding_name": "Tesla Inc",
-      "weight": 0.025468,
+      "holding_symbol": "BRK-B",
+      "holding_name": "Berkshire Hathaway Inc Class B",
+      "weight": 0.0247692,
       "as_of": null,
       "source": "yahoo",
       "rank": 6,
-      "holding_name_en": "Tesla Inc",
-      "holding_name_zh": "特斯拉",
-      "display_name": "特斯拉",
-      "display_label": "(TSLA)特斯拉",
-      "bilingual_name": "Tesla Inc（特斯拉）"
-    },
-    {
-      "etf_id": "US-EGLE",
-      "holding_symbol": "BRK-B",
-      "holding_name": "Berkshire Hathaway Inc Class B",
-      "weight": 0.0225579,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 7,
       "holding_name_en": "Berkshire Hathaway Inc Class B",
       "holding_name_zh": null,
       "display_name": "Berkshire Hathaway Inc Class B",
@@ -1861,9 +1847,23 @@
     },
     {
       "etf_id": "US-EGLE",
+      "holding_symbol": "MU",
+      "holding_name": "Micron Technology Inc",
+      "weight": 0.0244011,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 7,
+      "holding_name_en": "Micron Technology Inc",
+      "holding_name_zh": "美光科技",
+      "display_name": "美光科技",
+      "display_label": "(MU)美光科技",
+      "bilingual_name": "Micron Technology Inc（美光科技）"
+    },
+    {
+      "etf_id": "US-EGLE",
       "holding_symbol": "JPM",
       "holding_name": "JPMorgan Chase & Co",
-      "weight": 0.0204259,
+      "weight": 0.0202663,
       "as_of": null,
       "source": "yahoo",
       "rank": 8,
@@ -1877,7 +1877,7 @@
       "etf_id": "US-EGLE",
       "holding_symbol": "JNJ",
       "holding_name": "Johnson & Johnson",
-      "weight": 0.014865,
+      "weight": 0.0152965,
       "as_of": null,
       "source": "yahoo",
       "rank": 9,
@@ -1889,23 +1889,23 @@
     },
     {
       "etf_id": "US-EGLE",
-      "holding_symbol": "PLTR",
-      "holding_name": "Palantir Technologies Inc Ordinary Shares - Class A",
-      "weight": 0.0128681,
+      "holding_symbol": "WMT",
+      "holding_name": "Walmart Inc",
+      "weight": 0.0134281,
       "as_of": null,
       "source": "yahoo",
       "rank": 10,
-      "holding_name_en": "Palantir Technologies Inc Ordinary Shares - Class A",
-      "holding_name_zh": "Palantir Technologies",
-      "display_name": "Palantir Technologies",
-      "display_label": "(PLTR)Palantir Technologies",
-      "bilingual_name": "Palantir Technologies Inc Ordinary Shares - Class A（Palantir Technologies）"
+      "holding_name_en": "Walmart Inc",
+      "holding_name_zh": null,
+      "display_name": "Walmart Inc",
+      "display_label": "(WMT)Walmart Inc",
+      "bilingual_name": "Walmart Inc"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.418745,
-    "top_3_weight": 0.266714
+    "top_10_weight": 0.399335,
+    "top_3_weight": 0.247592
   },
   "research": {
     "tier": "context",

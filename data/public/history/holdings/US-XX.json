@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "etf_id": "US-XX",
+  "coverage": "top_holdings_only",
+  "transition_count": 1,
+  "latest_transition": {
+    "transition_id": "2026-12-04T10:51:19.769820Z-US-XX-e9bdb184",
+    "etf_id": "US-XX",
+    "coverage": "top_holdings_only",
+    "previous_snapshot_id": "20261105-937b48f1a897",
+    "current_snapshot_id": "20261204-2620b042020d",
+    "previous_observed_at": "2026-11-05T10:57:17.629418Z",
+    "current_observed_at": "2026-12-04T10:51:19.769820Z",
+    "changes": [
+      {
+        "event_id": "adc929023631f91fc48a887b4ffdc06deb180819b8e2a508a5f330449a52f1ca",
+        "etf_id": "US-XX",
+        "holding_symbol": "FGXXX",
+        "holding_name_en": null,
+        "holding_name_zh": null,
+        "holding_display_name": "FGXXX",
+        "holding_display_label": "(FGXXX)FGXXX",
+        "holding_bilingual_name": "FGXXX",
+        "previous_weight": 0.0120488,
+        "current_weight": 0.0145435,
+        "delta_weight": 0.0024947,
+        "change_type": "WEIGHT_INCREASED",
+        "previous_source": "yahoo",
+        "current_source": "yahoo",
+        "previous_snapshot_id": "20261105-937b48f1a897",
+        "current_snapshot_id": "20261204-2620b042020d",
+        "previous_observed_at": "2026-11-05T10:57:17.629418Z",
+        "current_observed_at": "2026-12-04T10:51:19.769820Z",
+        "coverage": "top_holdings_only"
+      }
+    ]
+  },
+  "transitions": [
+    {
+      "transition_id": "2026-12-04T10:51:19.769820Z-US-XX-e9bdb184",
+      "etf_id": "US-XX",
+      "coverage": "top_holdings_only",
+      "previous_snapshot_id": "20261105-937b48f1a897",
+      "current_snapshot_id": "20261204-2620b042020d",
+      "previous_observed_at": "2026-11-05T10:57:17.629418Z",
+      "current_observed_at": "2026-12-04T10:51:19.769820Z",
+      "changes": [
+        {
+          "event_id": "adc929023631f91fc48a887b4ffdc06deb180819b8e2a508a5f330449a52f1ca",
+          "etf_id": "US-XX",
+          "holding_symbol": "FGXXX",
+          "holding_name_en": null,
+          "holding_name_zh": null,
+          "holding_display_name": "FGXXX",
+          "holding_display_label": "(FGXXX)FGXXX",
+          "holding_bilingual_name": "FGXXX",
+          "previous_weight": 0.0120488,
+          "current_weight": 0.0145435,
+          "delta_weight": 0.0024947,
+          "change_type": "WEIGHT_INCREASED",
+          "previous_source": "yahoo",
+          "current_source": "yahoo",
+          "previous_snapshot_id": "20261105-937b48f1a897",
+          "current_snapshot_id": "20261204-2620b042020d",
+          "previous_observed_at": "2026-11-05T10:57:17.629418Z",
+          "current_observed_at": "2026-12-04T10:51:19.769820Z",
+          "coverage": "top_holdings_only"
+        }
+      ]
+    }
+  ]
+}

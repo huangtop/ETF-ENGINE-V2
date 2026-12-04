@@ -55,19 +55,19 @@
   ],
   "metrics": {
     "alpha": {
-      "value": -27.1579,
+      "value": -21.746,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 48.1228,
+      "value": 47.9033,
       "unit": "percent"
     },
     "beta": {
-      "value": 2.0826,
+      "value": 2.084,
       "unit": "ratio"
     },
     "data_years": {
-      "value": 0.2937,
+      "value": 0.2976,
       "unit": "years"
     },
     "max_drawdown": {
@@ -79,18 +79,18 @@
       "unit": "ratio"
     },
     "total_return_since_inception": {
-      "value": -16.4696,
+      "value": -15.1605,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 34.7476,
+      "value": 34.6477,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
-    "date": "2026-12-02",
-    "value": 19.78,
+    "date": "2026-12-03",
+    "value": 20.09,
     "currency": "USD"
   },
   "trend": [
@@ -389,21 +389,25 @@
     {
       "date": "2026-12-02",
       "value": 83.53
+    },
+    {
+      "date": "2026-12-03",
+      "value": 84.84
     }
   ],
   "price_history": {
     "first_date": "2026-08-19",
-    "last_date": "2026-12-02",
-    "observations": 74,
+    "last_date": "2026-12-03",
+    "observations": 75,
     "one_year_eligible": false,
     "status": "insufficient_history"
   },
   "liquidity": {
-    "as_of": "2026-12-02",
-    "latest_volume": 200.0,
-    "average_volume_20d": 5465.0,
-    "average_dollar_volume_20d": 100442.7505,
-    "relative_volume_20d": 0.0366,
+    "as_of": "2026-12-03",
+    "latest_volume": 100.0,
+    "average_volume_20d": 5295.0,
+    "average_dollar_volume_20d": 97030.9505,
+    "relative_volume_20d": 0.0189,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -413,7 +417,7 @@
       "etf_id": "US-ROBX",
       "holding_symbol": "AGPXX",
       "holding_name": "Invesco Shrt-Trm Inv Gov&Agcy Instl",
-      "weight": 0.1359555,
+      "weight": 0.16005711,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -427,7 +431,7 @@
       "etf_id": "US-ROBX",
       "holding_symbol": "AUTO.OL",
       "holding_name": "AutoStore Holdings Ltd Ordinary Shares",
-      "weight": 0.1321491,
+      "weight": 0.1428186,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
@@ -441,7 +445,7 @@
       "etf_id": "US-ROBX",
       "holding_symbol": "2049.TW",
       "holding_name": "Hiwin Technologies Corp",
-      "weight": 0.1120417,
+      "weight": 0.1054444,
       "as_of": null,
       "source": "yahoo",
       "rank": 3,
@@ -455,7 +459,7 @@
       "etf_id": "US-ROBX",
       "holding_symbol": "RAL",
       "holding_name": "Ralliant Corp",
-      "weight": 0.0973348,
+      "weight": 0.097449,
       "as_of": null,
       "source": "yahoo",
       "rank": 4,
@@ -469,7 +473,7 @@
       "etf_id": "US-ROBX",
       "holding_symbol": "6752.T",
       "holding_name": "Panasonic Holdings Corp",
-      "weight": 0.0712987,
+      "weight": 0.061447,
       "as_of": null,
       "source": "yahoo",
       "rank": 5,
@@ -483,7 +487,7 @@
       "etf_id": "US-ROBX",
       "holding_symbol": "6134.T",
       "holding_name": "Fuji Corp",
-      "weight": 0.0674634,
+      "weight": 0.0574445,
       "as_of": null,
       "source": "yahoo",
       "rank": 6,
@@ -495,23 +499,37 @@
     },
     {
       "etf_id": "US-ROBX",
-      "holding_symbol": "6324.T",
-      "holding_name": "Harmonic Drive Systems Inc",
-      "weight": 0.0461485,
+      "holding_symbol": "7272.T",
+      "holding_name": "Yamaha Motor Co Ltd",
+      "weight": 0.0482631,
       "as_of": null,
       "source": "yahoo",
       "rank": 7,
-      "holding_name_en": "Harmonic Drive Systems Inc",
+      "holding_name_en": "Yamaha Motor Co Ltd",
       "holding_name_zh": null,
-      "display_name": "Harmonic Drive Systems Inc",
-      "display_label": "(6324.T)Harmonic Drive Systems Inc",
-      "bilingual_name": "Harmonic Drive Systems Inc"
+      "display_name": "Yamaha Motor Co Ltd",
+      "display_label": "(7272.T)Yamaha Motor Co Ltd",
+      "bilingual_name": "Yamaha Motor Co Ltd"
+    },
+    {
+      "etf_id": "US-ROBX",
+      "holding_symbol": "688017.SS",
+      "holding_name": "Leader Harmonious Drive Systems Co Ltd Class A",
+      "weight": 0.0445445,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 8,
+      "holding_name_en": "Leader Harmonious Drive Systems Co Ltd Class A",
+      "holding_name_zh": null,
+      "display_name": "Leader Harmonious Drive Systems Co Ltd Class A",
+      "display_label": "(688017.SS)Leader Harmonious Drive Systems Co Ltd Class A",
+      "bilingual_name": "Leader Harmonious Drive Systems Co Ltd Class A"
     }
   ],
   "holdings_summary": {
-    "holding_count": 7,
-    "top_10_weight": 0.662392,
-    "top_3_weight": 0.380146
+    "holding_count": 8,
+    "top_10_weight": 0.717468,
+    "top_3_weight": 0.40832
   },
   "research": {
     "tier": "context",

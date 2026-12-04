@@ -51,7 +51,7 @@
   ],
   "metrics": {
     "alpha": {
-      "value": -58.3551,
+      "value": -58.3544,
       "unit": "percent"
     },
     "annualized_volatility": {
@@ -75,7 +75,7 @@
       "unit": "ratio"
     },
     "total_return_since_inception": {
-      "value": -33.8265,
+      "value": -33.8261,
       "unit": "percent"
     },
     "tracking_error": {
@@ -86,7 +86,7 @@
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 16.3819,
+    "value": 16.382,
     "currency": "USD"
   },
   "trend": [
@@ -996,10 +996,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 305.0,
-    "average_volume_20d": 1495.25,
-    "average_dollar_volume_20d": 24899.0593,
-    "relative_volume_20d": 0.204,
+    "latest_volume": 300.0,
+    "average_volume_20d": 1495.0,
+    "average_dollar_volume_20d": 24894.9653,
+    "relative_volume_20d": 0.2007,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -1009,7 +1009,7 @@
       "etf_id": "US-CABZ",
       "holding_symbol": "TSLA",
       "holding_name": "Tesla Inc",
-      "weight": 0.1095063,
+      "weight": 0.12014849,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -1021,26 +1021,12 @@
     },
     {
       "etf_id": "US-CABZ",
-      "holding_symbol": "UBER",
-      "holding_name": "Uber Technologies Inc",
-      "weight": 0.0598501,
+      "holding_symbol": "GOOGL",
+      "holding_name": "Alphabet Inc Class A",
+      "weight": 0.0648288,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
-      "holding_name_en": "Uber Technologies Inc",
-      "holding_name_zh": null,
-      "display_name": "Uber Technologies Inc",
-      "display_label": "(UBER)Uber Technologies Inc",
-      "bilingual_name": "Uber Technologies Inc"
-    },
-    {
-      "etf_id": "US-CABZ",
-      "holding_symbol": "GOOGL",
-      "holding_name": "Alphabet Inc Class A",
-      "weight": 0.0579701,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 3,
       "holding_name_en": "Alphabet Inc Class A",
       "holding_name_zh": "Alphabet A類股",
       "display_name": "Alphabet A類股",
@@ -1049,26 +1035,26 @@
     },
     {
       "etf_id": "US-CABZ",
-      "holding_symbol": "BIDU",
-      "holding_name": "Baidu Inc ADR",
-      "weight": 0.0531639,
+      "holding_symbol": "UBER",
+      "holding_name": "Uber Technologies Inc",
+      "weight": 0.064031,
       "as_of": null,
       "source": "yahoo",
-      "rank": 4,
-      "holding_name_en": "Baidu Inc ADR",
+      "rank": 3,
+      "holding_name_en": "Uber Technologies Inc",
       "holding_name_zh": null,
-      "display_name": "Baidu Inc ADR",
-      "display_label": "(BIDU)Baidu Inc ADR",
-      "bilingual_name": "Baidu Inc ADR"
+      "display_name": "Uber Technologies Inc",
+      "display_label": "(UBER)Uber Technologies Inc",
+      "bilingual_name": "Uber Technologies Inc"
     },
     {
       "etf_id": "US-CABZ",
       "holding_symbol": "AMZN",
       "holding_name": "Amazon.com Inc",
-      "weight": 0.0466338,
+      "weight": 0.0532277,
       "as_of": null,
       "source": "yahoo",
-      "rank": 5,
+      "rank": 4,
       "holding_name_en": "Amazon.com Inc",
       "holding_name_zh": "亞馬遜",
       "display_name": "亞馬遜",
@@ -1077,37 +1063,51 @@
     },
     {
       "etf_id": "US-CABZ",
-      "holding_symbol": "NVDA",
-      "holding_name": "NVIDIA Corp",
-      "weight": 0.0463475,
+      "holding_symbol": "BIDU",
+      "holding_name": "Baidu Inc ADR",
+      "weight": 0.0476176,
       "as_of": null,
       "source": "yahoo",
-      "rank": 6,
-      "holding_name_en": "NVIDIA Corp",
-      "holding_name_zh": "輝達",
-      "display_name": "輝達",
-      "display_label": "(NVDA)輝達",
-      "bilingual_name": "NVIDIA Corp（輝達）"
+      "rank": 5,
+      "holding_name_en": "Baidu Inc ADR",
+      "holding_name_zh": null,
+      "display_name": "Baidu Inc ADR",
+      "display_label": "(BIDU)Baidu Inc ADR",
+      "bilingual_name": "Baidu Inc ADR"
     },
     {
       "etf_id": "US-CABZ",
-      "holding_symbol": "WRD",
-      "holding_name": "WeRide Inc ADR",
-      "weight": 0.0453588,
+      "holding_symbol": "2498.HK",
+      "holding_name": "Robosense Technology Co Ltd",
+      "weight": 0.0445663,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 6,
+      "holding_name_en": "Robosense Technology Co Ltd",
+      "holding_name_zh": null,
+      "display_name": "Robosense Technology Co Ltd",
+      "display_label": "(2498.HK)Robosense Technology Co Ltd",
+      "bilingual_name": "Robosense Technology Co Ltd"
+    },
+    {
+      "etf_id": "US-CABZ",
+      "holding_symbol": "HSAI",
+      "holding_name": "Hesai Group ADR",
+      "weight": 0.0424697,
       "as_of": null,
       "source": "yahoo",
       "rank": 7,
-      "holding_name_en": "WeRide Inc ADR",
+      "holding_name_en": "Hesai Group ADR",
       "holding_name_zh": null,
-      "display_name": "WeRide Inc ADR",
-      "display_label": "(WRD)WeRide Inc ADR",
-      "bilingual_name": "WeRide Inc ADR"
+      "display_name": "Hesai Group ADR",
+      "display_label": "(HSAI)Hesai Group ADR",
+      "bilingual_name": "Hesai Group ADR"
     },
     {
       "etf_id": "US-CABZ",
       "holding_symbol": "XPEV",
       "holding_name": "XPeng Inc ADR",
-      "weight": 0.0397481,
+      "weight": 0.0414445,
       "as_of": null,
       "source": "yahoo",
       "rank": 8,
@@ -1119,37 +1119,37 @@
     },
     {
       "etf_id": "US-CABZ",
-      "holding_symbol": "2498.HK",
-      "holding_name": "Robosense Technology Co Ltd",
-      "weight": 0.0390658,
+      "holding_symbol": "OUST",
+      "holding_name": "Ouster Inc Ordinary Shares - Class A",
+      "weight": 0.040711,
       "as_of": null,
       "source": "yahoo",
       "rank": 9,
-      "holding_name_en": "Robosense Technology Co Ltd",
-      "holding_name_zh": null,
-      "display_name": "Robosense Technology Co Ltd",
-      "display_label": "(2498.HK)Robosense Technology Co Ltd",
-      "bilingual_name": "Robosense Technology Co Ltd"
-    },
-    {
-      "etf_id": "US-CABZ",
-      "holding_symbol": "OUST",
-      "holding_name": "Ouster Inc Ordinary Shares - Class A",
-      "weight": 0.0386566,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 10,
       "holding_name_en": "Ouster Inc Ordinary Shares - Class A",
       "holding_name_zh": null,
       "display_name": "Ouster Inc Ordinary Shares - Class A",
       "display_label": "(OUST)Ouster Inc Ordinary Shares - Class A",
       "bilingual_name": "Ouster Inc Ordinary Shares - Class A"
+    },
+    {
+      "etf_id": "US-CABZ",
+      "holding_symbol": "WRD",
+      "holding_name": "WeRide Inc ADR",
+      "weight": 0.0376376,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 10,
+      "holding_name_en": "WeRide Inc ADR",
+      "holding_name_zh": null,
+      "display_name": "WeRide Inc ADR",
+      "display_label": "(WRD)WeRide Inc ADR",
+      "bilingual_name": "WeRide Inc ADR"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.536301,
-    "top_3_weight": 0.227326
+    "top_10_weight": 0.556683,
+    "top_3_weight": 0.249008
   },
   "research": {
     "tier": "context",

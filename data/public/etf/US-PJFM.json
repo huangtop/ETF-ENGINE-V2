@@ -51,23 +51,23 @@
   ],
   "metrics": {
     "alpha": {
-      "value": -1.7302,
+      "value": -1.8696,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": 6.5217,
+      "value": 6.0602,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 18.2946,
+      "value": 18.2857,
       "unit": "percent"
     },
     "beta": {
-      "value": 0.968,
+      "value": 0.9676,
       "unit": "ratio"
     },
     "data_years": {
-      "value": 2.9405,
+      "value": 2.9444,
       "unit": "years"
     },
     "max_drawdown": {
@@ -75,22 +75,22 @@
       "unit": "percent"
     },
     "sharpe_ratio": {
-      "value": 0.2745,
+      "value": 0.2494,
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": 6.5217,
+      "value": 6.0602,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 11.1202,
+      "value": 11.1176,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
-    "date": "2026-12-02",
-    "value": 65.208,
+    "date": "2026-12-03",
+    "value": 65.326,
     "currency": "USD"
   },
   "trend": [
@@ -3057,20 +3057,24 @@
     {
       "date": "2026-12-02",
       "value": 131.01
+    },
+    {
+      "date": "2026-12-03",
+      "value": 131.25
     }
   ],
   "price_history": {
     "first_date": "2023-12-19",
-    "last_date": "2026-12-02",
-    "observations": 741,
+    "last_date": "2026-12-03",
+    "observations": 742,
     "one_year_eligible": true,
     "status": "complete_1y"
   },
   "liquidity": {
-    "as_of": "2026-12-02",
+    "as_of": "2026-12-03",
     "latest_volume": 100.0,
     "average_volume_20d": 165.0,
-    "average_dollar_volume_20d": 10559.6799,
+    "average_dollar_volume_20d": 10559.1098,
     "relative_volume_20d": 0.6061,
     "currency": "USD",
     "volume_unit": "shares",
@@ -3079,12 +3083,26 @@
   "top_holdings": [
     {
       "etf_id": "US-PJFM",
-      "holding_symbol": "NI",
-      "holding_name": "NiSource Inc",
-      "weight": 0.0473681,
+      "holding_symbol": "RL",
+      "holding_name": "Ralph Lauren Corp Class A",
+      "weight": 0.0360862,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
+      "holding_name_en": "Ralph Lauren Corp Class A",
+      "holding_name_zh": null,
+      "display_name": "Ralph Lauren Corp Class A",
+      "display_label": "(RL)Ralph Lauren Corp Class A",
+      "bilingual_name": "Ralph Lauren Corp Class A"
+    },
+    {
+      "etf_id": "US-PJFM",
+      "holding_symbol": "NI",
+      "holding_name": "NiSource Inc",
+      "weight": 0.0341505,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 2,
       "holding_name_en": "NiSource Inc",
       "holding_name_zh": null,
       "display_name": "NiSource Inc",
@@ -3095,10 +3113,10 @@
       "etf_id": "US-PJFM",
       "holding_symbol": "MKL",
       "holding_name": "Markel Group Inc",
-      "weight": 0.0365387,
+      "weight": 0.0326987,
       "as_of": null,
       "source": "yahoo",
-      "rank": 2,
+      "rank": 3,
       "holding_name_en": "Markel Group Inc",
       "holding_name_zh": null,
       "display_name": "Markel Group Inc",
@@ -3107,54 +3125,12 @@
     },
     {
       "etf_id": "US-PJFM",
-      "holding_symbol": "ELV",
-      "holding_name": "Elevance Health Inc",
-      "weight": 0.0329178,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 3,
-      "holding_name_en": "Elevance Health Inc",
-      "holding_name_zh": null,
-      "display_name": "Elevance Health Inc",
-      "display_label": "(ELV)Elevance Health Inc",
-      "bilingual_name": "Elevance Health Inc"
-    },
-    {
-      "etf_id": "US-PJFM",
-      "holding_symbol": "CHRD",
-      "holding_name": "Chord Energy Corp Ordinary Shares - New",
-      "weight": 0.0307553,
+      "holding_symbol": "CCK",
+      "holding_name": "Crown Holdings Inc",
+      "weight": 0.0326566,
       "as_of": null,
       "source": "yahoo",
       "rank": 4,
-      "holding_name_en": "Chord Energy Corp Ordinary Shares - New",
-      "holding_name_zh": null,
-      "display_name": "Chord Energy Corp Ordinary Shares - New",
-      "display_label": "(CHRD)Chord Energy Corp Ordinary Shares - New",
-      "bilingual_name": "Chord Energy Corp Ordinary Shares - New"
-    },
-    {
-      "etf_id": "US-PJFM",
-      "holding_symbol": "PR",
-      "holding_name": "Permian Resources Corp Class A",
-      "weight": 0.0301663,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 5,
-      "holding_name_en": "Permian Resources Corp Class A",
-      "holding_name_zh": null,
-      "display_name": "Permian Resources Corp Class A",
-      "display_label": "(PR)Permian Resources Corp Class A",
-      "bilingual_name": "Permian Resources Corp Class A"
-    },
-    {
-      "etf_id": "US-PJFM",
-      "holding_symbol": "CCK",
-      "holding_name": "Crown Holdings Inc",
-      "weight": 0.0299854,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 6,
       "holding_name_en": "Crown Holdings Inc",
       "holding_name_zh": null,
       "display_name": "Crown Holdings Inc",
@@ -3163,26 +3139,12 @@
     },
     {
       "etf_id": "US-PJFM",
-      "holding_symbol": "GLPI",
-      "holding_name": "Gaming and Leisure Properties Inc",
-      "weight": 0.02898,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 7,
-      "holding_name_en": "Gaming and Leisure Properties Inc",
-      "holding_name_zh": null,
-      "display_name": "Gaming and Leisure Properties Inc",
-      "display_label": "(GLPI)Gaming and Leisure Properties Inc",
-      "bilingual_name": "Gaming and Leisure Properties Inc"
-    },
-    {
-      "etf_id": "US-PJFM",
       "holding_symbol": "ARMK",
       "holding_name": "Aramark",
-      "weight": 0.0266381,
+      "weight": 0.0291147,
       "as_of": null,
       "source": "yahoo",
-      "rank": 8,
+      "rank": 5,
       "holding_name_en": "Aramark",
       "holding_name_zh": null,
       "display_name": "Aramark",
@@ -3191,9 +3153,51 @@
     },
     {
       "etf_id": "US-PJFM",
+      "holding_symbol": "GLPI",
+      "holding_name": "Gaming and Leisure Properties Inc",
+      "weight": 0.0288713,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 6,
+      "holding_name_en": "Gaming and Leisure Properties Inc",
+      "holding_name_zh": null,
+      "display_name": "Gaming and Leisure Properties Inc",
+      "display_label": "(GLPI)Gaming and Leisure Properties Inc",
+      "bilingual_name": "Gaming and Leisure Properties Inc"
+    },
+    {
+      "etf_id": "US-PJFM",
+      "holding_symbol": "LNC",
+      "holding_name": "Lincoln National Corp",
+      "weight": 0.0285172,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 7,
+      "holding_name_en": "Lincoln National Corp",
+      "holding_name_zh": null,
+      "display_name": "Lincoln National Corp",
+      "display_label": "(LNC)Lincoln National Corp",
+      "bilingual_name": "Lincoln National Corp"
+    },
+    {
+      "etf_id": "US-PJFM",
+      "holding_symbol": "ROIV",
+      "holding_name": "Roivant Sciences Ltd Ordinary Shares",
+      "weight": 0.0284389,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 8,
+      "holding_name_en": "Roivant Sciences Ltd Ordinary Shares",
+      "holding_name_zh": null,
+      "display_name": "Roivant Sciences Ltd Ordinary Shares",
+      "display_label": "(ROIV)Roivant Sciences Ltd Ordinary Shares",
+      "bilingual_name": "Roivant Sciences Ltd Ordinary Shares"
+    },
+    {
+      "etf_id": "US-PJFM",
       "holding_symbol": "AXS",
       "holding_name": "Axis Capital Holdings Ltd",
-      "weight": 0.0266201,
+      "weight": 0.0277455,
       "as_of": null,
       "source": "yahoo",
       "rank": 9,
@@ -3205,23 +3209,23 @@
     },
     {
       "etf_id": "US-PJFM",
-      "holding_symbol": "RL",
-      "holding_name": "Ralph Lauren Corp Class A",
-      "weight": 0.0261916,
+      "holding_symbol": "CHRD",
+      "holding_name": "Chord Energy Corp Ordinary Shares - New",
+      "weight": 0.0270818,
       "as_of": null,
       "source": "yahoo",
       "rank": 10,
-      "holding_name_en": "Ralph Lauren Corp Class A",
+      "holding_name_en": "Chord Energy Corp Ordinary Shares - New",
       "holding_name_zh": null,
-      "display_name": "Ralph Lauren Corp Class A",
-      "display_label": "(RL)Ralph Lauren Corp Class A",
-      "bilingual_name": "Ralph Lauren Corp Class A"
+      "display_name": "Chord Energy Corp Ordinary Shares - New",
+      "display_label": "(CHRD)Chord Energy Corp Ordinary Shares - New",
+      "bilingual_name": "Chord Energy Corp Ordinary Shares - New"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.316161,
-    "top_3_weight": 0.116825
+    "top_10_weight": 0.305361,
+    "top_3_weight": 0.102935
   },
   "research": {
     "tier": "context",

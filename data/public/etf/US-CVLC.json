@@ -51,11 +51,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": 0.0626,
+      "value": 0.0622,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": 9.3037,
+      "value": 9.3032,
       "unit": "percent"
     },
     "annualized_volatility": {
@@ -79,7 +79,7 @@
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": 9.3037,
+      "value": 9.3032,
       "unit": "percent"
     },
     "tracking_error": {
@@ -90,7 +90,7 @@
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 91.6284,
+    "value": 91.628,
     "currency": "USD"
   },
   "trend": [
@@ -3128,10 +3128,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 67767.0,
-    "average_volume_20d": 28628.35,
-    "average_dollar_volume_20d": 2599793.9013,
-    "relative_volume_20d": 2.3671,
+    "latest_volume": 67800.0,
+    "average_volume_20d": 28630.0,
+    "average_dollar_volume_20d": 2599943.7173,
+    "relative_volume_20d": 2.3681,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -3141,7 +3141,7 @@
       "etf_id": "US-CVLC",
       "holding_symbol": "AAPL",
       "holding_name": "Apple Inc",
-      "weight": 0.0743084,
+      "weight": 0.0784482,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -3153,26 +3153,12 @@
     },
     {
       "etf_id": "US-CVLC",
-      "holding_symbol": "NVDA",
-      "holding_name": "NVIDIA Corp",
-      "weight": 0.0697967,
+      "holding_symbol": "MSFT",
+      "holding_name": "Microsoft Corp",
+      "weight": 0.0543586,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
-      "holding_name_en": "NVIDIA Corp",
-      "holding_name_zh": "輝達",
-      "display_name": "輝達",
-      "display_label": "(NVDA)輝達",
-      "bilingual_name": "NVIDIA Corp（輝達）"
-    },
-    {
-      "etf_id": "US-CVLC",
-      "holding_symbol": "MSFT",
-      "holding_name": "Microsoft Corp",
-      "weight": 0.056658,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 3,
       "holding_name_en": "Microsoft Corp",
       "holding_name_zh": "微軟",
       "display_name": "微軟",
@@ -3181,9 +3167,23 @@
     },
     {
       "etf_id": "US-CVLC",
+      "holding_symbol": "NVDA",
+      "holding_name": "NVIDIA Corp",
+      "weight": 0.0534752,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 3,
+      "holding_name_en": "NVIDIA Corp",
+      "holding_name_zh": "輝達",
+      "display_name": "輝達",
+      "display_label": "(NVDA)輝達",
+      "bilingual_name": "NVIDIA Corp（輝達）"
+    },
+    {
+      "etf_id": "US-CVLC",
       "holding_symbol": "GOOGL",
       "holding_name": "Alphabet Inc Class A",
-      "weight": 0.0446162,
+      "weight": 0.0483654,
       "as_of": null,
       "source": "yahoo",
       "rank": 4,
@@ -3197,7 +3197,7 @@
       "etf_id": "US-CVLC",
       "holding_symbol": "AMZN",
       "holding_name": "Amazon.com Inc",
-      "weight": 0.035692,
+      "weight": 0.0394897,
       "as_of": null,
       "source": "yahoo",
       "rank": 5,
@@ -3211,7 +3211,7 @@
       "etf_id": "US-CVLC",
       "holding_symbol": "AVGO",
       "holding_name": "Broadcom Inc",
-      "weight": 0.0234683,
+      "weight": 0.0239879,
       "as_of": null,
       "source": "yahoo",
       "rank": 6,
@@ -3225,7 +3225,7 @@
       "etf_id": "US-CVLC",
       "holding_symbol": "LLY",
       "holding_name": "Eli Lilly and Co",
-      "weight": 0.0193832,
+      "weight": 0.0195919,
       "as_of": null,
       "source": "yahoo",
       "rank": 7,
@@ -3237,26 +3237,12 @@
     },
     {
       "etf_id": "US-CVLC",
-      "holding_symbol": "MU",
-      "holding_name": "Micron Technology Inc",
-      "weight": 0.0159102,
+      "holding_symbol": "JPM",
+      "holding_name": "JPMorgan Chase & Co",
+      "weight": 0.0141945,
       "as_of": null,
       "source": "yahoo",
       "rank": 8,
-      "holding_name_en": "Micron Technology Inc",
-      "holding_name_zh": "美光科技",
-      "display_name": "美光科技",
-      "display_label": "(MU)美光科技",
-      "bilingual_name": "Micron Technology Inc（美光科技）"
-    },
-    {
-      "etf_id": "US-CVLC",
-      "holding_symbol": "JPM",
-      "holding_name": "JPMorgan Chase & Co",
-      "weight": 0.0144419,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 9,
       "holding_name_en": "JPMorgan Chase & Co",
       "holding_name_zh": null,
       "display_name": "JPMorgan Chase & Co",
@@ -3265,23 +3251,37 @@
     },
     {
       "etf_id": "US-CVLC",
-      "holding_symbol": "AMD",
-      "holding_name": "Advanced Micro Devices Inc",
-      "weight": 0.013586,
+      "holding_symbol": "MU",
+      "holding_name": "Micron Technology Inc",
+      "weight": 0.0127595,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 9,
+      "holding_name_en": "Micron Technology Inc",
+      "holding_name_zh": "美光科技",
+      "display_name": "美光科技",
+      "display_label": "(MU)美光科技",
+      "bilingual_name": "Micron Technology Inc（美光科技）"
+    },
+    {
+      "etf_id": "US-CVLC",
+      "holding_symbol": "V",
+      "holding_name": "Visa Inc Class A",
+      "weight": 0.0127087,
       "as_of": null,
       "source": "yahoo",
       "rank": 10,
-      "holding_name_en": "Advanced Micro Devices Inc",
-      "holding_name_zh": "超微半導體",
-      "display_name": "超微半導體",
-      "display_label": "(AMD)超微半導體",
-      "bilingual_name": "Advanced Micro Devices Inc（超微半導體）"
+      "holding_name_en": "Visa Inc Class A",
+      "holding_name_zh": null,
+      "display_name": "Visa Inc Class A",
+      "display_label": "(V)Visa Inc Class A",
+      "bilingual_name": "Visa Inc Class A"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.367861,
-    "top_3_weight": 0.200763
+    "top_10_weight": 0.35738,
+    "top_3_weight": 0.186282
   },
   "research": {
     "tier": "context",

@@ -51,11 +51,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": 6.4835,
+      "value": 6.4546,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 29.7318,
+      "value": 29.7334,
       "unit": "percent"
     },
     "beta": {
@@ -75,18 +75,18 @@
       "unit": "ratio"
     },
     "total_return_since_inception": {
-      "value": -0.0392,
+      "value": -0.0502,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 19.9489,
+      "value": 19.9513,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 19.9022,
+    "value": 19.9,
     "currency": "USD"
   },
   "trend": [
@@ -472,7 +472,7 @@
     },
     {
       "date": "2026-12-03",
-      "value": 99.96
+      "value": 99.95
     }
   ],
   "price_history": {
@@ -484,10 +484,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 20625.0,
-    "average_volume_20d": 43156.25,
-    "average_dollar_volume_20d": 865980.9393,
-    "relative_volume_20d": 0.4779,
+    "latest_volume": 20600.0,
+    "average_volume_20d": 43155.0,
+    "average_dollar_volume_20d": 865953.7945,
+    "relative_volume_20d": 0.4773,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -497,7 +497,7 @@
       "etf_id": "US-AIHY",
       "holding_symbol": "FGXXX",
       "holding_name": "First American Government Obligs X",
-      "weight": 0.2618515,
+      "weight": 0.2440185,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -511,7 +511,7 @@
       "etf_id": "US-AIHY",
       "holding_symbol": "MSFT",
       "holding_name": "Microsoft Corp",
-      "weight": 0.216008,
+      "weight": 0.19252568,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
@@ -525,7 +525,7 @@
       "etf_id": "US-AIHY",
       "holding_symbol": "META",
       "holding_name": "Meta Platforms Inc Class A",
-      "weight": 0.1942236,
+      "weight": 0.18956551,
       "as_of": null,
       "source": "yahoo",
       "rank": 3,
@@ -537,12 +537,26 @@
     },
     {
       "etf_id": "US-AIHY",
-      "holding_symbol": "AMZN",
-      "holding_name": "Amazon.com Inc",
-      "weight": 0.0370069,
+      "holding_symbol": "AAPL",
+      "holding_name": "Apple Inc",
+      "weight": 0.0650286,
       "as_of": null,
       "source": "yahoo",
       "rank": 4,
+      "holding_name_en": "Apple Inc",
+      "holding_name_zh": "蘋果",
+      "display_name": "蘋果",
+      "display_label": "(AAPL)蘋果",
+      "bilingual_name": "Apple Inc（蘋果）"
+    },
+    {
+      "etf_id": "US-AIHY",
+      "holding_symbol": "AMZN",
+      "holding_name": "Amazon.com Inc",
+      "weight": 0.0399591,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 5,
       "holding_name_en": "Amazon.com Inc",
       "holding_name_zh": "亞馬遜",
       "display_name": "亞馬遜",
@@ -553,10 +567,10 @@
       "etf_id": "US-AIHY",
       "holding_symbol": "GOOGL",
       "holding_name": "Alphabet Inc Class A",
-      "weight": 0.0356122,
+      "weight": 0.0390902,
       "as_of": null,
       "source": "yahoo",
-      "rank": 5,
+      "rank": 6,
       "holding_name_en": "Alphabet Inc Class A",
       "holding_name_zh": "Alphabet A類股",
       "display_name": "Alphabet A類股",
@@ -567,35 +581,21 @@
       "etf_id": "US-AIHY",
       "holding_symbol": "SPCX",
       "holding_name": "Space Exploration Technologies Corp Class A",
-      "weight": 0.0344927,
+      "weight": 0.0358109,
       "as_of": null,
       "source": "yahoo",
-      "rank": 6,
+      "rank": 7,
       "holding_name_en": "Space Exploration Technologies Corp Class A",
       "holding_name_zh": null,
       "display_name": "Space Exploration Technologies Corp Class A",
       "display_label": "(SPCX)Space Exploration Technologies Corp Class A",
       "bilingual_name": "Space Exploration Technologies Corp Class A"
-    },
-    {
-      "etf_id": "US-AIHY",
-      "holding_symbol": "AAPL",
-      "holding_name": "Apple Inc",
-      "weight": 0.032105,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 7,
-      "holding_name_en": "Apple Inc",
-      "holding_name_zh": "蘋果",
-      "display_name": "蘋果",
-      "display_label": "(AAPL)蘋果",
-      "bilingual_name": "Apple Inc（蘋果）"
     }
   ],
   "holdings_summary": {
     "holding_count": 7,
-    "top_10_weight": 0.8113,
-    "top_3_weight": 0.672083
+    "top_10_weight": 0.805998,
+    "top_3_weight": 0.62611
   },
   "research": {
     "tier": "context",

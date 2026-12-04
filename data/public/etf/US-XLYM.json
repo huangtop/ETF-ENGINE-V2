@@ -55,19 +55,19 @@
   ],
   "metrics": {
     "alpha": {
-      "value": 90.3627,
+      "value": 82.5475,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 31.1274,
+      "value": 30.7659,
       "unit": "percent"
     },
     "beta": {
-      "value": 1.0408,
+      "value": 1.0389,
       "unit": "ratio"
     },
     "data_years": {
-      "value": 0.1389,
+      "value": 0.1429,
       "unit": "years"
     },
     "max_drawdown": {
@@ -79,18 +79,18 @@
       "unit": "ratio"
     },
     "total_return_since_inception": {
-      "value": 8.0665,
+      "value": 7.3368,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 16.1349,
+      "value": 16.1543,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
-    "date": "2026-12-02",
-    "value": 26.66,
+    "date": "2026-12-03",
+    "value": 26.48,
     "currency": "USD"
   },
   "trend": [
@@ -233,21 +233,25 @@
     {
       "date": "2026-12-02",
       "value": 108.07
+    },
+    {
+      "date": "2026-12-03",
+      "value": 107.34
     }
   ],
   "price_history": {
     "first_date": "2026-10-14",
-    "last_date": "2026-12-02",
-    "observations": 35,
+    "last_date": "2026-12-03",
+    "observations": 36,
     "one_year_eligible": false,
     "status": "insufficient_history"
   },
   "liquidity": {
-    "as_of": "2026-12-02",
-    "latest_volume": 200.0,
+    "as_of": "2026-12-03",
+    "latest_volume": 100.0,
     "average_volume_20d": 6095.0,
-    "average_dollar_volume_20d": 155759.9964,
-    "relative_volume_20d": 0.0328,
+    "average_dollar_volume_20d": 155758.7964,
+    "relative_volume_20d": 0.0164,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -257,7 +261,7 @@
       "etf_id": "US-XLYM",
       "holding_symbol": "XLY",
       "holding_name": "State Street® CnsmrDiscSelSectSPDR®ETF",
-      "weight": 0.65334356,
+      "weight": 0.64827365,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -271,7 +275,7 @@
       "etf_id": "US-XLYM",
       "holding_symbol": "AMZN",
       "holding_name": "Amazon.com Inc",
-      "weight": 0.165084,
+      "weight": 0.1703743,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
@@ -285,7 +289,7 @@
       "etf_id": "US-XLYM",
       "holding_symbol": "TSLA",
       "holding_name": "Tesla Inc",
-      "weight": 0.0670559,
+      "weight": 0.0667337,
       "as_of": null,
       "source": "yahoo",
       "rank": 3,
@@ -299,7 +303,7 @@
       "etf_id": "US-XLYM",
       "holding_symbol": "HD",
       "holding_name": "The Home Depot Inc",
-      "weight": 0.0184052,
+      "weight": 0.0188776,
       "as_of": null,
       "source": "yahoo",
       "rank": 4,
@@ -312,8 +316,8 @@
   ],
   "holdings_summary": {
     "holding_count": 4,
-    "top_10_weight": 0.903889,
-    "top_3_weight": 0.885483
+    "top_10_weight": 0.904259,
+    "top_3_weight": 0.885382
   },
   "research": {
     "tier": "context",

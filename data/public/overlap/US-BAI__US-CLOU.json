@@ -1,14 +1,20 @@
 {
   "left_etf_id": "US-BAI",
   "right_etf_id": "US-CLOU",
-  "overlap_ratio": 0.031288,
-  "shared_holdings_count": 1,
+  "overlap_ratio": 0.073877,
+  "shared_holdings_count": 2,
   "shared_holdings": [
     {
+      "holding_symbol": "ANT",
+      "left_weight": 0.070876,
+      "right_weight": 0.040353,
+      "overlap_weight": 0.040353
+    },
+    {
       "holding_symbol": "SNOW",
-      "left_weight": 0.031288,
-      "right_weight": 0.065693,
-      "overlap_weight": 0.031288
+      "left_weight": 0.033524,
+      "right_weight": 0.041661,
+      "overlap_weight": 0.033524
     }
   ]
 }

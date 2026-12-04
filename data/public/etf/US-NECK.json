@@ -51,11 +51,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": -46.3032,
+      "value": -46.2156,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 83.2356,
+      "value": 83.2399,
       "unit": "percent"
     },
     "beta": {
@@ -75,18 +75,18 @@
       "unit": "ratio"
     },
     "total_return_since_inception": {
-      "value": -23.4952,
+      "value": -23.4824,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 66.5006,
+      "value": 66.5059,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 19.1568,
+    "value": 19.16,
     "currency": "USD"
   },
   "trend": [
@@ -292,7 +292,7 @@
     },
     {
       "date": "2026-12-03",
-      "value": 76.5
+      "value": 76.52
     }
   ],
   "price_history": {
@@ -304,10 +304,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 6843.0,
-    "average_volume_20d": 11392.15,
-    "average_dollar_volume_20d": 195024.2495,
-    "relative_volume_20d": 0.6007,
+    "latest_volume": 6800.0,
+    "average_volume_20d": 11390.0,
+    "average_dollar_volume_20d": 194984.1506,
+    "relative_volume_20d": 0.597,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -315,26 +315,12 @@
   "top_holdings": [
     {
       "etf_id": "US-NECK",
-      "holding_symbol": "FGXXX",
-      "holding_name": "First American Government Obligs X",
-      "weight": 0.1748126,
+      "holding_symbol": "000660.KQ",
+      "holding_name": "SK hynix Inc",
+      "weight": 0.106375,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
-      "holding_name_en": "First American Government Obligs X",
-      "holding_name_zh": null,
-      "display_name": "First American Government Obligs X",
-      "display_label": "(FGXXX)First American Government Obligs X",
-      "bilingual_name": "First American Government Obligs X"
-    },
-    {
-      "etf_id": "US-NECK",
-      "holding_symbol": "000660.KQ",
-      "holding_name": "SK hynix Inc",
-      "weight": 0.1042429,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 2,
       "holding_name_en": "SK hynix Inc",
       "holding_name_zh": null,
       "display_name": "SK hynix Inc",
@@ -343,26 +329,26 @@
     },
     {
       "etf_id": "US-NECK",
-      "holding_symbol": "LITE",
-      "holding_name": "Lumentum Holdings Inc",
-      "weight": 0.0872912,
+      "holding_symbol": "COHR",
+      "holding_name": "Coherent Corp",
+      "weight": 0.0877928,
       "as_of": null,
       "source": "yahoo",
-      "rank": 3,
-      "holding_name_en": "Lumentum Holdings Inc",
+      "rank": 2,
+      "holding_name_en": "Coherent Corp",
       "holding_name_zh": null,
-      "display_name": "Lumentum Holdings Inc",
-      "display_label": "(LITE)Lumentum Holdings Inc",
-      "bilingual_name": "Lumentum Holdings Inc"
+      "display_name": "Coherent Corp",
+      "display_label": "(COHR)Coherent Corp",
+      "bilingual_name": "Coherent Corp"
     },
     {
       "etf_id": "US-NECK",
       "holding_symbol": "005930.KQ",
       "holding_name": "Samsung Electronics Co Ltd",
-      "weight": 0.0850566,
+      "weight": 0.0847711,
       "as_of": null,
       "source": "yahoo",
-      "rank": 4,
+      "rank": 3,
       "holding_name_en": "Samsung Electronics Co Ltd",
       "holding_name_zh": null,
       "display_name": "Samsung Electronics Co Ltd",
@@ -371,9 +357,23 @@
     },
     {
       "etf_id": "US-NECK",
+      "holding_symbol": "ASML",
+      "holding_name": "ASML Holding NV ADR",
+      "weight": 0.0680295,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 4,
+      "holding_name_en": "ASML Holding NV ADR",
+      "holding_name_zh": "艾司摩爾ADR",
+      "display_name": "艾司摩爾ADR",
+      "display_label": "(ASML)艾司摩爾ADR",
+      "bilingual_name": "ASML Holding NV ADR（艾司摩爾ADR）"
+    },
+    {
+      "etf_id": "US-NECK",
       "holding_symbol": "MU",
       "holding_name": "Micron Technology Inc",
-      "weight": 0.0743661,
+      "weight": 0.067413,
       "as_of": null,
       "source": "yahoo",
       "rank": 5,
@@ -385,37 +385,37 @@
     },
     {
       "etf_id": "US-NECK",
-      "holding_symbol": "ASML",
-      "holding_name": "ASML Holding NV ADR",
-      "weight": 0.0696814,
+      "holding_symbol": "LITE",
+      "holding_name": "Lumentum Holdings Inc",
+      "weight": 0.06642351,
       "as_of": null,
       "source": "yahoo",
       "rank": 6,
-      "holding_name_en": "ASML Holding NV ADR",
-      "holding_name_zh": "艾司摩爾ADR",
-      "display_name": "艾司摩爾ADR",
-      "display_label": "(ASML)艾司摩爾ADR",
-      "bilingual_name": "ASML Holding NV ADR（艾司摩爾ADR）"
+      "holding_name_en": "Lumentum Holdings Inc",
+      "holding_name_zh": null,
+      "display_name": "Lumentum Holdings Inc",
+      "display_label": "(LITE)Lumentum Holdings Inc",
+      "bilingual_name": "Lumentum Holdings Inc"
     },
     {
       "etf_id": "US-NECK",
-      "holding_symbol": "COHR",
-      "holding_name": "Coherent Corp",
-      "weight": 0.0655136,
+      "holding_symbol": "ANET",
+      "holding_name": "Arista Networks Inc",
+      "weight": 0.0575307,
       "as_of": null,
       "source": "yahoo",
       "rank": 7,
-      "holding_name_en": "Coherent Corp",
+      "holding_name_en": "Arista Networks Inc",
       "holding_name_zh": null,
-      "display_name": "Coherent Corp",
-      "display_label": "(COHR)Coherent Corp",
-      "bilingual_name": "Coherent Corp"
+      "display_name": "Arista Networks Inc",
+      "display_label": "(ANET)Arista Networks Inc",
+      "bilingual_name": "Arista Networks Inc"
     },
     {
       "etf_id": "US-NECK",
       "holding_symbol": "TSM",
       "holding_name": "Taiwan Semiconductor Manufacturing Co Ltd ADR",
-      "weight": 0.0522094,
+      "weight": 0.0545584,
       "as_of": null,
       "source": "yahoo",
       "rank": 8,
@@ -427,37 +427,37 @@
     },
     {
       "etf_id": "US-NECK",
-      "holding_symbol": "VRT",
-      "holding_name": "Vertiv Holdings Co Class A",
-      "weight": 0.0517304,
+      "holding_symbol": "GEV",
+      "holding_name": "GE Vernova Inc",
+      "weight": 0.0534988,
       "as_of": null,
       "source": "yahoo",
       "rank": 9,
-      "holding_name_en": "Vertiv Holdings Co Class A",
-      "holding_name_zh": null,
-      "display_name": "Vertiv Holdings Co Class A",
-      "display_label": "(VRT)Vertiv Holdings Co Class A",
-      "bilingual_name": "Vertiv Holdings Co Class A"
-    },
-    {
-      "etf_id": "US-NECK",
-      "holding_symbol": "GEV",
-      "holding_name": "GE Vernova Inc",
-      "weight": 0.0508994,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 10,
       "holding_name_en": "GE Vernova Inc",
       "holding_name_zh": null,
       "display_name": "GE Vernova Inc",
       "display_label": "(GEV)GE Vernova Inc",
       "bilingual_name": "GE Vernova Inc"
+    },
+    {
+      "etf_id": "US-NECK",
+      "holding_symbol": "AVGO",
+      "holding_name": "Broadcom Inc",
+      "weight": 0.0521508,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 10,
+      "holding_name_en": "Broadcom Inc",
+      "holding_name_zh": "博通",
+      "display_name": "博通",
+      "display_label": "(AVGO)博通",
+      "bilingual_name": "Broadcom Inc（博通）"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.815804,
-    "top_3_weight": 0.366347
+    "top_10_weight": 0.698544,
+    "top_3_weight": 0.278939
   },
   "research": {
     "tier": "context",

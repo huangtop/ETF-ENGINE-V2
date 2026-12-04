@@ -1,14 +1,20 @@
 {
   "left_etf_id": "US-BUG",
   "right_etf_id": "US-CHAT",
-  "overlap_ratio": 0.03545,
-  "shared_holdings_count": 1,
+  "overlap_ratio": 0.078664,
+  "shared_holdings_count": 2,
   "shared_holdings": [
     {
+      "holding_symbol": "NET",
+      "left_weight": 0.069181,
+      "right_weight": 0.042235,
+      "overlap_weight": 0.042235
+    },
+    {
       "holding_symbol": "CRWD",
-      "left_weight": 0.073524,
-      "right_weight": 0.03545,
-      "overlap_weight": 0.03545
+      "left_weight": 0.055206,
+      "right_weight": 0.036429,
+      "overlap_weight": 0.036429
     }
   ]
 }

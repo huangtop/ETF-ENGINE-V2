@@ -55,15 +55,15 @@
   ],
   "metrics": {
     "alpha": {
-      "value": -7.1126,
+      "value": -7.1118,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": -3.5208,
+      "value": -3.5201,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 32.2039,
+      "value": 32.2038,
       "unit": "percent"
     },
     "beta": {
@@ -83,7 +83,7 @@
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": -3.5208,
+      "value": -3.5201,
       "unit": "percent"
     },
     "tracking_error": {
@@ -94,7 +94,7 @@
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 26.7448,
+    "value": 26.745,
     "currency": "USD"
   },
   "trend": [
@@ -1956,7 +1956,7 @@
     },
     {
       "date": "2026-12-03",
-      "value": 104.13
+      "value": 104.14
     }
   ],
   "price_history": {
@@ -1968,10 +1968,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 4004.0,
-    "average_volume_20d": 3410.2,
-    "average_dollar_volume_20d": 90742.7843,
-    "relative_volume_20d": 1.1741,
+    "latest_volume": 4000.0,
+    "average_volume_20d": 3410.0,
+    "average_dollar_volume_20d": 90737.4753,
+    "relative_volume_20d": 1.173,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -1981,7 +1981,7 @@
       "etf_id": "US-UX",
       "holding_symbol": "U-U.TO",
       "holding_name": "Sprott Physical Uranium Trust",
-      "weight": 0.1992684,
+      "weight": 0.20015329,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -1990,26 +1990,12 @@
       "display_name": "Sprott Physical Uranium Trust",
       "display_label": "(U-U.TO)Sprott Physical Uranium Trust",
       "bilingual_name": "Sprott Physical Uranium Trust"
-    },
-    {
-      "etf_id": "US-UX",
-      "holding_symbol": "FGXXX",
-      "holding_name": "First American Government Obligs X",
-      "weight": 0.0414464,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 2,
-      "holding_name_en": "First American Government Obligs X",
-      "holding_name_zh": null,
-      "display_name": "First American Government Obligs X",
-      "display_label": "(FGXXX)First American Government Obligs X",
-      "bilingual_name": "First American Government Obligs X"
     }
   ],
   "holdings_summary": {
-    "holding_count": 2,
-    "top_10_weight": 0.240715,
-    "top_3_weight": 0.240715
+    "holding_count": 1,
+    "top_10_weight": 0.200153,
+    "top_3_weight": 0.200153
   },
   "research": {
     "tier": "context",

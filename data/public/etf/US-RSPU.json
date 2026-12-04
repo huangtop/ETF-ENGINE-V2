@@ -59,15 +59,15 @@
   ],
   "metrics": {
     "alpha": {
-      "value": 7.0178,
+      "value": 7.0241,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": 7.0495,
+      "value": 7.0562,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 15.0406,
+      "value": 15.0407,
       "unit": "percent"
     },
     "beta": {
@@ -83,22 +83,22 @@
       "unit": "percent"
     },
     "sharpe_ratio": {
-      "value": 0.369,
+      "value": 0.3694,
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": 7.0495,
+      "value": 7.0562,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 20.1911,
+      "value": 20.1912,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 79.235,
+    "value": 79.24,
     "currency": "USD"
   },
   "trend": [
@@ -3124,7 +3124,7 @@
     },
     {
       "date": "2026-12-03",
-      "value": 160.06
+      "value": 160.07
     }
   ],
   "price_history": {
@@ -3136,10 +3136,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 25153.0,
-    "average_volume_20d": 74727.65,
-    "average_dollar_volume_20d": 5791749.8364,
-    "relative_volume_20d": 0.3366,
+    "latest_volume": 25200.0,
+    "average_volume_20d": 74730.0,
+    "average_dollar_volume_20d": 5791942.3352,
+    "relative_volume_20d": 0.3372,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -3147,26 +3147,12 @@
   "top_holdings": [
     {
       "etf_id": "US-RSPU",
-      "holding_symbol": "PNW",
-      "holding_name": "Pinnacle West Capital Corp",
-      "weight": 0.0345537,
+      "holding_symbol": "WEC",
+      "holding_name": "WEC Energy Group Inc",
+      "weight": 0.0349686,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
-      "holding_name_en": "Pinnacle West Capital Corp",
-      "holding_name_zh": null,
-      "display_name": "Pinnacle West Capital Corp",
-      "display_label": "(PNW)Pinnacle West Capital Corp",
-      "bilingual_name": "Pinnacle West Capital Corp"
-    },
-    {
-      "etf_id": "US-RSPU",
-      "holding_symbol": "WEC",
-      "holding_name": "WEC Energy Group Inc",
-      "weight": 0.034547,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 2,
       "holding_name_en": "WEC Energy Group Inc",
       "holding_name_zh": null,
       "display_name": "WEC Energy Group Inc",
@@ -3177,10 +3163,10 @@
       "etf_id": "US-RSPU",
       "holding_symbol": "ED",
       "holding_name": "Consolidated Edison Inc",
-      "weight": 0.0342845,
+      "weight": 0.0348837,
       "as_of": null,
       "source": "yahoo",
-      "rank": 3,
+      "rank": 2,
       "holding_name_en": "Consolidated Edison Inc",
       "holding_name_zh": null,
       "display_name": "Consolidated Edison Inc",
@@ -3189,68 +3175,40 @@
     },
     {
       "etf_id": "US-RSPU",
-      "holding_symbol": "NI",
-      "holding_name": "NiSource Inc",
-      "weight": 0.0337941,
+      "holding_symbol": "EIX",
+      "holding_name": "Edison International",
+      "weight": 0.034417,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 3,
+      "holding_name_en": "Edison International",
+      "holding_name_zh": null,
+      "display_name": "Edison International",
+      "display_label": "(EIX)Edison International",
+      "bilingual_name": "Edison International"
+    },
+    {
+      "etf_id": "US-RSPU",
+      "holding_symbol": "AWK",
+      "holding_name": "American Water Works Co Inc",
+      "weight": 0.0342233,
       "as_of": null,
       "source": "yahoo",
       "rank": 4,
-      "holding_name_en": "NiSource Inc",
+      "holding_name_en": "American Water Works Co Inc",
       "holding_name_zh": null,
-      "display_name": "NiSource Inc",
-      "display_label": "(NI)NiSource Inc",
-      "bilingual_name": "NiSource Inc"
-    },
-    {
-      "etf_id": "US-RSPU",
-      "holding_symbol": "CNP",
-      "holding_name": "CenterPoint Energy Inc",
-      "weight": 0.0337162,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 5,
-      "holding_name_en": "CenterPoint Energy Inc",
-      "holding_name_zh": null,
-      "display_name": "CenterPoint Energy Inc",
-      "display_label": "(CNP)CenterPoint Energy Inc",
-      "bilingual_name": "CenterPoint Energy Inc"
-    },
-    {
-      "etf_id": "US-RSPU",
-      "holding_symbol": "SO",
-      "holding_name": "Southern Co",
-      "weight": 0.033515,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 6,
-      "holding_name_en": "Southern Co",
-      "holding_name_zh": null,
-      "display_name": "Southern Co",
-      "display_label": "(SO)Southern Co",
-      "bilingual_name": "Southern Co"
-    },
-    {
-      "etf_id": "US-RSPU",
-      "holding_symbol": "EVRG",
-      "holding_name": "Evergy Inc",
-      "weight": 0.0334282,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 7,
-      "holding_name_en": "Evergy Inc",
-      "holding_name_zh": null,
-      "display_name": "Evergy Inc",
-      "display_label": "(EVRG)Evergy Inc",
-      "bilingual_name": "Evergy Inc"
+      "display_name": "American Water Works Co Inc",
+      "display_label": "(AWK)American Water Works Co Inc",
+      "bilingual_name": "American Water Works Co Inc"
     },
     {
       "etf_id": "US-RSPU",
       "holding_symbol": "DUK",
       "holding_name": "Duke Energy Corp",
-      "weight": 0.0334205,
+      "weight": 0.0342144,
       "as_of": null,
       "source": "yahoo",
-      "rank": 8,
+      "rank": 5,
       "holding_name_en": "Duke Energy Corp",
       "holding_name_zh": null,
       "display_name": "Duke Energy Corp",
@@ -3259,37 +3217,79 @@
     },
     {
       "etf_id": "US-RSPU",
-      "holding_symbol": "EXC",
-      "holding_name": "Exelon Corp",
-      "weight": 0.0333739,
+      "holding_symbol": "NI",
+      "holding_name": "NiSource Inc",
+      "weight": 0.0340165,
       "as_of": null,
       "source": "yahoo",
-      "rank": 9,
-      "holding_name_en": "Exelon Corp",
+      "rank": 6,
+      "holding_name_en": "NiSource Inc",
       "holding_name_zh": null,
-      "display_name": "Exelon Corp",
-      "display_label": "(EXC)Exelon Corp",
-      "bilingual_name": "Exelon Corp"
+      "display_name": "NiSource Inc",
+      "display_label": "(NI)NiSource Inc",
+      "bilingual_name": "NiSource Inc"
+    },
+    {
+      "etf_id": "US-RSPU",
+      "holding_symbol": "AEE",
+      "holding_name": "Ameren Corp",
+      "weight": 0.0337764,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 7,
+      "holding_name_en": "Ameren Corp",
+      "holding_name_zh": null,
+      "display_name": "Ameren Corp",
+      "display_label": "(AEE)Ameren Corp",
+      "bilingual_name": "Ameren Corp"
+    },
+    {
+      "etf_id": "US-RSPU",
+      "holding_symbol": "EVRG",
+      "holding_name": "Evergy Inc",
+      "weight": 0.0337337,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 8,
+      "holding_name_en": "Evergy Inc",
+      "holding_name_zh": null,
+      "display_name": "Evergy Inc",
+      "display_label": "(EVRG)Evergy Inc",
+      "bilingual_name": "Evergy Inc"
     },
     {
       "etf_id": "US-RSPU",
       "holding_symbol": "LNT",
       "holding_name": "Alliant Energy Corp",
-      "weight": 0.0333605,
+      "weight": 0.0336752,
       "as_of": null,
       "source": "yahoo",
-      "rank": 10,
+      "rank": 9,
       "holding_name_en": "Alliant Energy Corp",
       "holding_name_zh": null,
       "display_name": "Alliant Energy Corp",
       "display_label": "(LNT)Alliant Energy Corp",
       "bilingual_name": "Alliant Energy Corp"
+    },
+    {
+      "etf_id": "US-RSPU",
+      "holding_symbol": "SO",
+      "holding_name": "Southern Co",
+      "weight": 0.0336443,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 10,
+      "holding_name_en": "Southern Co",
+      "holding_name_zh": null,
+      "display_name": "Southern Co",
+      "display_label": "(SO)Southern Co",
+      "bilingual_name": "Southern Co"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.337994,
-    "top_3_weight": 0.103385
+    "top_10_weight": 0.341553,
+    "top_3_weight": 0.104269
   },
   "research": {
     "tier": "context",

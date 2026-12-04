@@ -55,15 +55,15 @@
   ],
   "metrics": {
     "alpha": {
-      "value": 10.6204,
+      "value": 10.6274,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": 17.4853,
+      "value": 17.4935,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 14.707,
+      "value": 14.7068,
       "unit": "percent"
     },
     "beta": {
@@ -79,22 +79,22 @@
       "unit": "percent"
     },
     "sharpe_ratio": {
-      "value": 1.0869,
+      "value": 1.0875,
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": 17.4853,
+      "value": 17.4935,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 11.6171,
+      "value": 11.6168,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 57.196,
+    "value": 57.2,
     "currency": "USD"
   },
   "trend": [
@@ -3120,7 +3120,7 @@
     },
     {
       "date": "2026-12-03",
-      "value": 168.76
+      "value": 168.77
     }
   ],
   "price_history": {
@@ -3132,10 +3132,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 232.0,
-    "average_volume_20d": 1331.6,
-    "average_dollar_volume_20d": 75333.9232,
-    "relative_volume_20d": 0.1742,
+    "latest_volume": 200.0,
+    "average_volume_20d": 1330.0,
+    "average_dollar_volume_20d": 75242.4496,
+    "relative_volume_20d": 0.1504,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -3145,7 +3145,7 @@
       "etf_id": "US-AIVI",
       "holding_symbol": "TTE.PA",
       "holding_name": "TotalEnergies SE",
-      "weight": 0.0293375,
+      "weight": 0.0270435,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -3157,26 +3157,12 @@
     },
     {
       "etf_id": "US-AIVI",
-      "holding_symbol": "NAB.AX",
-      "holding_name": "National Australia Bank Ltd",
-      "weight": 0.0222388,
+      "holding_symbol": "BATS.L",
+      "holding_name": "British American Tobacco PLC",
+      "weight": 0.0206986,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
-      "holding_name_en": "National Australia Bank Ltd",
-      "holding_name_zh": null,
-      "display_name": "National Australia Bank Ltd",
-      "display_label": "(NAB.AX)National Australia Bank Ltd",
-      "bilingual_name": "National Australia Bank Ltd"
-    },
-    {
-      "etf_id": "US-AIVI",
-      "holding_symbol": "BATS.L",
-      "holding_name": "British American Tobacco PLC",
-      "weight": 0.0207535,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 3,
       "holding_name_en": "British American Tobacco PLC",
       "holding_name_zh": null,
       "display_name": "British American Tobacco PLC",
@@ -3185,9 +3171,23 @@
     },
     {
       "etf_id": "US-AIVI",
+      "holding_symbol": "NAB.AX",
+      "holding_name": "National Australia Bank Ltd",
+      "weight": 0.0189958,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 3,
+      "holding_name_en": "National Australia Bank Ltd",
+      "holding_name_zh": null,
+      "display_name": "National Australia Bank Ltd",
+      "display_label": "(NAB.AX)National Australia Bank Ltd",
+      "bilingual_name": "National Australia Bank Ltd"
+    },
+    {
+      "etf_id": "US-AIVI",
       "holding_symbol": "SHEL.L",
       "holding_name": "Shell PLC",
-      "weight": 0.0195924,
+      "weight": 0.0177968,
       "as_of": null,
       "source": "yahoo",
       "rank": 4,
@@ -3199,54 +3199,12 @@
     },
     {
       "etf_id": "US-AIVI",
-      "holding_symbol": "O39.SI",
-      "holding_name": "Oversea-Chinese Banking Corp Ltd",
-      "weight": 0.0179954,
+      "holding_symbol": "4503.T",
+      "holding_name": "Astellas Pharma Inc",
+      "weight": 0.0174751,
       "as_of": null,
       "source": "yahoo",
       "rank": 5,
-      "holding_name_en": "Oversea-Chinese Banking Corp Ltd",
-      "holding_name_zh": null,
-      "display_name": "Oversea-Chinese Banking Corp Ltd",
-      "display_label": "(O39.SI)Oversea-Chinese Banking Corp Ltd",
-      "bilingual_name": "Oversea-Chinese Banking Corp Ltd"
-    },
-    {
-      "etf_id": "US-AIVI",
-      "holding_symbol": "HSBA.L",
-      "holding_name": "HSBC Holdings PLC",
-      "weight": 0.015901,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 6,
-      "holding_name_en": "HSBC Holdings PLC",
-      "holding_name_zh": null,
-      "display_name": "HSBC Holdings PLC",
-      "display_label": "(HSBA.L)HSBC Holdings PLC",
-      "bilingual_name": "HSBC Holdings PLC"
-    },
-    {
-      "etf_id": "US-AIVI",
-      "holding_symbol": "GLE.PA",
-      "holding_name": "Societe Generale SA",
-      "weight": 0.0158663,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 7,
-      "holding_name_en": "Societe Generale SA",
-      "holding_name_zh": null,
-      "display_name": "Societe Generale SA",
-      "display_label": "(GLE.PA)Societe Generale SA",
-      "bilingual_name": "Societe Generale SA"
-    },
-    {
-      "etf_id": "US-AIVI",
-      "holding_symbol": "4503.T",
-      "holding_name": "Astellas Pharma Inc",
-      "weight": 0.0154287,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 8,
       "holding_name_en": "Astellas Pharma Inc",
       "holding_name_zh": null,
       "display_name": "Astellas Pharma Inc",
@@ -3255,23 +3213,65 @@
     },
     {
       "etf_id": "US-AIVI",
-      "holding_symbol": "DNB.OL",
-      "holding_name": "DNB Bank ASA",
-      "weight": 0.0152161,
+      "holding_symbol": "GLE.PA",
+      "holding_name": "Societe Generale SA",
+      "weight": 0.0167046,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 6,
+      "holding_name_en": "Societe Generale SA",
+      "holding_name_zh": null,
+      "display_name": "Societe Generale SA",
+      "display_label": "(GLE.PA)Societe Generale SA",
+      "bilingual_name": "Societe Generale SA"
+    },
+    {
+      "etf_id": "US-AIVI",
+      "holding_symbol": "O39.SI",
+      "holding_name": "Oversea-Chinese Banking Corp Ltd",
+      "weight": 0.0167013,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 7,
+      "holding_name_en": "Oversea-Chinese Banking Corp Ltd",
+      "holding_name_zh": null,
+      "display_name": "Oversea-Chinese Banking Corp Ltd",
+      "display_label": "(O39.SI)Oversea-Chinese Banking Corp Ltd",
+      "bilingual_name": "Oversea-Chinese Banking Corp Ltd"
+    },
+    {
+      "etf_id": "US-AIVI",
+      "holding_symbol": "5108.T",
+      "holding_name": "Bridgestone Corp",
+      "weight": 0.0157617,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 8,
+      "holding_name_en": "Bridgestone Corp",
+      "holding_name_zh": null,
+      "display_name": "Bridgestone Corp",
+      "display_label": "(5108.T)Bridgestone Corp",
+      "bilingual_name": "Bridgestone Corp"
+    },
+    {
+      "etf_id": "US-AIVI",
+      "holding_symbol": "HSBA.L",
+      "holding_name": "HSBC Holdings PLC",
+      "weight": 0.0155759,
       "as_of": null,
       "source": "yahoo",
       "rank": 9,
-      "holding_name_en": "DNB Bank ASA",
+      "holding_name_en": "HSBC Holdings PLC",
       "holding_name_zh": null,
-      "display_name": "DNB Bank ASA",
-      "display_label": "(DNB.OL)DNB Bank ASA",
-      "bilingual_name": "DNB Bank ASA"
+      "display_name": "HSBC Holdings PLC",
+      "display_label": "(HSBA.L)HSBC Holdings PLC",
+      "bilingual_name": "HSBC Holdings PLC"
     },
     {
       "etf_id": "US-AIVI",
       "holding_symbol": "DANSKE.CO",
       "holding_name": "Danske Bank AS",
-      "weight": 0.0147302,
+      "weight": 0.0154301,
       "as_of": null,
       "source": "yahoo",
       "rank": 10,
@@ -3284,8 +3284,8 @@
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.18706,
-    "top_3_weight": 0.07233
+    "top_10_weight": 0.182183,
+    "top_3_weight": 0.066738
   },
   "research": {
     "tier": "context",

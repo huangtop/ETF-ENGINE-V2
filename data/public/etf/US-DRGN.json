@@ -55,11 +55,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": -25.0467,
+      "value": -25.0456,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": -16.5926,
+      "value": -16.5917,
       "unit": "percent"
     },
     "annualized_volatility": {
@@ -79,11 +79,11 @@
       "unit": "percent"
     },
     "sharpe_ratio": {
-      "value": -0.512,
+      "value": -0.5119,
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": -16.5926,
+      "value": -16.5917,
       "unit": "percent"
     },
     "tracking_error": {
@@ -94,7 +94,7 @@
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 26.7567,
+    "value": 26.757,
     "currency": "USD"
   },
   "trend": [
@@ -1512,10 +1512,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 1678.0,
-    "average_volume_20d": 10473.9,
-    "average_dollar_volume_20d": 267794.6897,
-    "relative_volume_20d": 0.1602,
+    "latest_volume": 1700.0,
+    "average_volume_20d": 10475.0,
+    "average_dollar_volume_20d": 267824.1475,
+    "relative_volume_20d": 0.1623,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -1523,12 +1523,26 @@
   "top_holdings": [
     {
       "etf_id": "US-DRGN",
-      "holding_symbol": "XIACY",
-      "holding_name": "Xiaomi Corp ADR",
-      "weight": 0.0758866,
+      "holding_symbol": "688256.SS",
+      "holding_name": "Cambricon Technologies Corp Ltd Class A",
+      "weight": 0.08814,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
+      "holding_name_en": "Cambricon Technologies Corp Ltd Class A",
+      "holding_name_zh": null,
+      "display_name": "Cambricon Technologies Corp Ltd Class A",
+      "display_label": "(688256.SS)Cambricon Technologies Corp Ltd Class A",
+      "bilingual_name": "Cambricon Technologies Corp Ltd Class A"
+    },
+    {
+      "etf_id": "US-DRGN",
+      "holding_symbol": "XIACY",
+      "holding_name": "Xiaomi Corp ADR",
+      "weight": 0.0748563,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 2,
       "holding_name_en": "Xiaomi Corp ADR",
       "holding_name_zh": null,
       "display_name": "Xiaomi Corp ADR",
@@ -1539,10 +1553,10 @@
       "etf_id": "US-DRGN",
       "holding_symbol": "688008.SS",
       "holding_name": "Montage Technology Co Ltd Class A",
-      "weight": 0.0692872,
+      "weight": 0.0674247,
       "as_of": null,
       "source": "yahoo",
-      "rank": 2,
+      "rank": 3,
       "holding_name_en": "Montage Technology Co Ltd Class A",
       "holding_name_zh": null,
       "display_name": "Montage Technology Co Ltd Class A",
@@ -1551,37 +1565,23 @@
     },
     {
       "etf_id": "US-DRGN",
-      "holding_symbol": "688256.SS",
-      "holding_name": "Cambricon Technologies Corp Ltd Class A",
-      "weight": 0.0673645,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 3,
-      "holding_name_en": "Cambricon Technologies Corp Ltd Class A",
-      "holding_name_zh": null,
-      "display_name": "Cambricon Technologies Corp Ltd Class A",
-      "display_label": "(688256.SS)Cambricon Technologies Corp Ltd Class A",
-      "bilingual_name": "Cambricon Technologies Corp Ltd Class A"
-    },
-    {
-      "etf_id": "US-DRGN",
-      "holding_symbol": "9888.HK",
-      "holding_name": "Baidu Inc",
-      "weight": 0.0625429,
+      "holding_symbol": "688041.SS",
+      "holding_name": "Hygon Information Technology Co Ltd Class A",
+      "weight": 0.0673638,
       "as_of": null,
       "source": "yahoo",
       "rank": 4,
-      "holding_name_en": "Baidu Inc",
+      "holding_name_en": "Hygon Information Technology Co Ltd Class A",
       "holding_name_zh": null,
-      "display_name": "Baidu Inc",
-      "display_label": "(9888.HK)Baidu Inc",
-      "bilingual_name": "Baidu Inc"
+      "display_name": "Hygon Information Technology Co Ltd Class A",
+      "display_label": "(688041.SS)Hygon Information Technology Co Ltd Class A",
+      "bilingual_name": "Hygon Information Technology Co Ltd Class A"
     },
     {
       "etf_id": "US-DRGN",
       "holding_symbol": "002230.SZ",
       "holding_name": "Iflytek Co Ltd Class A",
-      "weight": 0.0585162,
+      "weight": 0.0594778,
       "as_of": null,
       "source": "yahoo",
       "rank": 5,
@@ -1595,7 +1595,7 @@
       "etf_id": "US-DRGN",
       "holding_symbol": "601138.SS",
       "holding_name": "Foxconn Industrial Internet Co Ltd Class A",
-      "weight": 0.0580682,
+      "weight": 0.05901,
       "as_of": null,
       "source": "yahoo",
       "rank": 6,
@@ -1607,40 +1607,26 @@
     },
     {
       "etf_id": "US-DRGN",
-      "holding_symbol": "688041.SS",
-      "holding_name": "Hygon Information Technology Co Ltd Class A",
-      "weight": 0.0573375,
+      "holding_symbol": "002236.SZ",
+      "holding_name": "Zhejiang Dahua Technology Co Ltd Class A",
+      "weight": 0.0571436,
       "as_of": null,
       "source": "yahoo",
       "rank": 7,
-      "holding_name_en": "Hygon Information Technology Co Ltd Class A",
+      "holding_name_en": "Zhejiang Dahua Technology Co Ltd Class A",
       "holding_name_zh": null,
-      "display_name": "Hygon Information Technology Co Ltd Class A",
-      "display_label": "(688041.SS)Hygon Information Technology Co Ltd Class A",
-      "bilingual_name": "Hygon Information Technology Co Ltd Class A"
-    },
-    {
-      "etf_id": "US-DRGN",
-      "holding_symbol": "3888.HK",
-      "holding_name": "Kingsoft Corp Ltd",
-      "weight": 0.0566298,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 8,
-      "holding_name_en": "Kingsoft Corp Ltd",
-      "holding_name_zh": null,
-      "display_name": "Kingsoft Corp Ltd",
-      "display_label": "(3888.HK)Kingsoft Corp Ltd",
-      "bilingual_name": "Kingsoft Corp Ltd"
+      "display_name": "Zhejiang Dahua Technology Co Ltd Class A",
+      "display_label": "(002236.SZ)Zhejiang Dahua Technology Co Ltd Class A",
+      "bilingual_name": "Zhejiang Dahua Technology Co Ltd Class A"
     },
     {
       "etf_id": "US-DRGN",
       "holding_symbol": "601360.SS",
       "holding_name": "360 Security Technology Inc Class A",
-      "weight": 0.0554752,
+      "weight": 0.0550477,
       "as_of": null,
       "source": "yahoo",
-      "rank": 9,
+      "rank": 8,
       "holding_name_en": "360 Security Technology Inc Class A",
       "holding_name_zh": null,
       "display_name": "360 Security Technology Inc Class A",
@@ -1649,23 +1635,37 @@
     },
     {
       "etf_id": "US-DRGN",
-      "holding_symbol": "002236.SZ",
-      "holding_name": "Zhejiang Dahua Technology Co Ltd Class A",
-      "weight": 0.0549844,
+      "holding_symbol": "9888.HK",
+      "holding_name": "Baidu Inc",
+      "weight": 0.0548004,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 9,
+      "holding_name_en": "Baidu Inc",
+      "holding_name_zh": null,
+      "display_name": "Baidu Inc",
+      "display_label": "(9888.HK)Baidu Inc",
+      "bilingual_name": "Baidu Inc"
+    },
+    {
+      "etf_id": "US-DRGN",
+      "holding_symbol": "3888.HK",
+      "holding_name": "Kingsoft Corp Ltd",
+      "weight": 0.0505761,
       "as_of": null,
       "source": "yahoo",
       "rank": 10,
-      "holding_name_en": "Zhejiang Dahua Technology Co Ltd Class A",
+      "holding_name_en": "Kingsoft Corp Ltd",
       "holding_name_zh": null,
-      "display_name": "Zhejiang Dahua Technology Co Ltd Class A",
-      "display_label": "(002236.SZ)Zhejiang Dahua Technology Co Ltd Class A",
-      "bilingual_name": "Zhejiang Dahua Technology Co Ltd Class A"
+      "display_name": "Kingsoft Corp Ltd",
+      "display_label": "(3888.HK)Kingsoft Corp Ltd",
+      "bilingual_name": "Kingsoft Corp Ltd"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.616092,
-    "top_3_weight": 0.212538
+    "top_10_weight": 0.63384,
+    "top_3_weight": 0.230421
   },
   "research": {
     "tier": "context",

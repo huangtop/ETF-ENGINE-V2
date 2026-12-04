@@ -51,15 +51,15 @@
   ],
   "metrics": {
     "alpha": {
-      "value": -23.3427,
+      "value": -23.2918,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 18.2069,
+      "value": 18.2085,
       "unit": "percent"
     },
     "beta": {
-      "value": 0.856,
+      "value": 0.8561,
       "unit": "ratio"
     },
     "data_years": {
@@ -75,18 +75,18 @@
       "unit": "ratio"
     },
     "total_return_since_inception": {
-      "value": -9.9904,
+      "value": -9.9715,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 11.1929,
+      "value": 11.1953,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 22.4753,
+    "value": 22.48,
     "currency": "USD"
   },
   "trend": [
@@ -508,7 +508,7 @@
     },
     {
       "date": "2026-12-03",
-      "value": 90.01
+      "value": 90.03
     }
   ],
   "price_history": {
@@ -520,10 +520,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 87531.0,
-    "average_volume_20d": 22876.55,
-    "average_dollar_volume_20d": 508963.0669,
-    "relative_volume_20d": 3.8262,
+    "latest_volume": 87500.0,
+    "average_volume_20d": 22875.0,
+    "average_dollar_volume_20d": 508948.7914,
+    "relative_volume_20d": 3.8251,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -533,7 +533,7 @@
       "etf_id": "US-SNTQ",
       "holding_symbol": "FGXXX",
       "holding_name": "First American Government Obligs X",
-      "weight": 0.021103,
+      "weight": 0.0209578,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -542,12 +542,26 @@
       "display_name": "First American Government Obligs X",
       "display_label": "(FGXXX)First American Government Obligs X",
       "bilingual_name": "First American Government Obligs X"
+    },
+    {
+      "etf_id": "US-SNTQ",
+      "holding_symbol": "USDB.AS",
+      "holding_name": "iShares US Large Cap Deep Bffr ETF $ Acc",
+      "weight": 0.0015429,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 2,
+      "holding_name_en": "iShares US Large Cap Deep Bffr ETF $ Acc",
+      "holding_name_zh": null,
+      "display_name": "iShares US Large Cap Deep Bffr ETF $ Acc",
+      "display_label": "(USDB.AS)iShares US Large Cap Deep Bffr ETF $ Acc",
+      "bilingual_name": "iShares US Large Cap Deep Bffr ETF $ Acc"
     }
   ],
   "holdings_summary": {
-    "holding_count": 1,
-    "top_10_weight": 0.021103,
-    "top_3_weight": 0.021103
+    "holding_count": 2,
+    "top_10_weight": 0.022501,
+    "top_3_weight": 0.022501
   },
   "research": {
     "tier": "context",

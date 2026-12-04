@@ -51,11 +51,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": -7.1405,
+      "value": -7.1396,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": 3.8438,
+      "value": 3.8447,
       "unit": "percent"
     },
     "annualized_volatility": {
@@ -75,22 +75,22 @@
       "unit": "percent"
     },
     "sharpe_ratio": {
-      "value": 0.0819,
+      "value": 0.082,
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": 3.8438,
+      "value": 3.8447,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 18.72,
+      "value": 18.7201,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 36.6827,
+    "value": 36.683,
     "currency": "USD"
   },
   "trend": [
@@ -3128,10 +3128,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 2901.0,
-    "average_volume_20d": 7390.05,
-    "average_dollar_volume_20d": 262663.3994,
-    "relative_volume_20d": 0.3926,
+    "latest_volume": 2900.0,
+    "average_volume_20d": 7390.0,
+    "average_dollar_volume_20d": 262661.6084,
+    "relative_volume_20d": 0.3924,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -3141,7 +3141,7 @@
       "etf_id": "US-MEM",
       "holding_symbol": "2330.TW",
       "holding_name": "Taiwan Semiconductor Manufacturing Co Ltd",
-      "weight": 0.1691894,
+      "weight": 0.1068319,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -3155,7 +3155,7 @@
       "etf_id": "US-MEM",
       "holding_symbol": "005930.KQ",
       "holding_name": "Samsung Electronics Co Ltd",
-      "weight": 0.0751323,
+      "weight": 0.0669758,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
@@ -3167,40 +3167,26 @@
     },
     {
       "etf_id": "US-MEM",
-      "holding_symbol": "0700.HK",
-      "holding_name": "Tencent Holdings Ltd",
-      "weight": 0.0364707,
+      "holding_symbol": "HDB",
+      "holding_name": "HDFC Bank Ltd ADR",
+      "weight": 0.0283873,
       "as_of": null,
       "source": "yahoo",
       "rank": 3,
-      "holding_name_en": "Tencent Holdings Ltd",
+      "holding_name_en": "HDFC Bank Ltd ADR",
       "holding_name_zh": null,
-      "display_name": "Tencent Holdings Ltd",
-      "display_label": "(0700.HK)Tencent Holdings Ltd",
-      "bilingual_name": "Tencent Holdings Ltd"
-    },
-    {
-      "etf_id": "US-MEM",
-      "holding_symbol": "9988.HK",
-      "holding_name": "Alibaba Group Holding Ltd Ordinary Shares",
-      "weight": 0.0334387,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 4,
-      "holding_name_en": "Alibaba Group Holding Ltd Ordinary Shares",
-      "holding_name_zh": null,
-      "display_name": "Alibaba Group Holding Ltd Ordinary Shares",
-      "display_label": "(9988.HK)Alibaba Group Holding Ltd Ordinary Shares",
-      "bilingual_name": "Alibaba Group Holding Ltd Ordinary Shares"
+      "display_name": "HDFC Bank Ltd ADR",
+      "display_label": "(HDB)HDFC Bank Ltd ADR",
+      "bilingual_name": "HDFC Bank Ltd ADR"
     },
     {
       "etf_id": "US-MEM",
       "holding_symbol": "000660.KQ",
       "holding_name": "SK hynix Inc",
-      "weight": 0.0298672,
+      "weight": 0.0272793,
       "as_of": null,
       "source": "yahoo",
-      "rank": 5,
+      "rank": 4,
       "holding_name_en": "SK hynix Inc",
       "holding_name_zh": null,
       "display_name": "SK hynix Inc",
@@ -3211,10 +3197,10 @@
       "etf_id": "US-MEM",
       "holding_symbol": "00939",
       "holding_name": "China Construction Bank Corp Class H",
-      "weight": 0.0258564,
+      "weight": 0.0266728,
       "as_of": null,
       "source": "yahoo",
-      "rank": 6,
+      "rank": 5,
       "holding_name_en": "China Construction Bank Corp Class H",
       "holding_name_zh": null,
       "display_name": "China Construction Bank Corp Class H",
@@ -3223,40 +3209,12 @@
     },
     {
       "etf_id": "US-MEM",
-      "holding_symbol": "000810.KQ",
-      "holding_name": "Samsung Fire & Marine Insurance Co Ltd",
-      "weight": 0.0222107,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 7,
-      "holding_name_en": "Samsung Fire & Marine Insurance Co Ltd",
-      "holding_name_zh": null,
-      "display_name": "Samsung Fire & Marine Insurance Co Ltd",
-      "display_label": "(000810.KQ)Samsung Fire & Marine Insurance Co Ltd",
-      "bilingual_name": "Samsung Fire & Marine Insurance Co Ltd"
-    },
-    {
-      "etf_id": "US-MEM",
-      "holding_symbol": "2454.TW",
-      "holding_name": "MediaTek Inc",
-      "weight": 0.01911,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 8,
-      "holding_name_en": "MediaTek Inc",
-      "holding_name_zh": "聯發科",
-      "display_name": "聯發科",
-      "display_label": "(2454.TW)聯發科",
-      "bilingual_name": "MediaTek Inc（聯發科）"
-    },
-    {
-      "etf_id": "US-MEM",
       "holding_symbol": "ETERNAL.BO",
       "holding_name": "Eternal Ltd",
-      "weight": 0.0185875,
+      "weight": 0.0251946,
       "as_of": null,
       "source": "yahoo",
-      "rank": 9,
+      "rank": 6,
       "holding_name_en": "Eternal Ltd",
       "holding_name_zh": null,
       "display_name": "Eternal Ltd",
@@ -3265,23 +3223,65 @@
     },
     {
       "etf_id": "US-MEM",
-      "holding_symbol": "PBR",
-      "holding_name": "Petroleo Brasileiro SA Petrobras ADR",
-      "weight": 0.0177244,
+      "holding_symbol": "SHRIRAMFIN.NS",
+      "holding_name": "Shriram Finance Ltd",
+      "weight": 0.020364,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 7,
+      "holding_name_en": "Shriram Finance Ltd",
+      "holding_name_zh": null,
+      "display_name": "Shriram Finance Ltd",
+      "display_label": "(SHRIRAMFIN.NS)Shriram Finance Ltd",
+      "bilingual_name": "Shriram Finance Ltd"
+    },
+    {
+      "etf_id": "US-MEM",
+      "holding_symbol": "9988.HK",
+      "holding_name": "Alibaba Group Holding Ltd Ordinary Shares",
+      "weight": 0.0203558,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 8,
+      "holding_name_en": "Alibaba Group Holding Ltd Ordinary Shares",
+      "holding_name_zh": null,
+      "display_name": "Alibaba Group Holding Ltd Ordinary Shares",
+      "display_label": "(9988.HK)Alibaba Group Holding Ltd Ordinary Shares",
+      "bilingual_name": "Alibaba Group Holding Ltd Ordinary Shares"
+    },
+    {
+      "etf_id": "US-MEM",
+      "holding_symbol": "GFNORTEO.MX",
+      "holding_name": "Grupo Financiero Banorte SAB de CV Class O",
+      "weight": 0.0189535,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 9,
+      "holding_name_en": "Grupo Financiero Banorte SAB de CV Class O",
+      "holding_name_zh": null,
+      "display_name": "Grupo Financiero Banorte SAB de CV Class O",
+      "display_label": "(GFNORTEO.MX)Grupo Financiero Banorte SAB de CV Class O",
+      "bilingual_name": "Grupo Financiero Banorte SAB de CV Class O"
+    },
+    {
+      "etf_id": "US-MEM",
+      "holding_symbol": "ITUB",
+      "holding_name": "Itau Unibanco Holding SA ADR",
+      "weight": 0.0185671,
       "as_of": null,
       "source": "yahoo",
       "rank": 10,
-      "holding_name_en": "Petroleo Brasileiro SA Petrobras ADR",
+      "holding_name_en": "Itau Unibanco Holding SA ADR",
       "holding_name_zh": null,
-      "display_name": "Petroleo Brasileiro SA Petrobras ADR",
-      "display_label": "(PBR)Petroleo Brasileiro SA Petrobras ADR",
-      "bilingual_name": "Petroleo Brasileiro SA Petrobras ADR"
+      "display_name": "Itau Unibanco Holding SA ADR",
+      "display_label": "(ITUB)Itau Unibanco Holding SA ADR",
+      "bilingual_name": "Itau Unibanco Holding SA ADR"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.447587,
-    "top_3_weight": 0.280792
+    "top_10_weight": 0.359582,
+    "top_3_weight": 0.202195
   },
   "research": {
     "tier": "context",

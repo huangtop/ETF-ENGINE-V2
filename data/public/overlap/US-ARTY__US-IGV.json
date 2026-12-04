@@ -1,14 +1,20 @@
 {
   "left_etf_id": "US-ARTY",
   "right_etf_id": "US-IGV",
-  "overlap_ratio": 0.040749,
-  "shared_holdings_count": 1,
+  "overlap_ratio": 0.074813,
+  "shared_holdings_count": 2,
   "shared_holdings": [
     {
       "holding_symbol": "ORCL",
-      "left_weight": 0.040749,
-      "right_weight": 0.067175,
-      "overlap_weight": 0.040749
+      "left_weight": 0.040972,
+      "right_weight": 0.067497,
+      "overlap_weight": 0.040972
+    },
+    {
+      "holding_symbol": "MSFT",
+      "left_weight": 0.033841,
+      "right_weight": 0.086132,
+      "overlap_weight": 0.033841
     }
   ]
 }

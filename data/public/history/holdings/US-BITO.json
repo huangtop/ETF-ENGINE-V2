@@ -2,18 +2,18 @@
   "schema_version": "1.0",
   "etf_id": "US-BITO",
   "coverage": "top_holdings_only",
-  "transition_count": 6,
+  "transition_count": 7,
   "latest_transition": {
-    "transition_id": "2026-11-05T10:56:33.175870Z-US-BITO-757df683",
+    "transition_id": "2026-12-04T10:50:39.815396Z-US-BITO-229d8e5a",
     "etf_id": "US-BITO",
     "coverage": "top_holdings_only",
-    "previous_snapshot_id": "20261006-70071695b4cc",
-    "current_snapshot_id": "20261105-8c2c93b4c74b",
-    "previous_observed_at": "2026-10-06T10:49:02.497433Z",
-    "current_observed_at": "2026-11-05T10:56:33.175870Z",
+    "previous_snapshot_id": "20261105-8c2c93b4c74b",
+    "current_snapshot_id": "20261204-d6e6a6ffb76a",
+    "previous_observed_at": "2026-11-05T10:56:33.175870Z",
+    "current_observed_at": "2026-12-04T10:50:39.815396Z",
     "changes": [
       {
-        "event_id": "de6d612506dc9922ea3040135961ae8c270937b5253c1b454cc07af59e628ce7",
+        "event_id": "36c99a6fec314f6c6279a1be96350c66427565778d9d1e06170eb8d042369cb3",
         "etf_id": "US-BITO",
         "holding_symbol": "IQMM",
         "holding_name_en": "ProShares GENIUS Money Market ETF",
@@ -21,16 +21,16 @@
         "holding_display_name": "ProShares GENIUS貨幣市場主動型ETF",
         "holding_display_label": "(IQMM)ProShares GENIUS貨幣市場主動型ETF",
         "holding_bilingual_name": "ProShares GENIUS Money Market ETF（ProShares GENIUS貨幣市場主動型ETF）",
-        "previous_weight": 0.6299733,
-        "current_weight": 0.4524003,
-        "delta_weight": -0.177573,
-        "change_type": "WEIGHT_DECREASED",
+        "previous_weight": 0.4524003,
+        "current_weight": 0.69057196,
+        "delta_weight": 0.23817166,
+        "change_type": "WEIGHT_INCREASED",
         "previous_source": "yahoo",
         "current_source": "yahoo",
-        "previous_snapshot_id": "20261006-70071695b4cc",
-        "current_snapshot_id": "20261105-8c2c93b4c74b",
-        "previous_observed_at": "2026-10-06T10:49:02.497433Z",
-        "current_observed_at": "2026-11-05T10:56:33.175870Z",
+        "previous_snapshot_id": "20261105-8c2c93b4c74b",
+        "current_snapshot_id": "20261204-d6e6a6ffb76a",
+        "previous_observed_at": "2026-11-05T10:56:33.175870Z",
+        "current_observed_at": "2026-12-04T10:50:39.815396Z",
         "coverage": "top_holdings_only"
       }
     ]
@@ -224,6 +224,38 @@
           "current_snapshot_id": "20261105-8c2c93b4c74b",
           "previous_observed_at": "2026-10-06T10:49:02.497433Z",
           "current_observed_at": "2026-11-05T10:56:33.175870Z",
+          "coverage": "top_holdings_only"
+        }
+      ]
+    },
+    {
+      "transition_id": "2026-12-04T10:50:39.815396Z-US-BITO-229d8e5a",
+      "etf_id": "US-BITO",
+      "coverage": "top_holdings_only",
+      "previous_snapshot_id": "20261105-8c2c93b4c74b",
+      "current_snapshot_id": "20261204-d6e6a6ffb76a",
+      "previous_observed_at": "2026-11-05T10:56:33.175870Z",
+      "current_observed_at": "2026-12-04T10:50:39.815396Z",
+      "changes": [
+        {
+          "event_id": "36c99a6fec314f6c6279a1be96350c66427565778d9d1e06170eb8d042369cb3",
+          "etf_id": "US-BITO",
+          "holding_symbol": "IQMM",
+          "holding_name_en": "ProShares GENIUS Money Market ETF",
+          "holding_name_zh": "ProShares GENIUS貨幣市場主動型ETF",
+          "holding_display_name": "ProShares GENIUS貨幣市場主動型ETF",
+          "holding_display_label": "(IQMM)ProShares GENIUS貨幣市場主動型ETF",
+          "holding_bilingual_name": "ProShares GENIUS Money Market ETF（ProShares GENIUS貨幣市場主動型ETF）",
+          "previous_weight": 0.4524003,
+          "current_weight": 0.69057196,
+          "delta_weight": 0.23817166,
+          "change_type": "WEIGHT_INCREASED",
+          "previous_source": "yahoo",
+          "current_source": "yahoo",
+          "previous_snapshot_id": "20261105-8c2c93b4c74b",
+          "current_snapshot_id": "20261204-d6e6a6ffb76a",
+          "previous_observed_at": "2026-11-05T10:56:33.175870Z",
+          "current_observed_at": "2026-12-04T10:50:39.815396Z",
           "coverage": "top_holdings_only"
         }
       ]

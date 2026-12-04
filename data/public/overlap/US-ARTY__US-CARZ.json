@@ -1,26 +1,32 @@
 {
   "left_etf_id": "US-ARTY",
   "right_etf_id": "US-CARZ",
-  "overlap_ratio": 0.132254,
-  "shared_holdings_count": 3,
+  "overlap_ratio": 0.144636,
+  "shared_holdings_count": 4,
   "shared_holdings": [
     {
-      "holding_symbol": "NVDA",
-      "left_weight": 0.045567,
-      "right_weight": 0.0448,
-      "overlap_weight": 0.0448
-    },
-    {
       "holding_symbol": "AMD",
-      "left_weight": 0.052516,
-      "right_weight": 0.044106,
-      "overlap_weight": 0.044106
+      "left_weight": 0.051576,
+      "right_weight": 0.037846,
+      "overlap_weight": 0.037846
     },
     {
       "holding_symbol": "MU",
-      "left_weight": 0.043348,
-      "right_weight": 0.043595,
-      "overlap_weight": 0.043348
+      "left_weight": 0.037008,
+      "right_weight": 0.036606,
+      "overlap_weight": 0.036606
+    },
+    {
+      "holding_symbol": "NVDA",
+      "left_weight": 0.039123,
+      "right_weight": 0.036343,
+      "overlap_weight": 0.036343
+    },
+    {
+      "holding_symbol": "MSFT",
+      "left_weight": 0.033841,
+      "right_weight": 0.051191,
+      "overlap_weight": 0.033841
     }
   ]
 }

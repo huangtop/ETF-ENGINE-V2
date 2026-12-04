@@ -55,15 +55,15 @@
   ],
   "metrics": {
     "alpha": {
-      "value": 23.6624,
+      "value": 23.6399,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 48.1795,
+      "value": 48.1791,
       "unit": "percent"
     },
     "beta": {
-      "value": 1.6638,
+      "value": 1.6637,
       "unit": "ratio"
     },
     "data_years": {
@@ -79,18 +79,18 @@
       "unit": "ratio"
     },
     "total_return_since_inception": {
-      "value": -2.9562,
+      "value": -2.9591,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 27.7448,
+      "value": 27.7443,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 23.9407,
+    "value": 23.94,
     "currency": "USD"
   },
   "trend": [
@@ -240,10 +240,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 788.0,
-    "average_volume_20d": 624.4,
-    "average_dollar_volume_20d": 14322.8134,
-    "relative_volume_20d": 1.262,
+    "latest_volume": 800.0,
+    "average_volume_20d": 625.0,
+    "average_dollar_volume_20d": 14337.1498,
+    "relative_volume_20d": 1.28,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -251,23 +251,23 @@
   "top_holdings": [
     {
       "etf_id": "US-HOID",
-      "holding_symbol": "TDY",
-      "holding_name": "Teledyne Technologies Inc",
-      "weight": 0.0675831,
+      "holding_symbol": "TSLA",
+      "holding_name": "Tesla Inc",
+      "weight": 0.0604293,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
-      "holding_name_en": "Teledyne Technologies Inc",
-      "holding_name_zh": null,
-      "display_name": "Teledyne Technologies Inc",
-      "display_label": "(TDY)Teledyne Technologies Inc",
-      "bilingual_name": "Teledyne Technologies Inc"
+      "holding_name_en": "Tesla Inc",
+      "holding_name_zh": "特斯拉",
+      "display_name": "特斯拉",
+      "display_label": "(TSLA)特斯拉",
+      "bilingual_name": "Tesla Inc（特斯拉）"
     },
     {
       "etf_id": "US-HOID",
       "holding_symbol": "ADI",
       "holding_name": "Analog Devices Inc",
-      "weight": 0.0633817,
+      "weight": 0.0557683,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
@@ -281,7 +281,7 @@
       "etf_id": "US-HOID",
       "holding_symbol": "CGNX",
       "holding_name": "Cognex Corp",
-      "weight": 0.0592645,
+      "weight": 0.0550144,
       "as_of": null,
       "source": "yahoo",
       "rank": 3,
@@ -293,26 +293,12 @@
     },
     {
       "etf_id": "US-HOID",
-      "holding_symbol": "TSLA",
-      "holding_name": "Tesla Inc",
-      "weight": 0.0558271,
+      "holding_symbol": "QCOM",
+      "holding_name": "Qualcomm Inc",
+      "weight": 0.0528064,
       "as_of": null,
       "source": "yahoo",
       "rank": 4,
-      "holding_name_en": "Tesla Inc",
-      "holding_name_zh": "特斯拉",
-      "display_name": "特斯拉",
-      "display_label": "(TSLA)特斯拉",
-      "bilingual_name": "Tesla Inc（特斯拉）"
-    },
-    {
-      "etf_id": "US-HOID",
-      "holding_symbol": "QCOM",
-      "holding_name": "Qualcomm Inc",
-      "weight": 0.0487283,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 5,
       "holding_name_en": "Qualcomm Inc",
       "holding_name_zh": "高通",
       "display_name": "高通",
@@ -321,40 +307,26 @@
     },
     {
       "etf_id": "US-HOID",
-      "holding_symbol": "NVDA",
-      "holding_name": "NVIDIA Corp",
-      "weight": 0.047065,
+      "holding_symbol": "TDY",
+      "holding_name": "Teledyne Technologies Inc",
+      "weight": 0.0487704,
       "as_of": null,
       "source": "yahoo",
-      "rank": 6,
-      "holding_name_en": "NVIDIA Corp",
-      "holding_name_zh": "輝達",
-      "display_name": "輝達",
-      "display_label": "(NVDA)輝達",
-      "bilingual_name": "NVIDIA Corp（輝達）"
-    },
-    {
-      "etf_id": "US-HOID",
-      "holding_symbol": "ROK",
-      "holding_name": "Rockwell Automation Inc",
-      "weight": 0.0429951,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 7,
-      "holding_name_en": "Rockwell Automation Inc",
+      "rank": 5,
+      "holding_name_en": "Teledyne Technologies Inc",
       "holding_name_zh": null,
-      "display_name": "Rockwell Automation Inc",
-      "display_label": "(ROK)Rockwell Automation Inc",
-      "bilingual_name": "Rockwell Automation Inc"
+      "display_name": "Teledyne Technologies Inc",
+      "display_label": "(TDY)Teledyne Technologies Inc",
+      "bilingual_name": "Teledyne Technologies Inc"
     },
     {
       "etf_id": "US-HOID",
       "holding_symbol": "GOOGL",
       "holding_name": "Alphabet Inc Class A",
-      "weight": 0.040225,
+      "weight": 0.044378,
       "as_of": null,
       "source": "yahoo",
-      "rank": 8,
+      "rank": 6,
       "holding_name_en": "Alphabet Inc Class A",
       "holding_name_zh": "Alphabet A類股",
       "display_name": "Alphabet A類股",
@@ -365,10 +337,10 @@
       "etf_id": "US-HOID",
       "holding_symbol": "SYM",
       "holding_name": "Symbotic Inc Ordinary Shares - Class A",
-      "weight": 0.040034,
+      "weight": 0.0441503,
       "as_of": null,
       "source": "yahoo",
-      "rank": 9,
+      "rank": 7,
       "holding_name_en": "Symbotic Inc Ordinary Shares - Class A",
       "holding_name_zh": null,
       "display_name": "Symbotic Inc Ordinary Shares - Class A",
@@ -379,21 +351,49 @@
       "etf_id": "US-HOID",
       "holding_symbol": "AMZN",
       "holding_name": "Amazon.com Inc",
-      "weight": 0.038496,
+      "weight": 0.0433491,
       "as_of": null,
       "source": "yahoo",
-      "rank": 10,
+      "rank": 8,
       "holding_name_en": "Amazon.com Inc",
       "holding_name_zh": "亞馬遜",
       "display_name": "亞馬遜",
       "display_label": "(AMZN)亞馬遜",
       "bilingual_name": "Amazon.com Inc（亞馬遜）"
+    },
+    {
+      "etf_id": "US-HOID",
+      "holding_symbol": "ROK",
+      "holding_name": "Rockwell Automation Inc",
+      "weight": 0.0407952,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 9,
+      "holding_name_en": "Rockwell Automation Inc",
+      "holding_name_zh": null,
+      "display_name": "Rockwell Automation Inc",
+      "display_label": "(ROK)Rockwell Automation Inc",
+      "bilingual_name": "Rockwell Automation Inc"
+    },
+    {
+      "etf_id": "US-HOID",
+      "holding_symbol": "APH",
+      "holding_name": "Amphenol Corp Class A",
+      "weight": 0.0401874,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 10,
+      "holding_name_en": "Amphenol Corp Class A",
+      "holding_name_zh": null,
+      "display_name": "Amphenol Corp Class A",
+      "display_label": "(APH)Amphenol Corp Class A",
+      "bilingual_name": "Amphenol Corp Class A"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.5036,
-    "top_3_weight": 0.190229
+    "top_10_weight": 0.485649,
+    "top_3_weight": 0.171212
   },
   "research": {
     "tier": "context",

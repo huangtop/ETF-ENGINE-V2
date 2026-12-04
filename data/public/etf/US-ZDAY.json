@@ -53,7 +53,7 @@
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 32.2529,
+    "value": 32.25,
     "currency": "USD"
   },
   "trend": [
@@ -103,7 +103,7 @@
     },
     {
       "date": "2026-12-03",
-      "value": 134.61
+      "value": 134.6
     }
   ],
   "price_history": {
@@ -115,19 +115,160 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 30137.0,
-    "average_volume_20d": 30786.4167,
-    "average_dollar_volume_20d": 838896.5595,
-    "relative_volume_20d": 0.9789,
+    "latest_volume": 30200.0,
+    "average_volume_20d": 30791.6667,
+    "average_dollar_volume_20d": 839058.5909,
+    "relative_volume_20d": 0.9808,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 12
   },
-  "top_holdings": [],
+  "top_holdings": [
+    {
+      "etf_id": "US-ZDAY",
+      "holding_symbol": "PANW",
+      "holding_name": "Palo Alto Networks Inc",
+      "weight": 0.1418753,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 1,
+      "holding_name_en": "Palo Alto Networks Inc",
+      "holding_name_zh": "Palo Alto Networks",
+      "display_name": "Palo Alto Networks",
+      "display_label": "(PANW)Palo Alto Networks",
+      "bilingual_name": "Palo Alto Networks Inc（Palo Alto Networks）"
+    },
+    {
+      "etf_id": "US-ZDAY",
+      "holding_symbol": "CRWD",
+      "holding_name": "CrowdStrike Holdings Inc Class A",
+      "weight": 0.09933951,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 2,
+      "holding_name_en": "CrowdStrike Holdings Inc Class A",
+      "holding_name_zh": "CrowdStrike",
+      "display_name": "CrowdStrike",
+      "display_label": "(CRWD)CrowdStrike",
+      "bilingual_name": "CrowdStrike Holdings Inc Class A（CrowdStrike）"
+    },
+    {
+      "etf_id": "US-ZDAY",
+      "holding_symbol": "OKTA",
+      "holding_name": "Okta Inc Class A",
+      "weight": 0.0925043,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 3,
+      "holding_name_en": "Okta Inc Class A",
+      "holding_name_zh": null,
+      "display_name": "Okta Inc Class A",
+      "display_label": "(OKTA)Okta Inc Class A",
+      "bilingual_name": "Okta Inc Class A"
+    },
+    {
+      "etf_id": "US-ZDAY",
+      "holding_symbol": "NET",
+      "holding_name": "Cloudflare Inc",
+      "weight": 0.08507399,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 4,
+      "holding_name_en": "Cloudflare Inc",
+      "holding_name_zh": null,
+      "display_name": "Cloudflare Inc",
+      "display_label": "(NET)Cloudflare Inc",
+      "bilingual_name": "Cloudflare Inc"
+    },
+    {
+      "etf_id": "US-ZDAY",
+      "holding_symbol": "SAIL",
+      "holding_name": "SailPoint Inc",
+      "weight": 0.0650553,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 5,
+      "holding_name_en": "SailPoint Inc",
+      "holding_name_zh": null,
+      "display_name": "SailPoint Inc",
+      "display_label": "(SAIL)SailPoint Inc",
+      "bilingual_name": "SailPoint Inc"
+    },
+    {
+      "etf_id": "US-ZDAY",
+      "holding_symbol": "ZS",
+      "holding_name": "Zscaler Inc",
+      "weight": 0.0559024,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 6,
+      "holding_name_en": "Zscaler Inc",
+      "holding_name_zh": null,
+      "display_name": "Zscaler Inc",
+      "display_label": "(ZS)Zscaler Inc",
+      "bilingual_name": "Zscaler Inc"
+    },
+    {
+      "etf_id": "US-ZDAY",
+      "holding_symbol": "NTSK",
+      "holding_name": "Netskope Inc Ordinary Shares - Class A",
+      "weight": 0.0544148,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 7,
+      "holding_name_en": "Netskope Inc Ordinary Shares - Class A",
+      "holding_name_zh": null,
+      "display_name": "Netskope Inc Ordinary Shares - Class A",
+      "display_label": "(NTSK)Netskope Inc Ordinary Shares - Class A",
+      "bilingual_name": "Netskope Inc Ordinary Shares - Class A"
+    },
+    {
+      "etf_id": "US-ZDAY",
+      "holding_symbol": "S",
+      "holding_name": "SentinelOne Inc Class A",
+      "weight": 0.0481796,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 8,
+      "holding_name_en": "SentinelOne Inc Class A",
+      "holding_name_zh": null,
+      "display_name": "SentinelOne Inc Class A",
+      "display_label": "(S)SentinelOne Inc Class A",
+      "bilingual_name": "SentinelOne Inc Class A"
+    },
+    {
+      "etf_id": "US-ZDAY",
+      "holding_symbol": "QLYS",
+      "holding_name": "Qualys Inc",
+      "weight": 0.0475287,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 9,
+      "holding_name_en": "Qualys Inc",
+      "holding_name_zh": null,
+      "display_name": "Qualys Inc",
+      "display_label": "(QLYS)Qualys Inc",
+      "bilingual_name": "Qualys Inc"
+    },
+    {
+      "etf_id": "US-ZDAY",
+      "holding_symbol": "CHKP",
+      "holding_name": "Check Point Software Technologies Ltd",
+      "weight": 0.0473592,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 10,
+      "holding_name_en": "Check Point Software Technologies Ltd",
+      "holding_name_zh": null,
+      "display_name": "Check Point Software Technologies Ltd",
+      "display_label": "(CHKP)Check Point Software Technologies Ltd",
+      "bilingual_name": "Check Point Software Technologies Ltd"
+    }
+  ],
   "holdings_summary": {
-    "holding_count": 0,
-    "top_10_weight": 0,
-    "top_3_weight": 0
+    "holding_count": 10,
+    "top_10_weight": 0.737233,
+    "top_3_weight": 0.333719
   },
   "research": {
     "tier": "context",

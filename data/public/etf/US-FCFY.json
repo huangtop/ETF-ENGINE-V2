@@ -55,11 +55,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": 7.5023,
+      "value": 7.5016,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": 11.9101,
+      "value": 11.9093,
       "unit": "percent"
     },
     "annualized_volatility": {
@@ -83,18 +83,18 @@
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": 11.9101,
+      "value": 11.9093,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 16.7274,
+      "value": 16.7275,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 30.2322,
+    "value": 30.232,
     "currency": "USD"
   },
   "trend": [
@@ -3120,7 +3120,7 @@
     },
     {
       "date": "2026-12-03",
-      "value": 155.8
+      "value": 155.79
     }
   ],
   "price_history": {
@@ -3132,10 +3132,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 899.0,
-    "average_volume_20d": 674.95,
-    "average_dollar_volume_20d": 20430.2423,
-    "relative_volume_20d": 1.332,
+    "latest_volume": 900.0,
+    "average_volume_20d": 675.0,
+    "average_dollar_volume_20d": 20431.7449,
+    "relative_volume_20d": 1.3333,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -3143,23 +3143,23 @@
   "top_holdings": [
     {
       "etf_id": "US-FCFY",
-      "holding_symbol": "INTU",
-      "holding_name": "Intuit Inc",
-      "weight": 0.0366459,
+      "holding_symbol": "CMCSA",
+      "holding_name": "Comcast Corp Class A",
+      "weight": 0.0422319,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
-      "holding_name_en": "Intuit Inc",
+      "holding_name_en": "Comcast Corp Class A",
       "holding_name_zh": null,
-      "display_name": "Intuit Inc",
-      "display_label": "(INTU)Intuit Inc",
-      "bilingual_name": "Intuit Inc"
+      "display_name": "Comcast Corp Class A",
+      "display_label": "(CMCSA)Comcast Corp Class A",
+      "bilingual_name": "Comcast Corp Class A"
     },
     {
       "etf_id": "US-FCFY",
       "holding_symbol": "ACN",
       "holding_name": "Accenture PLC Class A",
-      "weight": 0.036313,
+      "weight": 0.0358026,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
@@ -3171,26 +3171,12 @@
     },
     {
       "etf_id": "US-FCFY",
-      "holding_symbol": "CMCSA",
-      "holding_name": "Comcast Corp Class A",
-      "weight": 0.0359249,
+      "holding_symbol": "GDDY",
+      "holding_name": "GoDaddy Inc Class A",
+      "weight": 0.0355419,
       "as_of": null,
       "source": "yahoo",
       "rank": 3,
-      "holding_name_en": "Comcast Corp Class A",
-      "holding_name_zh": null,
-      "display_name": "Comcast Corp Class A",
-      "display_label": "(CMCSA)Comcast Corp Class A",
-      "bilingual_name": "Comcast Corp Class A"
-    },
-    {
-      "etf_id": "US-FCFY",
-      "holding_symbol": "GDDY",
-      "holding_name": "GoDaddy Inc Class A",
-      "weight": 0.0356296,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 4,
       "holding_name_en": "GoDaddy Inc Class A",
       "holding_name_zh": null,
       "display_name": "GoDaddy Inc Class A",
@@ -3201,10 +3187,10 @@
       "etf_id": "US-FCFY",
       "holding_symbol": "ADBE",
       "holding_name": "Adobe Inc",
-      "weight": 0.0351608,
+      "weight": 0.0328136,
       "as_of": null,
       "source": "yahoo",
-      "rank": 5,
+      "rank": 4,
       "holding_name_en": "Adobe Inc",
       "holding_name_zh": null,
       "display_name": "Adobe Inc",
@@ -3213,26 +3199,12 @@
     },
     {
       "etf_id": "US-FCFY",
-      "holding_symbol": "IT",
-      "holding_name": "Gartner Inc",
-      "weight": 0.033058,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 6,
-      "holding_name_en": "Gartner Inc",
-      "holding_name_zh": null,
-      "display_name": "Gartner Inc",
-      "display_label": "(IT)Gartner Inc",
-      "bilingual_name": "Gartner Inc"
-    },
-    {
-      "etf_id": "US-FCFY",
       "holding_symbol": "HPQ",
       "holding_name": "HP Inc",
-      "weight": 0.0326451,
+      "weight": 0.0321572,
       "as_of": null,
       "source": "yahoo",
-      "rank": 7,
+      "rank": 5,
       "holding_name_en": "HP Inc",
       "holding_name_zh": null,
       "display_name": "HP Inc",
@@ -3241,26 +3213,12 @@
     },
     {
       "etf_id": "US-FCFY",
-      "holding_symbol": "CNC",
-      "holding_name": "Centene Corp",
-      "weight": 0.0309039,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 8,
-      "holding_name_en": "Centene Corp",
-      "holding_name_zh": null,
-      "display_name": "Centene Corp",
-      "display_label": "(CNC)Centene Corp",
-      "bilingual_name": "Centene Corp"
-    },
-    {
-      "etf_id": "US-FCFY",
       "holding_symbol": "CTSH",
       "holding_name": "Cognizant Technology Solutions Corp Class A",
-      "weight": 0.0307053,
+      "weight": 0.0317959,
       "as_of": null,
       "source": "yahoo",
-      "rank": 9,
+      "rank": 6,
       "holding_name_en": "Cognizant Technology Solutions Corp Class A",
       "holding_name_zh": null,
       "display_name": "Cognizant Technology Solutions Corp Class A",
@@ -3269,23 +3227,65 @@
     },
     {
       "etf_id": "US-FCFY",
-      "holding_symbol": "GEN",
-      "holding_name": "Gen Digital Inc",
-      "weight": 0.0274259,
+      "holding_symbol": "CNC",
+      "holding_name": "Centene Corp",
+      "weight": 0.0306504,
       "as_of": null,
       "source": "yahoo",
-      "rank": 10,
+      "rank": 7,
+      "holding_name_en": "Centene Corp",
+      "holding_name_zh": null,
+      "display_name": "Centene Corp",
+      "display_label": "(CNC)Centene Corp",
+      "bilingual_name": "Centene Corp"
+    },
+    {
+      "etf_id": "US-FCFY",
+      "holding_symbol": "INTU",
+      "holding_name": "Intuit Inc",
+      "weight": 0.0306127,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 8,
+      "holding_name_en": "Intuit Inc",
+      "holding_name_zh": null,
+      "display_name": "Intuit Inc",
+      "display_label": "(INTU)Intuit Inc",
+      "bilingual_name": "Intuit Inc"
+    },
+    {
+      "etf_id": "US-FCFY",
+      "holding_symbol": "GEN",
+      "holding_name": "Gen Digital Inc",
+      "weight": 0.0298372,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 9,
       "holding_name_en": "Gen Digital Inc",
       "holding_name_zh": null,
       "display_name": "Gen Digital Inc",
       "display_label": "(GEN)Gen Digital Inc",
       "bilingual_name": "Gen Digital Inc"
+    },
+    {
+      "etf_id": "US-FCFY",
+      "holding_symbol": "IT",
+      "holding_name": "Gartner Inc",
+      "weight": 0.0275112,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 10,
+      "holding_name_en": "Gartner Inc",
+      "holding_name_zh": null,
+      "display_name": "Gartner Inc",
+      "display_label": "(IT)Gartner Inc",
+      "bilingual_name": "Gartner Inc"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.334412,
-    "top_3_weight": 0.108884
+    "top_10_weight": 0.328955,
+    "top_3_weight": 0.113576
   },
   "research": {
     "tier": "context",

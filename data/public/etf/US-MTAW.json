@@ -51,11 +51,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": -5.7292,
+      "value": -5.6943,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 45.5657,
+      "value": 45.5673,
       "unit": "percent"
     },
     "beta": {
@@ -75,18 +75,18 @@
       "unit": "ratio"
     },
     "total_return_since_inception": {
-      "value": -13.7804,
+      "value": -13.7713,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 31.5041,
+      "value": 31.5062,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 21.7877,
+    "value": 21.79,
     "currency": "USD"
   },
   "trend": [
@@ -404,7 +404,7 @@
     },
     {
       "date": "2026-12-03",
-      "value": 86.22
+      "value": 86.23
     }
   ],
   "price_history": {
@@ -416,10 +416,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 416.0,
-    "average_volume_20d": 315.8,
-    "average_dollar_volume_20d": 6598.6341,
-    "relative_volume_20d": 1.3173,
+    "latest_volume": 400.0,
+    "average_volume_20d": 315.0,
+    "average_dollar_volume_20d": 6581.25,
+    "relative_volume_20d": 1.2698,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -429,7 +429,7 @@
       "etf_id": "US-MTAW",
       "holding_symbol": "META",
       "holding_name": "Meta Platforms Inc Class A",
-      "weight": 0.1956247,
+      "weight": 0.21087839,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -441,26 +441,12 @@
     },
     {
       "etf_id": "US-MTAW",
-      "holding_symbol": "CIEN",
-      "holding_name": "Ciena Corp",
-      "weight": 0.0477993,
+      "holding_symbol": "VST",
+      "holding_name": "Vistra Corp",
+      "weight": 0.0471696,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
-      "holding_name_en": "Ciena Corp",
-      "holding_name_zh": null,
-      "display_name": "Ciena Corp",
-      "display_label": "(CIEN)Ciena Corp",
-      "bilingual_name": "Ciena Corp"
-    },
-    {
-      "etf_id": "US-MTAW",
-      "holding_symbol": "VST",
-      "holding_name": "Vistra Corp",
-      "weight": 0.0461688,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 3,
       "holding_name_en": "Vistra Corp",
       "holding_name_zh": null,
       "display_name": "Vistra Corp",
@@ -469,9 +455,23 @@
     },
     {
       "etf_id": "US-MTAW",
+      "holding_symbol": "6669.TW",
+      "holding_name": "Wiwynn Corp Ordinary Shares",
+      "weight": 0.0420815,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 3,
+      "holding_name_en": "Wiwynn Corp Ordinary Shares",
+      "holding_name_zh": "緯穎",
+      "display_name": "緯穎",
+      "display_label": "(6669.TW)緯穎",
+      "bilingual_name": "Wiwynn Corp Ordinary Shares（緯穎）"
+    },
+    {
+      "etf_id": "US-MTAW",
       "holding_symbol": "ORCL",
       "holding_name": "Oracle Corp",
-      "weight": 0.0441817,
+      "weight": 0.0411128,
       "as_of": null,
       "source": "yahoo",
       "rank": 4,
@@ -483,54 +483,12 @@
     },
     {
       "etf_id": "US-MTAW",
-      "holding_symbol": "TSM",
-      "holding_name": "Taiwan Semiconductor Manufacturing Co Ltd ADR",
-      "weight": 0.0403519,
+      "holding_symbol": "ETR",
+      "holding_name": "Entergy Corp",
+      "weight": 0.0409839,
       "as_of": null,
       "source": "yahoo",
       "rank": 5,
-      "holding_name_en": "Taiwan Semiconductor Manufacturing Co Ltd ADR",
-      "holding_name_zh": "台積電ADR",
-      "display_name": "台積電ADR",
-      "display_label": "(TSM)台積電ADR",
-      "bilingual_name": "Taiwan Semiconductor Manufacturing Co Ltd ADR（台積電ADR）"
-    },
-    {
-      "etf_id": "US-MTAW",
-      "holding_symbol": "NEE",
-      "holding_name": "NextEra Energy Inc",
-      "weight": 0.0387933,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 6,
-      "holding_name_en": "NextEra Energy Inc",
-      "holding_name_zh": null,
-      "display_name": "NextEra Energy Inc",
-      "display_label": "(NEE)NextEra Energy Inc",
-      "bilingual_name": "NextEra Energy Inc"
-    },
-    {
-      "etf_id": "US-MTAW",
-      "holding_symbol": "2382.TW",
-      "holding_name": "Quanta Computer Inc",
-      "weight": 0.0380978,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 7,
-      "holding_name_en": "Quanta Computer Inc",
-      "holding_name_zh": "廣達",
-      "display_name": "廣達",
-      "display_label": "(2382.TW)廣達",
-      "bilingual_name": "Quanta Computer Inc（廣達）"
-    },
-    {
-      "etf_id": "US-MTAW",
-      "holding_symbol": "ETR",
-      "holding_name": "Entergy Corp",
-      "weight": 0.0379644,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 8,
       "holding_name_en": "Entergy Corp",
       "holding_name_zh": null,
       "display_name": "Entergy Corp",
@@ -539,37 +497,79 @@
     },
     {
       "etf_id": "US-MTAW",
-      "holding_symbol": "6669.TW",
-      "holding_name": "Wiwynn Corp Ordinary Shares",
-      "weight": 0.03763,
+      "holding_symbol": "CIEN",
+      "holding_name": "Ciena Corp",
+      "weight": 0.0383745,
       "as_of": null,
       "source": "yahoo",
-      "rank": 9,
-      "holding_name_en": "Wiwynn Corp Ordinary Shares",
-      "holding_name_zh": "緯穎",
-      "display_name": "緯穎",
-      "display_label": "(6669.TW)緯穎",
-      "bilingual_name": "Wiwynn Corp Ordinary Shares（緯穎）"
+      "rank": 6,
+      "holding_name_en": "Ciena Corp",
+      "holding_name_zh": null,
+      "display_name": "Ciena Corp",
+      "display_label": "(CIEN)Ciena Corp",
+      "bilingual_name": "Ciena Corp"
     },
     {
       "etf_id": "US-MTAW",
       "holding_symbol": "NVDA",
       "holding_name": "NVIDIA Corp",
-      "weight": 0.0368722,
+      "weight": 0.0366057,
       "as_of": null,
       "source": "yahoo",
-      "rank": 10,
+      "rank": 7,
       "holding_name_en": "NVIDIA Corp",
       "holding_name_zh": "輝達",
       "display_name": "輝達",
       "display_label": "(NVDA)輝達",
       "bilingual_name": "NVIDIA Corp（輝達）"
+    },
+    {
+      "etf_id": "US-MTAW",
+      "holding_symbol": "2345.TW",
+      "holding_name": "Accton Technology Corp",
+      "weight": 0.0361606,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 8,
+      "holding_name_en": "Accton Technology Corp",
+      "holding_name_zh": "智邦",
+      "display_name": "智邦",
+      "display_label": "(2345.TW)智邦",
+      "bilingual_name": "Accton Technology Corp（智邦）"
+    },
+    {
+      "etf_id": "US-MTAW",
+      "holding_symbol": "AVGO",
+      "holding_name": "Broadcom Inc",
+      "weight": 0.0354206,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 9,
+      "holding_name_en": "Broadcom Inc",
+      "holding_name_zh": "博通",
+      "display_name": "博通",
+      "display_label": "(AVGO)博通",
+      "bilingual_name": "Broadcom Inc（博通）"
+    },
+    {
+      "etf_id": "US-MTAW",
+      "holding_symbol": "2382.TW",
+      "holding_name": "Quanta Computer Inc",
+      "weight": 0.0346032,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 10,
+      "holding_name_en": "Quanta Computer Inc",
+      "holding_name_zh": "廣達",
+      "display_name": "廣達",
+      "display_label": "(2382.TW)廣達",
+      "bilingual_name": "Quanta Computer Inc（廣達）"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.563484,
-    "top_3_weight": 0.289593
+    "top_10_weight": 0.563391,
+    "top_3_weight": 0.300129
   },
   "research": {
     "tier": "context",

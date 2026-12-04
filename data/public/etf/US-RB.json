@@ -51,23 +51,23 @@
   ],
   "metrics": {
     "alpha": {
-      "value": 5.6378,
+      "value": 4.8553,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": 8.8568,
+      "value": 7.904,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 6.7372,
+      "value": 6.6868,
       "unit": "percent"
     },
     "beta": {
-      "value": 0.3091,
+      "value": 0.3081,
       "unit": "ratio"
     },
     "data_years": {
-      "value": 1.4365,
+      "value": 1.4405,
       "unit": "years"
     },
     "max_drawdown": {
@@ -75,22 +75,22 @@
       "unit": "percent"
     },
     "sharpe_ratio": {
-      "value": 1.092,
+      "value": 0.9577,
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": 8.8568,
+      "value": 7.904,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 11.4659,
+      "value": 11.4545,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
-    "date": "2026-12-02",
-    "value": 46.021,
+    "date": "2026-12-03",
+    "value": 46.008,
     "currency": "USD"
   },
   "trend": [
@@ -1541,20 +1541,24 @@
     {
       "date": "2026-12-02",
       "value": 117.47
+    },
+    {
+      "date": "2026-12-03",
+      "value": 117.44
     }
   ],
   "price_history": {
     "first_date": "2025-06-26",
-    "last_date": "2026-12-02",
-    "observations": 362,
+    "last_date": "2026-12-03",
+    "observations": 363,
     "one_year_eligible": true,
     "status": "complete_1y"
   },
   "liquidity": {
-    "as_of": "2026-12-02",
+    "as_of": "2026-12-03",
     "latest_volume": 100.0,
     "average_volume_20d": 405.0,
-    "average_dollar_volume_20d": 18562.625,
+    "average_dollar_volume_20d": 18558.645,
     "relative_volume_20d": 0.2469,
     "currency": "USD",
     "volume_unit": "shares",
@@ -1565,7 +1569,7 @@
       "etf_id": "US-RB",
       "holding_symbol": "GKOS",
       "holding_name": "Glaukos Corp",
-      "weight": 0.0038711,
+      "weight": 0.0043275,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -1577,26 +1581,12 @@
     },
     {
       "etf_id": "US-RB",
-      "holding_symbol": "BTSG",
-      "holding_name": "BrightSpring Health Services Inc",
-      "weight": 0.0032699,
+      "holding_symbol": "FROG",
+      "holding_name": "JFrog Ltd Ordinary Shares",
+      "weight": 0.0041624,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
-      "holding_name_en": "BrightSpring Health Services Inc",
-      "holding_name_zh": null,
-      "display_name": "BrightSpring Health Services Inc",
-      "display_label": "(BTSG)BrightSpring Health Services Inc",
-      "bilingual_name": "BrightSpring Health Services Inc"
-    },
-    {
-      "etf_id": "US-RB",
-      "holding_symbol": "FROG",
-      "holding_name": "JFrog Ltd Ordinary Shares",
-      "weight": 0.0030761,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 3,
       "holding_name_en": "JFrog Ltd Ordinary Shares",
       "holding_name_zh": null,
       "display_name": "JFrog Ltd Ordinary Shares",
@@ -1605,65 +1595,79 @@
     },
     {
       "etf_id": "US-RB",
-      "holding_symbol": "MOG-A",
-      "holding_name": "Moog Inc Class A",
-      "weight": 0.0030075,
+      "holding_symbol": "HZN",
+      "holding_name": "Bright Horizon Energy Corp",
+      "weight": 0.003537,
       "as_of": null,
       "source": "yahoo",
-      "rank": 4,
-      "holding_name_en": "Moog Inc Class A",
+      "rank": 3,
+      "holding_name_en": "Bright Horizon Energy Corp",
       "holding_name_zh": null,
-      "display_name": "Moog Inc Class A",
-      "display_label": "(MOG-A)Moog Inc Class A",
-      "bilingual_name": "Moog Inc Class A"
+      "display_name": "Bright Horizon Energy Corp",
+      "display_label": "(HZN)Bright Horizon Energy Corp",
+      "bilingual_name": "Bright Horizon Energy Corp"
     },
     {
       "etf_id": "US-RB",
-      "holding_symbol": "UMBF",
-      "holding_name": "UMB Financial Corp",
-      "weight": 0.0029981,
+      "holding_symbol": "BTSG",
+      "holding_name": "BrightSpring Health Services Inc",
+      "weight": 0.0033364,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 4,
+      "holding_name_en": "BrightSpring Health Services Inc",
+      "holding_name_zh": null,
+      "display_name": "BrightSpring Health Services Inc",
+      "display_label": "(BTSG)BrightSpring Health Services Inc",
+      "bilingual_name": "BrightSpring Health Services Inc"
+    },
+    {
+      "etf_id": "US-RB",
+      "holding_symbol": "TGTX",
+      "holding_name": "TG Therapeutics Inc",
+      "weight": 0.0031713,
       "as_of": null,
       "source": "yahoo",
       "rank": 5,
-      "holding_name_en": "UMB Financial Corp",
+      "holding_name_en": "TG Therapeutics Inc",
       "holding_name_zh": null,
-      "display_name": "UMB Financial Corp",
-      "display_label": "(UMBF)UMB Financial Corp",
-      "bilingual_name": "UMB Financial Corp"
+      "display_name": "TG Therapeutics Inc",
+      "display_label": "(TGTX)TG Therapeutics Inc",
+      "bilingual_name": "TG Therapeutics Inc"
+    },
+    {
+      "etf_id": "US-RB",
+      "holding_symbol": "KYMR",
+      "holding_name": "Kymera Therapeutics Inc Ordinary Shares",
+      "weight": 0.0031557,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 6,
+      "holding_name_en": "Kymera Therapeutics Inc Ordinary Shares",
+      "holding_name_zh": null,
+      "display_name": "Kymera Therapeutics Inc Ordinary Shares",
+      "display_label": "(KYMR)Kymera Therapeutics Inc Ordinary Shares",
+      "bilingual_name": "Kymera Therapeutics Inc Ordinary Shares"
     },
     {
       "etf_id": "US-RB",
       "holding_symbol": "VSAT",
       "holding_name": "Viasat Inc",
-      "weight": 0.0029724,
+      "weight": 0.0031418,
       "as_of": null,
       "source": "yahoo",
-      "rank": 6,
+      "rank": 7,
       "holding_name_en": "Viasat Inc",
       "holding_name_zh": null,
       "display_name": "Viasat Inc",
       "display_label": "(VSAT)Viasat Inc",
       "bilingual_name": "Viasat Inc"
-    },
-    {
-      "etf_id": "US-RB",
-      "holding_symbol": "TWST",
-      "holding_name": "Twist Bioscience Corp",
-      "weight": 0.0028823,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 7,
-      "holding_name_en": "Twist Bioscience Corp",
-      "holding_name_zh": null,
-      "display_name": "Twist Bioscience Corp",
-      "display_label": "(TWST)Twist Bioscience Corp",
-      "bilingual_name": "Twist Bioscience Corp"
     }
   ],
   "holdings_summary": {
     "holding_count": 7,
-    "top_10_weight": 0.022077,
-    "top_3_weight": 0.010217
+    "top_10_weight": 0.024832,
+    "top_3_weight": 0.012027
   },
   "research": {
     "tier": "context",

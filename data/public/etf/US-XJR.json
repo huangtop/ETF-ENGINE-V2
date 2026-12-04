@@ -55,11 +55,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": 7.0802,
+      "value": 7.0794,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": 15.0742,
+      "value": 15.0732,
       "unit": "percent"
     },
     "annualized_volatility": {
@@ -79,11 +79,11 @@
       "unit": "percent"
     },
     "sharpe_ratio": {
-      "value": 0.7962,
+      "value": 0.7961,
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": 15.0742,
+      "value": 15.0732,
       "unit": "percent"
     },
     "tracking_error": {
@@ -94,7 +94,7 @@
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 49.1484,
+    "value": 49.148,
     "currency": "USD"
   },
   "trend": [
@@ -3120,7 +3120,7 @@
     },
     {
       "date": "2026-12-03",
-      "value": 150.61
+      "value": 150.6
     }
   ],
   "price_history": {
@@ -3132,10 +3132,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 3915.0,
-    "average_volume_20d": 10285.75,
-    "average_dollar_volume_20d": 503705.4892,
-    "relative_volume_20d": 0.3806,
+    "latest_volume": 3900.0,
+    "average_volume_20d": 10285.0,
+    "average_dollar_volume_20d": 503668.5498,
+    "relative_volume_20d": 0.3792,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -3145,7 +3145,7 @@
       "etf_id": "US-XJR",
       "holding_symbol": "XTSLA",
       "holding_name": "BlackRock Cash Funds Treasury SL Agency",
-      "weight": 0.0193331,
+      "weight": 0.0179804,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -3157,26 +3157,12 @@
     },
     {
       "etf_id": "US-XJR",
-      "holding_symbol": "GKOS",
-      "holding_name": "Glaukos Corp",
-      "weight": 0.0090158,
+      "holding_symbol": "VSAT",
+      "holding_name": "Viasat Inc",
+      "weight": 0.0067388,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
-      "holding_name_en": "Glaukos Corp",
-      "holding_name_zh": null,
-      "display_name": "Glaukos Corp",
-      "display_label": "(GKOS)Glaukos Corp",
-      "bilingual_name": "Glaukos Corp"
-    },
-    {
-      "etf_id": "US-XJR",
-      "holding_symbol": "VSAT",
-      "holding_name": "Viasat Inc",
-      "weight": 0.0068255,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 3,
       "holding_name_en": "Viasat Inc",
       "holding_name_zh": null,
       "display_name": "Viasat Inc",
@@ -3185,68 +3171,12 @@
     },
     {
       "etf_id": "US-XJR",
-      "holding_symbol": "PAYC",
-      "holding_name": "Paycom Software Inc",
-      "weight": 0.0065479,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 4,
-      "holding_name_en": "Paycom Software Inc",
-      "holding_name_zh": null,
-      "display_name": "Paycom Software Inc",
-      "display_label": "(PAYC)Paycom Software Inc",
-      "bilingual_name": "Paycom Software Inc"
-    },
-    {
-      "etf_id": "US-XJR",
-      "holding_symbol": "MTCH",
-      "holding_name": "Match Group Inc Ordinary Shares - New",
-      "weight": 0.006115,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 5,
-      "holding_name_en": "Match Group Inc Ordinary Shares - New",
-      "holding_name_zh": null,
-      "display_name": "Match Group Inc Ordinary Shares - New",
-      "display_label": "(MTCH)Match Group Inc Ordinary Shares - New",
-      "bilingual_name": "Match Group Inc Ordinary Shares - New"
-    },
-    {
-      "etf_id": "US-XJR",
-      "holding_symbol": "PTGX",
-      "holding_name": "Protagonist Therapeutics Inc",
-      "weight": 0.0060294,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 6,
-      "holding_name_en": "Protagonist Therapeutics Inc",
-      "holding_name_zh": null,
-      "display_name": "Protagonist Therapeutics Inc",
-      "display_label": "(PTGX)Protagonist Therapeutics Inc",
-      "bilingual_name": "Protagonist Therapeutics Inc"
-    },
-    {
-      "etf_id": "US-XJR",
-      "holding_symbol": "RHP",
-      "holding_name": "Ryman Hospitality Properties Inc",
-      "weight": 0.0058469,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 7,
-      "holding_name_en": "Ryman Hospitality Properties Inc",
-      "holding_name_zh": null,
-      "display_name": "Ryman Hospitality Properties Inc",
-      "display_label": "(RHP)Ryman Hospitality Properties Inc",
-      "bilingual_name": "Ryman Hospitality Properties Inc"
-    },
-    {
-      "etf_id": "US-XJR",
       "holding_symbol": "TGTX",
       "holding_name": "TG Therapeutics Inc",
-      "weight": 0.0055827,
+      "weight": 0.0064651,
       "as_of": null,
       "source": "yahoo",
-      "rank": 8,
+      "rank": 3,
       "holding_name_en": "TG Therapeutics Inc",
       "holding_name_zh": null,
       "display_name": "TG Therapeutics Inc",
@@ -3255,12 +3185,54 @@
     },
     {
       "etf_id": "US-XJR",
-      "holding_symbol": "LTH",
-      "holding_name": "Life Time Group Holdings Inc",
-      "weight": 0.0055107,
+      "holding_symbol": "MTCH",
+      "holding_name": "Match Group Inc Ordinary Shares - New",
+      "weight": 0.0064065,
       "as_of": null,
       "source": "yahoo",
-      "rank": 9,
+      "rank": 4,
+      "holding_name_en": "Match Group Inc Ordinary Shares - New",
+      "holding_name_zh": null,
+      "display_name": "Match Group Inc Ordinary Shares - New",
+      "display_label": "(MTCH)Match Group Inc Ordinary Shares - New",
+      "bilingual_name": "Match Group Inc Ordinary Shares - New"
+    },
+    {
+      "etf_id": "US-XJR",
+      "holding_symbol": "PAYC",
+      "holding_name": "Paycom Software Inc",
+      "weight": 0.0061066,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 5,
+      "holding_name_en": "Paycom Software Inc",
+      "holding_name_zh": null,
+      "display_name": "Paycom Software Inc",
+      "display_label": "(PAYC)Paycom Software Inc",
+      "bilingual_name": "Paycom Software Inc"
+    },
+    {
+      "etf_id": "US-XJR",
+      "holding_symbol": "RHP",
+      "holding_name": "Ryman Hospitality Properties Inc",
+      "weight": 0.0061033,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 6,
+      "holding_name_en": "Ryman Hospitality Properties Inc",
+      "holding_name_zh": null,
+      "display_name": "Ryman Hospitality Properties Inc",
+      "display_label": "(RHP)Ryman Hospitality Properties Inc",
+      "bilingual_name": "Ryman Hospitality Properties Inc"
+    },
+    {
+      "etf_id": "US-XJR",
+      "holding_symbol": "LTH",
+      "holding_name": "Life Time Group Holdings Inc",
+      "weight": 0.0061019,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 7,
       "holding_name_en": "Life Time Group Holdings Inc",
       "holding_name_zh": null,
       "display_name": "Life Time Group Holdings Inc",
@@ -3269,23 +3241,51 @@
     },
     {
       "etf_id": "US-XJR",
-      "holding_symbol": "JXN",
-      "holding_name": "Jackson Financial Inc",
-      "weight": 0.0053758,
+      "holding_symbol": "PTGX",
+      "holding_name": "Protagonist Therapeutics Inc",
+      "weight": 0.0060313,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 8,
+      "holding_name_en": "Protagonist Therapeutics Inc",
+      "holding_name_zh": null,
+      "display_name": "Protagonist Therapeutics Inc",
+      "display_label": "(PTGX)Protagonist Therapeutics Inc",
+      "bilingual_name": "Protagonist Therapeutics Inc"
+    },
+    {
+      "etf_id": "US-XJR",
+      "holding_symbol": "ALKS",
+      "holding_name": "Alkermes PLC",
+      "weight": 0.0056948,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 9,
+      "holding_name_en": "Alkermes PLC",
+      "holding_name_zh": null,
+      "display_name": "Alkermes PLC",
+      "display_label": "(ALKS)Alkermes PLC",
+      "bilingual_name": "Alkermes PLC"
+    },
+    {
+      "etf_id": "US-XJR",
+      "holding_symbol": "EPAM",
+      "holding_name": "EPAM Systems Inc",
+      "weight": 0.0055999,
       "as_of": null,
       "source": "yahoo",
       "rank": 10,
-      "holding_name_en": "Jackson Financial Inc",
+      "holding_name_en": "EPAM Systems Inc",
       "holding_name_zh": null,
-      "display_name": "Jackson Financial Inc",
-      "display_label": "(JXN)Jackson Financial Inc",
-      "bilingual_name": "Jackson Financial Inc"
+      "display_name": "EPAM Systems Inc",
+      "display_label": "(EPAM)EPAM Systems Inc",
+      "bilingual_name": "EPAM Systems Inc"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.076183,
-    "top_3_weight": 0.035174
+    "top_10_weight": 0.073229,
+    "top_3_weight": 0.031184
   },
   "research": {
     "tier": "context",

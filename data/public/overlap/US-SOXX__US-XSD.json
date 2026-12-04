@@ -1,20 +1,26 @@
 {
   "left_etf_id": "US-SOXX",
   "right_etf_id": "US-XSD",
-  "overlap_ratio": 0.063585,
-  "shared_holdings_count": 2,
+  "overlap_ratio": 0.102073,
+  "shared_holdings_count": 3,
   "shared_holdings": [
     {
-      "holding_symbol": "TXN",
-      "left_weight": 0.04965,
-      "right_weight": 0.0319,
-      "overlap_weight": 0.0319
+      "holding_symbol": "NXPI",
+      "left_weight": 0.042271,
+      "right_weight": 0.035327,
+      "overlap_weight": 0.035327
     },
     {
-      "holding_symbol": "ADI",
-      "left_weight": 0.049597,
-      "right_weight": 0.031685,
-      "overlap_weight": 0.031685
+      "holding_symbol": "MPWR",
+      "left_weight": 0.042191,
+      "right_weight": 0.033462,
+      "overlap_weight": 0.033462
+    },
+    {
+      "holding_symbol": "TXN",
+      "left_weight": 0.053331,
+      "right_weight": 0.033284,
+      "overlap_weight": 0.033284
     }
   ]
 }

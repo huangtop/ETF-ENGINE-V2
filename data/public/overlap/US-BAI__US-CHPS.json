@@ -1,32 +1,26 @@
 {
   "left_etf_id": "US-BAI",
   "right_etf_id": "US-CHPS",
-  "overlap_ratio": 0.198241,
-  "shared_holdings_count": 4,
+  "overlap_ratio": 0.123143,
+  "shared_holdings_count": 3,
   "shared_holdings": [
     {
+      "holding_symbol": "AVGO",
+      "left_weight": 0.059681,
+      "right_weight": 0.053713,
+      "overlap_weight": 0.053713
+    },
+    {
       "holding_symbol": "AMD",
-      "left_weight": 0.053685,
-      "right_weight": 0.054206,
-      "overlap_weight": 0.053685
+      "left_weight": 0.054822,
+      "right_weight": 0.041257,
+      "overlap_weight": 0.041257
     },
     {
       "holding_symbol": "NVDA",
-      "left_weight": 0.056696,
-      "right_weight": 0.051856,
-      "overlap_weight": 0.051856
-    },
-    {
-      "holding_symbol": "MU",
-      "left_weight": 0.061638,
-      "right_weight": 0.048796,
-      "overlap_weight": 0.048796
-    },
-    {
-      "holding_symbol": "AVGO",
-      "left_weight": 0.044078,
-      "right_weight": 0.043904,
-      "overlap_weight": 0.043904
+      "left_weight": 0.028173,
+      "right_weight": 0.040067,
+      "overlap_weight": 0.028173
     }
   ]
 }

@@ -1,32 +1,26 @@
 {
   "left_etf_id": "US-AIS",
   "right_etf_id": "US-CARZ",
-  "overlap_ratio": 0.152594,
-  "shared_holdings_count": 4,
+  "overlap_ratio": 0.117449,
+  "shared_holdings_count": 3,
   "shared_holdings": [
     {
+      "holding_symbol": "TSM",
+      "left_weight": 0.042997,
+      "right_weight": 0.043808,
+      "overlap_weight": 0.042997
+    },
+    {
       "holding_symbol": "AMD",
-      "left_weight": 0.059677,
-      "right_weight": 0.044106,
-      "overlap_weight": 0.044106
+      "left_weight": 0.059569,
+      "right_weight": 0.037846,
+      "overlap_weight": 0.037846
     },
     {
       "holding_symbol": "MU",
-      "left_weight": 0.075138,
-      "right_weight": 0.043595,
-      "overlap_weight": 0.043595
-    },
-    {
-      "holding_symbol": "TSM",
-      "left_weight": 0.040604,
-      "right_weight": 0.045569,
-      "overlap_weight": 0.040604
-    },
-    {
-      "holding_symbol": "INTC",
-      "left_weight": 0.024289,
-      "right_weight": 0.041555,
-      "overlap_weight": 0.024289
+      "left_weight": 0.0691,
+      "right_weight": 0.036606,
+      "overlap_weight": 0.036606
     }
   ]
 }

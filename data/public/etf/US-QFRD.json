@@ -59,11 +59,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": 11.4647,
+      "value": 12.8233,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 20.8693,
+      "value": 20.8619,
       "unit": "percent"
     },
     "beta": {
@@ -71,7 +71,7 @@
       "unit": "ratio"
     },
     "data_years": {
-      "value": 0.8849,
+      "value": 0.8889,
       "unit": "years"
     },
     "max_drawdown": {
@@ -83,18 +83,18 @@
       "unit": "ratio"
     },
     "total_return_since_inception": {
-      "value": 18.9368,
+      "value": 20.4773,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 12.0295,
+      "value": 12.0703,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
-    "date": "2026-12-02",
-    "value": 29.185,
+    "date": "2026-12-03",
+    "value": 29.563,
     "currency": "USD"
   },
   "trend": [
@@ -989,21 +989,25 @@
     {
       "date": "2026-12-02",
       "value": 118.94
+    },
+    {
+      "date": "2026-12-03",
+      "value": 120.48
     }
   ],
   "price_history": {
     "first_date": "2026-01-14",
-    "last_date": "2026-12-02",
-    "observations": 223,
+    "last_date": "2026-12-03",
+    "observations": 224,
     "one_year_eligible": false,
     "status": "insufficient_history"
   },
   "liquidity": {
-    "as_of": "2026-12-02",
-    "latest_volume": 400.0,
+    "as_of": "2026-12-03",
+    "latest_volume": 100.0,
     "average_volume_20d": 345.0,
-    "average_dollar_volume_20d": 9939.4099,
-    "relative_volume_20d": 1.1594,
+    "average_dollar_volume_20d": 9935.7549,
+    "relative_volume_20d": 0.2899,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -1013,7 +1017,7 @@
       "etf_id": "US-QFRD",
       "holding_symbol": "REGN",
       "holding_name": "Regeneron Pharmaceuticals Inc",
-      "weight": 0.0391417,
+      "weight": 0.0432094,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -1027,7 +1031,7 @@
       "etf_id": "US-QFRD",
       "holding_symbol": "INCY",
       "holding_name": "Incyte Corp",
-      "weight": 0.0366042,
+      "weight": 0.0387605,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
@@ -1039,26 +1043,12 @@
     },
     {
       "etf_id": "US-QFRD",
-      "holding_symbol": "WDAY",
-      "holding_name": "Workday Inc Class A",
-      "weight": 0.0358712,
+      "holding_symbol": "VRTX",
+      "holding_name": "Vertex Pharmaceuticals Inc",
+      "weight": 0.0347584,
       "as_of": null,
       "source": "yahoo",
       "rank": 3,
-      "holding_name_en": "Workday Inc Class A",
-      "holding_name_zh": null,
-      "display_name": "Workday Inc Class A",
-      "display_label": "(WDAY)Workday Inc Class A",
-      "bilingual_name": "Workday Inc Class A"
-    },
-    {
-      "etf_id": "US-QFRD",
-      "holding_symbol": "VRTX",
-      "holding_name": "Vertex Pharmaceuticals Inc",
-      "weight": 0.0355162,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 4,
       "holding_name_en": "Vertex Pharmaceuticals Inc",
       "holding_name_zh": null,
       "display_name": "Vertex Pharmaceuticals Inc",
@@ -1067,26 +1057,26 @@
     },
     {
       "etf_id": "US-QFRD",
-      "holding_symbol": "SNPS",
-      "holding_name": "Synopsys Inc",
-      "weight": 0.0320215,
+      "holding_symbol": "WDAY",
+      "holding_name": "Workday Inc Class A",
+      "weight": 0.0340228,
       "as_of": null,
       "source": "yahoo",
-      "rank": 5,
-      "holding_name_en": "Synopsys Inc",
+      "rank": 4,
+      "holding_name_en": "Workday Inc Class A",
       "holding_name_zh": null,
-      "display_name": "Synopsys Inc",
-      "display_label": "(SNPS)Synopsys Inc",
-      "bilingual_name": "Synopsys Inc"
+      "display_name": "Workday Inc Class A",
+      "display_label": "(WDAY)Workday Inc Class A",
+      "bilingual_name": "Workday Inc Class A"
     },
     {
       "etf_id": "US-QFRD",
       "holding_symbol": "CDNS",
       "holding_name": "Cadence Design Systems Inc",
-      "weight": 0.0317947,
+      "weight": 0.031441,
       "as_of": null,
       "source": "yahoo",
-      "rank": 6,
+      "rank": 5,
       "holding_name_en": "Cadence Design Systems Inc",
       "holding_name_zh": null,
       "display_name": "Cadence Design Systems Inc",
@@ -1095,26 +1085,26 @@
     },
     {
       "etf_id": "US-QFRD",
-      "holding_symbol": "DDOG",
-      "holding_name": "Datadog Inc Class A",
-      "weight": 0.0299025,
+      "holding_symbol": "SNPS",
+      "holding_name": "Synopsys Inc",
+      "weight": 0.0309195,
       "as_of": null,
       "source": "yahoo",
-      "rank": 7,
-      "holding_name_en": "Datadog Inc Class A",
+      "rank": 6,
+      "holding_name_en": "Synopsys Inc",
       "holding_name_zh": null,
-      "display_name": "Datadog Inc Class A",
-      "display_label": "(DDOG)Datadog Inc Class A",
-      "bilingual_name": "Datadog Inc Class A"
+      "display_name": "Synopsys Inc",
+      "display_label": "(SNPS)Synopsys Inc",
+      "bilingual_name": "Synopsys Inc"
     },
     {
       "etf_id": "US-QFRD",
       "holding_symbol": "LLY",
       "holding_name": "Eli Lilly and Co",
-      "weight": 0.0279566,
+      "weight": 0.0290513,
       "as_of": null,
       "source": "yahoo",
-      "rank": 8,
+      "rank": 7,
       "holding_name_en": "Eli Lilly and Co",
       "holding_name_zh": null,
       "display_name": "Eli Lilly and Co",
@@ -1123,23 +1113,37 @@
     },
     {
       "etf_id": "US-QFRD",
-      "holding_symbol": "VEEV",
-      "holding_name": "Veeva Systems Inc Class A",
-      "weight": 0.0272608,
+      "holding_symbol": "META",
+      "holding_name": "Meta Platforms Inc Class A",
+      "weight": 0.0263971,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 8,
+      "holding_name_en": "Meta Platforms Inc Class A",
+      "holding_name_zh": "Meta Platforms",
+      "display_name": "Meta Platforms",
+      "display_label": "(META)Meta Platforms",
+      "bilingual_name": "Meta Platforms Inc Class A（Meta Platforms）"
+    },
+    {
+      "etf_id": "US-QFRD",
+      "holding_symbol": "BIIB",
+      "holding_name": "Biogen Inc",
+      "weight": 0.0259706,
       "as_of": null,
       "source": "yahoo",
       "rank": 9,
-      "holding_name_en": "Veeva Systems Inc Class A",
+      "holding_name_en": "Biogen Inc",
       "holding_name_zh": null,
-      "display_name": "Veeva Systems Inc Class A",
-      "display_label": "(VEEV)Veeva Systems Inc Class A",
-      "bilingual_name": "Veeva Systems Inc Class A"
+      "display_name": "Biogen Inc",
+      "display_label": "(BIIB)Biogen Inc",
+      "bilingual_name": "Biogen Inc"
     },
     {
       "etf_id": "US-QFRD",
       "holding_symbol": "CRWD",
       "holding_name": "CrowdStrike Holdings Inc Class A",
-      "weight": 0.0259296,
+      "weight": 0.0257315,
       "as_of": null,
       "source": "yahoo",
       "rank": 10,
@@ -1152,8 +1156,8 @@
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.321999,
-    "top_3_weight": 0.111617
+    "top_10_weight": 0.320262,
+    "top_3_weight": 0.116728
   },
   "research": {
     "tier": "context",

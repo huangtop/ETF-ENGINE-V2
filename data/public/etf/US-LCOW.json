@@ -59,11 +59,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": 4.4464,
+      "value": 4.4472,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": 12.433,
+      "value": 12.4338,
       "unit": "percent"
     },
     "annualized_volatility": {
@@ -83,22 +83,22 @@
       "unit": "percent"
     },
     "sharpe_ratio": {
-      "value": 0.792,
+      "value": 0.7921,
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": 12.433,
+      "value": 12.4338,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 5.8189,
+      "value": 5.819,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 26.7048,
+    "value": 26.705,
     "currency": "USD"
   },
   "trend": [
@@ -1696,10 +1696,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 4185.0,
-    "average_volume_20d": 10779.25,
-    "average_dollar_volume_20d": 285455.1196,
-    "relative_volume_20d": 0.3882,
+    "latest_volume": 4200.0,
+    "average_volume_20d": 10780.0,
+    "average_dollar_volume_20d": 285475.1902,
+    "relative_volume_20d": 0.3896,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -1709,7 +1709,7 @@
       "etf_id": "US-LCOW",
       "holding_symbol": "MA",
       "holding_name": "Mastercard Inc Class A",
-      "weight": 0.0564575,
+      "weight": 0.0596095,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -1723,7 +1723,7 @@
       "etf_id": "US-LCOW",
       "holding_symbol": "V",
       "holding_name": "Visa Inc Class A",
-      "weight": 0.0560598,
+      "weight": 0.0590056,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
@@ -1735,26 +1735,12 @@
     },
     {
       "etf_id": "US-LCOW",
-      "holding_symbol": "ABBV",
-      "holding_name": "AbbVie Inc",
-      "weight": 0.053419,
+      "holding_symbol": "AAPL",
+      "holding_name": "Apple Inc",
+      "weight": 0.0539277,
       "as_of": null,
       "source": "yahoo",
       "rank": 3,
-      "holding_name_en": "AbbVie Inc",
-      "holding_name_zh": "艾伯維",
-      "display_name": "艾伯維",
-      "display_label": "(ABBV)艾伯維",
-      "bilingual_name": "AbbVie Inc（艾伯維）"
-    },
-    {
-      "etf_id": "US-LCOW",
-      "holding_symbol": "AAPL",
-      "holding_name": "Apple Inc",
-      "weight": 0.0516601,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 4,
       "holding_name_en": "Apple Inc",
       "holding_name_zh": "蘋果",
       "display_name": "蘋果",
@@ -1763,9 +1749,23 @@
     },
     {
       "etf_id": "US-LCOW",
+      "holding_symbol": "ABBV",
+      "holding_name": "AbbVie Inc",
+      "weight": 0.0535223,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 4,
+      "holding_name_en": "AbbVie Inc",
+      "holding_name_zh": "艾伯維",
+      "display_name": "艾伯維",
+      "display_label": "(ABBV)艾伯維",
+      "bilingual_name": "AbbVie Inc（艾伯維）"
+    },
+    {
+      "etf_id": "US-LCOW",
       "holding_symbol": "MSFT",
       "holding_name": "Microsoft Corp",
-      "weight": 0.0497029,
+      "weight": 0.0471787,
       "as_of": null,
       "source": "yahoo",
       "rank": 5,
@@ -1777,40 +1777,12 @@
     },
     {
       "etf_id": "US-LCOW",
-      "holding_symbol": "AVGO",
-      "holding_name": "Broadcom Inc",
-      "weight": 0.0437255,
+      "holding_symbol": "META",
+      "holding_name": "Meta Platforms Inc Class A",
+      "weight": 0.0450457,
       "as_of": null,
       "source": "yahoo",
       "rank": 6,
-      "holding_name_en": "Broadcom Inc",
-      "holding_name_zh": "博通",
-      "display_name": "博通",
-      "display_label": "(AVGO)博通",
-      "bilingual_name": "Broadcom Inc（博通）"
-    },
-    {
-      "etf_id": "US-LCOW",
-      "holding_symbol": "NVDA",
-      "holding_name": "NVIDIA Corp",
-      "weight": 0.0434725,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 7,
-      "holding_name_en": "NVIDIA Corp",
-      "holding_name_zh": "輝達",
-      "display_name": "輝達",
-      "display_label": "(NVDA)輝達",
-      "bilingual_name": "NVIDIA Corp（輝達）"
-    },
-    {
-      "etf_id": "US-LCOW",
-      "holding_symbol": "META",
-      "holding_name": "Meta Platforms Inc Class A",
-      "weight": 0.0430058,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 8,
       "holding_name_en": "Meta Platforms Inc Class A",
       "holding_name_zh": "Meta Platforms",
       "display_name": "Meta Platforms",
@@ -1819,12 +1791,26 @@
     },
     {
       "etf_id": "US-LCOW",
-      "holding_symbol": "GOOGL",
-      "holding_name": "Alphabet Inc Class A",
-      "weight": 0.0402843,
+      "holding_symbol": "AVGO",
+      "holding_name": "Broadcom Inc",
+      "weight": 0.0441526,
       "as_of": null,
       "source": "yahoo",
-      "rank": 9,
+      "rank": 7,
+      "holding_name_en": "Broadcom Inc",
+      "holding_name_zh": "博通",
+      "display_name": "博通",
+      "display_label": "(AVGO)博通",
+      "bilingual_name": "Broadcom Inc（博通）"
+    },
+    {
+      "etf_id": "US-LCOW",
+      "holding_symbol": "GOOGL",
+      "holding_name": "Alphabet Inc Class A",
+      "weight": 0.0431822,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 8,
       "holding_name_en": "Alphabet Inc Class A",
       "holding_name_zh": "Alphabet A類股",
       "display_name": "Alphabet A類股",
@@ -1835,21 +1821,35 @@
       "etf_id": "US-LCOW",
       "holding_symbol": "JNJ",
       "holding_name": "Johnson & Johnson",
-      "weight": 0.03814,
+      "weight": 0.0383869,
       "as_of": null,
       "source": "yahoo",
-      "rank": 10,
+      "rank": 9,
       "holding_name_en": "Johnson & Johnson",
       "holding_name_zh": null,
       "display_name": "Johnson & Johnson",
       "display_label": "(JNJ)Johnson & Johnson",
       "bilingual_name": "Johnson & Johnson"
+    },
+    {
+      "etf_id": "US-LCOW",
+      "holding_symbol": "NVDA",
+      "holding_name": "NVIDIA Corp",
+      "weight": 0.0329566,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 10,
+      "holding_name_en": "NVIDIA Corp",
+      "holding_name_zh": "輝達",
+      "display_name": "輝達",
+      "display_label": "(NVDA)輝達",
+      "bilingual_name": "NVIDIA Corp（輝達）"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.475927,
-    "top_3_weight": 0.165936
+    "top_10_weight": 0.476968,
+    "top_3_weight": 0.172543
   },
   "research": {
     "tier": "context",

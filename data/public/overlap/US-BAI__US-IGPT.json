@@ -1,26 +1,26 @@
 {
   "left_etf_id": "US-BAI",
   "right_etf_id": "US-IGPT",
-  "overlap_ratio": 0.172019,
+  "overlap_ratio": 0.132776,
   "shared_holdings_count": 3,
   "shared_holdings": [
     {
+      "holding_symbol": "AMD",
+      "left_weight": 0.054822,
+      "right_weight": 0.086482,
+      "overlap_weight": 0.054822
+    },
+    {
       "holding_symbol": "MU",
-      "left_weight": 0.061638,
-      "right_weight": 0.081577,
-      "overlap_weight": 0.061638
+      "left_weight": 0.049781,
+      "right_weight": 0.071912,
+      "overlap_weight": 0.049781
     },
     {
       "holding_symbol": "NVDA",
-      "left_weight": 0.056696,
-      "right_weight": 0.084439,
-      "overlap_weight": 0.056696
-    },
-    {
-      "holding_symbol": "AMD",
-      "left_weight": 0.053685,
-      "right_weight": 0.09032,
-      "overlap_weight": 0.053685
+      "left_weight": 0.028173,
+      "right_weight": 0.071119,
+      "overlap_weight": 0.028173
     }
   ]
 }

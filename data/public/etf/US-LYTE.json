@@ -440,10 +440,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 1181088.0,
-    "average_volume_20d": 1506519.4,
-    "average_dollar_volume_20d": 22049364.6901,
-    "relative_volume_20d": 0.784,
+    "latest_volume": 1182200.0,
+    "average_volume_20d": 1506575.0,
+    "average_dollar_volume_20d": 22050302.1061,
+    "relative_volume_20d": 0.7847,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -451,26 +451,12 @@
   "top_holdings": [
     {
       "etf_id": "US-LYTE",
-      "holding_symbol": "LITE",
-      "holding_name": "Lumentum Holdings Inc",
-      "weight": 0.2363079,
+      "holding_symbol": "COHR",
+      "holding_name": "Coherent Corp",
+      "weight": 0.224652,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
-      "holding_name_en": "Lumentum Holdings Inc",
-      "holding_name_zh": null,
-      "display_name": "Lumentum Holdings Inc",
-      "display_label": "(LITE)Lumentum Holdings Inc",
-      "bilingual_name": "Lumentum Holdings Inc"
-    },
-    {
-      "etf_id": "US-LYTE",
-      "holding_symbol": "COHR",
-      "holding_name": "Coherent Corp",
-      "weight": 0.1769976,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 2,
       "holding_name_en": "Coherent Corp",
       "holding_name_zh": null,
       "display_name": "Coherent Corp",
@@ -479,9 +465,23 @@
     },
     {
       "etf_id": "US-LYTE",
+      "holding_symbol": "LITE",
+      "holding_name": "Lumentum Holdings Inc",
+      "weight": 0.170312,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 2,
+      "holding_name_en": "Lumentum Holdings Inc",
+      "holding_name_zh": null,
+      "display_name": "Lumentum Holdings Inc",
+      "display_label": "(LITE)Lumentum Holdings Inc",
+      "bilingual_name": "Lumentum Holdings Inc"
+    },
+    {
+      "etf_id": "US-LYTE",
       "holding_symbol": "CIEN",
       "holding_name": "Ciena Corp",
-      "weight": 0.105413,
+      "weight": 0.0970957,
       "as_of": null,
       "source": "yahoo",
       "rank": 3,
@@ -495,7 +495,7 @@
       "etf_id": "US-LYTE",
       "holding_symbol": "FN",
       "holding_name": "Fabrinet",
-      "weight": 0.0497881,
+      "weight": 0.0546133,
       "as_of": null,
       "source": "yahoo",
       "rank": 4,
@@ -504,26 +504,12 @@
       "display_name": "Fabrinet",
       "display_label": "(FN)Fabrinet",
       "bilingual_name": "Fabrinet"
-    },
-    {
-      "etf_id": "US-LYTE",
-      "holding_symbol": "FGXXX",
-      "holding_name": "First American Government Obligs X",
-      "weight": 0.036297,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 5,
-      "holding_name_en": "First American Government Obligs X",
-      "holding_name_zh": null,
-      "display_name": "First American Government Obligs X",
-      "display_label": "(FGXXX)First American Government Obligs X",
-      "bilingual_name": "First American Government Obligs X"
     }
   ],
   "holdings_summary": {
-    "holding_count": 5,
-    "top_10_weight": 0.604804,
-    "top_3_weight": 0.518718
+    "holding_count": 4,
+    "top_10_weight": 0.546673,
+    "top_3_weight": 0.49206
   },
   "research": {
     "tier": "context",

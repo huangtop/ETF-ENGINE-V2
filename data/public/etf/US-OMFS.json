@@ -51,11 +51,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": 3.9103,
+      "value": 3.9099,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": 11.5731,
+      "value": 11.5726,
       "unit": "percent"
     },
     "annualized_volatility": {
@@ -75,11 +75,11 @@
       "unit": "percent"
     },
     "sharpe_ratio": {
-      "value": 0.6024,
+      "value": 0.6023,
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": 11.5731,
+      "value": 11.5726,
       "unit": "percent"
     },
     "tracking_error": {
@@ -90,7 +90,7 @@
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 49.4542,
+    "value": 49.454,
     "currency": "USD"
   },
   "trend": [
@@ -3128,10 +3128,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 8794.0,
-    "average_volume_20d": 8529.7,
-    "average_dollar_volume_20d": 416271.0294,
-    "relative_volume_20d": 1.031,
+    "latest_volume": 8800.0,
+    "average_volume_20d": 8530.0,
+    "average_dollar_volume_20d": 416285.7767,
+    "relative_volume_20d": 1.0317,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -3141,7 +3141,7 @@
       "etf_id": "US-OMFS",
       "holding_symbol": "CTRE",
       "holding_name": "CareTrust REIT Inc",
-      "weight": 0.0163806,
+      "weight": 0.0173894,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -3155,7 +3155,7 @@
       "etf_id": "US-OMFS",
       "holding_symbol": "FCFS",
       "holding_name": "FirstCash Holdings Inc",
-      "weight": 0.0132804,
+      "weight": 0.013108,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
@@ -3169,7 +3169,7 @@
       "etf_id": "US-OMFS",
       "holding_symbol": "EAT",
       "holding_name": "Brinker International Inc",
-      "weight": 0.0120898,
+      "weight": 0.0122372,
       "as_of": null,
       "source": "yahoo",
       "rank": 3,
@@ -3183,7 +3183,7 @@
       "etf_id": "US-OMFS",
       "holding_symbol": "TRNO",
       "holding_name": "Terreno Realty Corp",
-      "weight": 0.0118589,
+      "weight": 0.0121712,
       "as_of": null,
       "source": "yahoo",
       "rank": 4,
@@ -3195,26 +3195,12 @@
     },
     {
       "etf_id": "US-OMFS",
-      "holding_symbol": "SSRM.TO",
-      "holding_name": "SSR Mining Inc",
-      "weight": 0.0113345,
+      "holding_symbol": "MYRG",
+      "holding_name": "MYR Group Inc",
+      "weight": 0.0113228,
       "as_of": null,
       "source": "yahoo",
       "rank": 5,
-      "holding_name_en": "SSR Mining Inc",
-      "holding_name_zh": null,
-      "display_name": "SSR Mining Inc",
-      "display_label": "(SSRM.TO)SSR Mining Inc",
-      "bilingual_name": "SSR Mining Inc"
-    },
-    {
-      "etf_id": "US-OMFS",
-      "holding_symbol": "MYRG",
-      "holding_name": "MYR Group Inc",
-      "weight": 0.0111924,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 6,
       "holding_name_en": "MYR Group Inc",
       "holding_name_zh": null,
       "display_name": "MYR Group Inc",
@@ -3225,10 +3211,10 @@
       "etf_id": "US-OMFS",
       "holding_symbol": "SLAB",
       "holding_name": "Silicon Laboratories Inc",
-      "weight": 0.0109896,
+      "weight": 0.0112623,
       "as_of": null,
       "source": "yahoo",
-      "rank": 7,
+      "rank": 6,
       "holding_name_en": "Silicon Laboratories Inc",
       "holding_name_zh": null,
       "display_name": "Silicon Laboratories Inc",
@@ -3237,9 +3223,23 @@
     },
     {
       "etf_id": "US-OMFS",
+      "holding_symbol": "YOU",
+      "holding_name": "Clear Secure Inc Ordinary Shares Class A",
+      "weight": 0.0109089,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 7,
+      "holding_name_en": "Clear Secure Inc Ordinary Shares Class A",
+      "holding_name_zh": null,
+      "display_name": "Clear Secure Inc Ordinary Shares Class A",
+      "display_label": "(YOU)Clear Secure Inc Ordinary Shares Class A",
+      "bilingual_name": "Clear Secure Inc Ordinary Shares Class A"
+    },
+    {
+      "etf_id": "US-OMFS",
       "holding_symbol": "KRYS",
       "holding_name": "Krystal Biotech Inc",
-      "weight": 0.0100849,
+      "weight": 0.010876,
       "as_of": null,
       "source": "yahoo",
       "rank": 8,
@@ -3251,37 +3251,37 @@
     },
     {
       "etf_id": "US-OMFS",
-      "holding_symbol": "VCTR",
-      "holding_name": "Victory Capital Holdings Inc Class A",
-      "weight": 0.0090616,
+      "holding_symbol": "SSRM.TO",
+      "holding_name": "SSR Mining Inc",
+      "weight": 0.0107297,
       "as_of": null,
       "source": "yahoo",
       "rank": 9,
+      "holding_name_en": "SSR Mining Inc",
+      "holding_name_zh": null,
+      "display_name": "SSR Mining Inc",
+      "display_label": "(SSRM.TO)SSR Mining Inc",
+      "bilingual_name": "SSR Mining Inc"
+    },
+    {
+      "etf_id": "US-OMFS",
+      "holding_symbol": "VCTR",
+      "holding_name": "Victory Capital Holdings Inc Class A",
+      "weight": 0.0101831,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 10,
       "holding_name_en": "Victory Capital Holdings Inc Class A",
       "holding_name_zh": null,
       "display_name": "Victory Capital Holdings Inc Class A",
       "display_label": "(VCTR)Victory Capital Holdings Inc Class A",
       "bilingual_name": "Victory Capital Holdings Inc Class A"
-    },
-    {
-      "etf_id": "US-OMFS",
-      "holding_symbol": "AAMI",
-      "holding_name": "Acadian Asset Management Inc",
-      "weight": 0.0086937,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 10,
-      "holding_name_en": "Acadian Asset Management Inc",
-      "holding_name_zh": null,
-      "display_name": "Acadian Asset Management Inc",
-      "display_label": "(AAMI)Acadian Asset Management Inc",
-      "bilingual_name": "Acadian Asset Management Inc"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.114966,
-    "top_3_weight": 0.041751
+    "top_10_weight": 0.120189,
+    "top_3_weight": 0.042735
   },
   "research": {
     "tier": "context",

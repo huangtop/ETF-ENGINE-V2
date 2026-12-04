@@ -2,18 +2,18 @@
   "schema_version": "1.0",
   "etf_id": "US-AGG",
   "coverage": "top_holdings_only",
-  "transition_count": 4,
+  "transition_count": 5,
   "latest_transition": {
-    "transition_id": "2026-11-05T10:56:30.333843Z-US-AGG-e2b5debf",
+    "transition_id": "2026-12-04T10:50:37.030060Z-US-AGG-bd2f5176",
     "etf_id": "US-AGG",
     "coverage": "top_holdings_only",
-    "previous_snapshot_id": "20261006-c37a689c5872",
-    "current_snapshot_id": "20261105-00d8e9ed5b48",
-    "previous_observed_at": "2026-10-06T10:49:01.036959Z",
-    "current_observed_at": "2026-11-05T10:56:30.333843Z",
+    "previous_snapshot_id": "20261105-00d8e9ed5b48",
+    "current_snapshot_id": "20261204-ddb5294b18eb",
+    "previous_observed_at": "2026-11-05T10:56:30.333843Z",
+    "current_observed_at": "2026-12-04T10:50:37.030060Z",
     "changes": [
       {
-        "event_id": "180bdf7aa250a6022be99414acc98321b4e5ea4e11b46ca26969071dc4be9898",
+        "event_id": "e16983db8bddfc69feafa0b05f72ac87081ee91d596932dd6840bcfc06a66c6e",
         "etf_id": "US-AGG",
         "holding_symbol": "BISXX",
         "holding_name_en": null,
@@ -21,16 +21,16 @@
         "holding_display_name": "BISXX",
         "holding_display_label": "(BISXX)BISXX",
         "holding_bilingual_name": "BISXX",
-        "previous_weight": 0.0292519,
-        "current_weight": 0.0293451,
-        "delta_weight": 9.32e-05,
+        "previous_weight": 0.0293451,
+        "current_weight": 0.0304229,
+        "delta_weight": 0.0010778,
         "change_type": "WEIGHT_INCREASED",
         "previous_source": "yahoo",
         "current_source": "yahoo",
-        "previous_snapshot_id": "20261006-c37a689c5872",
-        "current_snapshot_id": "20261105-00d8e9ed5b48",
-        "previous_observed_at": "2026-10-06T10:49:01.036959Z",
-        "current_observed_at": "2026-11-05T10:56:30.333843Z",
+        "previous_snapshot_id": "20261105-00d8e9ed5b48",
+        "current_snapshot_id": "20261204-ddb5294b18eb",
+        "previous_observed_at": "2026-11-05T10:56:30.333843Z",
+        "current_observed_at": "2026-12-04T10:50:37.030060Z",
         "coverage": "top_holdings_only"
       }
     ]
@@ -160,6 +160,38 @@
           "current_snapshot_id": "20261105-00d8e9ed5b48",
           "previous_observed_at": "2026-10-06T10:49:01.036959Z",
           "current_observed_at": "2026-11-05T10:56:30.333843Z",
+          "coverage": "top_holdings_only"
+        }
+      ]
+    },
+    {
+      "transition_id": "2026-12-04T10:50:37.030060Z-US-AGG-bd2f5176",
+      "etf_id": "US-AGG",
+      "coverage": "top_holdings_only",
+      "previous_snapshot_id": "20261105-00d8e9ed5b48",
+      "current_snapshot_id": "20261204-ddb5294b18eb",
+      "previous_observed_at": "2026-11-05T10:56:30.333843Z",
+      "current_observed_at": "2026-12-04T10:50:37.030060Z",
+      "changes": [
+        {
+          "event_id": "e16983db8bddfc69feafa0b05f72ac87081ee91d596932dd6840bcfc06a66c6e",
+          "etf_id": "US-AGG",
+          "holding_symbol": "BISXX",
+          "holding_name_en": null,
+          "holding_name_zh": null,
+          "holding_display_name": "BISXX",
+          "holding_display_label": "(BISXX)BISXX",
+          "holding_bilingual_name": "BISXX",
+          "previous_weight": 0.0293451,
+          "current_weight": 0.0304229,
+          "delta_weight": 0.0010778,
+          "change_type": "WEIGHT_INCREASED",
+          "previous_source": "yahoo",
+          "current_source": "yahoo",
+          "previous_snapshot_id": "20261105-00d8e9ed5b48",
+          "current_snapshot_id": "20261204-ddb5294b18eb",
+          "previous_observed_at": "2026-11-05T10:56:30.333843Z",
+          "current_observed_at": "2026-12-04T10:50:37.030060Z",
           "coverage": "top_holdings_only"
         }
       ]

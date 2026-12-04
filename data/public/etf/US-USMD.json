@@ -55,11 +55,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": 3.3901,
+      "value": 6.5209,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 32.7341,
+      "value": 32.7782,
       "unit": "percent"
     },
     "beta": {
@@ -67,7 +67,7 @@
       "unit": "ratio"
     },
     "data_years": {
-      "value": 0.8214,
+      "value": 0.8254,
       "unit": "years"
     },
     "max_drawdown": {
@@ -79,18 +79,18 @@
       "unit": "ratio"
     },
     "total_return_since_inception": {
-      "value": 14.4554,
+      "value": 17.505,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 20.2852,
+      "value": 20.4343,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
-    "date": "2026-12-02",
-    "value": 28.9,
+    "date": "2026-12-03",
+    "value": 29.67,
     "currency": "USD"
   },
   "trend": [
@@ -921,20 +921,24 @@
     {
       "date": "2026-12-02",
       "value": 114.46
+    },
+    {
+      "date": "2026-12-03",
+      "value": 117.5
     }
   ],
   "price_history": {
     "first_date": "2026-02-06",
-    "last_date": "2026-12-02",
-    "observations": 207,
+    "last_date": "2026-12-03",
+    "observations": 208,
     "one_year_eligible": false,
     "status": "insufficient_history"
   },
   "liquidity": {
-    "as_of": "2026-12-02",
+    "as_of": "2026-12-03",
     "latest_volume": 100.0,
     "average_volume_20d": 235.0,
-    "average_dollar_volume_20d": 6491.4501,
+    "average_dollar_volume_20d": 6493.7001,
     "relative_volume_20d": 0.4255,
     "currency": "USD",
     "volume_unit": "shares",
@@ -945,7 +949,7 @@
       "etf_id": "US-USMD",
       "holding_symbol": "TSLA",
       "holding_name": "Tesla Inc",
-      "weight": 0.0654235,
+      "weight": 0.0721018,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -959,7 +963,7 @@
       "etf_id": "US-USMD",
       "holding_symbol": "PLTR",
       "holding_name": "Palantir Technologies Inc Ordinary Shares - Class A",
-      "weight": 0.0608685,
+      "weight": 0.0592911,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
@@ -973,7 +977,7 @@
       "etf_id": "US-USMD",
       "holding_symbol": "MSFT",
       "holding_name": "Microsoft Corp",
-      "weight": 0.0557724,
+      "weight": 0.0554465,
       "as_of": null,
       "source": "yahoo",
       "rank": 3,
@@ -985,26 +989,12 @@
     },
     {
       "etf_id": "US-USMD",
-      "holding_symbol": "AMD",
-      "holding_name": "Advanced Micro Devices Inc",
-      "weight": 0.0488865,
+      "holding_symbol": "AMZN",
+      "holding_name": "Amazon.com Inc",
+      "weight": 0.053373,
       "as_of": null,
       "source": "yahoo",
       "rank": 4,
-      "holding_name_en": "Advanced Micro Devices Inc",
-      "holding_name_zh": "超微半導體",
-      "display_name": "超微半導體",
-      "display_label": "(AMD)超微半導體",
-      "bilingual_name": "Advanced Micro Devices Inc（超微半導體）"
-    },
-    {
-      "etf_id": "US-USMD",
-      "holding_symbol": "AMZN",
-      "holding_name": "Amazon.com Inc",
-      "weight": 0.0465522,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 5,
       "holding_name_en": "Amazon.com Inc",
       "holding_name_zh": "亞馬遜",
       "display_name": "亞馬遜",
@@ -1013,26 +1003,12 @@
     },
     {
       "etf_id": "US-USMD",
-      "holding_symbol": "NVDA",
-      "holding_name": "NVIDIA Corp",
-      "weight": 0.043737,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 6,
-      "holding_name_en": "NVIDIA Corp",
-      "holding_name_zh": "輝達",
-      "display_name": "輝達",
-      "display_label": "(NVDA)輝達",
-      "bilingual_name": "NVIDIA Corp（輝達）"
-    },
-    {
-      "etf_id": "US-USMD",
       "holding_symbol": "GOOGL",
       "holding_name": "Alphabet Inc Class A",
-      "weight": 0.0411189,
+      "weight": 0.0461888,
       "as_of": null,
       "source": "yahoo",
-      "rank": 7,
+      "rank": 5,
       "holding_name_en": "Alphabet Inc Class A",
       "holding_name_zh": "Alphabet A類股",
       "display_name": "Alphabet A類股",
@@ -1041,12 +1017,26 @@
     },
     {
       "etf_id": "US-USMD",
-      "holding_symbol": "AVGO",
-      "holding_name": "Broadcom Inc",
-      "weight": 0.0370247,
+      "holding_symbol": "AMD",
+      "holding_name": "Advanced Micro Devices Inc",
+      "weight": 0.0441225,
       "as_of": null,
       "source": "yahoo",
-      "rank": 8,
+      "rank": 6,
+      "holding_name_en": "Advanced Micro Devices Inc",
+      "holding_name_zh": "超微半導體",
+      "display_name": "超微半導體",
+      "display_label": "(AMD)超微半導體",
+      "bilingual_name": "Advanced Micro Devices Inc（超微半導體）"
+    },
+    {
+      "etf_id": "US-USMD",
+      "holding_symbol": "AVGO",
+      "holding_name": "Broadcom Inc",
+      "weight": 0.0392144,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 7,
       "holding_name_en": "Broadcom Inc",
       "holding_name_zh": "博通",
       "display_name": "博通",
@@ -1057,10 +1047,10 @@
       "etf_id": "US-USMD",
       "holding_symbol": "IBM",
       "holding_name": "International Business Machines Corp",
-      "weight": 0.0344366,
+      "weight": 0.0348897,
       "as_of": null,
       "source": "yahoo",
-      "rank": 9,
+      "rank": 8,
       "holding_name_en": "International Business Machines Corp",
       "holding_name_zh": null,
       "display_name": "International Business Machines Corp",
@@ -1069,23 +1059,37 @@
     },
     {
       "etf_id": "US-USMD",
-      "holding_symbol": "TXN",
-      "holding_name": "Texas Instruments Inc",
-      "weight": 0.0331542,
+      "holding_symbol": "NVDA",
+      "holding_name": "NVIDIA Corp",
+      "weight": 0.0347225,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 9,
+      "holding_name_en": "NVIDIA Corp",
+      "holding_name_zh": "輝達",
+      "display_name": "輝達",
+      "display_label": "(NVDA)輝達",
+      "bilingual_name": "NVIDIA Corp（輝達）"
+    },
+    {
+      "etf_id": "US-USMD",
+      "holding_symbol": "PANW",
+      "holding_name": "Palo Alto Networks Inc",
+      "weight": 0.0344807,
       "as_of": null,
       "source": "yahoo",
       "rank": 10,
-      "holding_name_en": "Texas Instruments Inc",
-      "holding_name_zh": "德州儀器",
-      "display_name": "德州儀器",
-      "display_label": "(TXN)德州儀器",
-      "bilingual_name": "Texas Instruments Inc（德州儀器）"
+      "holding_name_en": "Palo Alto Networks Inc",
+      "holding_name_zh": "Palo Alto Networks",
+      "display_name": "Palo Alto Networks",
+      "display_label": "(PANW)Palo Alto Networks",
+      "bilingual_name": "Palo Alto Networks Inc（Palo Alto Networks）"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.466975,
-    "top_3_weight": 0.182064
+    "top_10_weight": 0.473831,
+    "top_3_weight": 0.186839
   },
   "research": {
     "tier": "context",

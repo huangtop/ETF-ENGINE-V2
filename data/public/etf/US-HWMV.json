@@ -55,11 +55,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": -6.0217,
+      "value": -6.075,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 19.0067,
+      "value": 19.0178,
       "unit": "percent"
     },
     "beta": {
@@ -79,18 +79,18 @@
       "unit": "ratio"
     },
     "total_return_since_inception": {
-      "value": -2.8053,
+      "value": -2.8158,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 21.2023,
+      "value": 21.2126,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 24.1626,
+    "value": 24.16,
     "currency": "USD"
   },
   "trend": [
@@ -292,7 +292,7 @@
     },
     {
       "date": "2026-12-03",
-      "value": 97.19
+      "value": 97.18
     }
   ],
   "price_history": {
@@ -304,10 +304,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 1006.0,
-    "average_volume_20d": 2415.3,
-    "average_dollar_volume_20d": 61230.6792,
-    "relative_volume_20d": 0.4165,
+    "latest_volume": 1000.0,
+    "average_volume_20d": 2415.0,
+    "average_dollar_volume_20d": 61223.3004,
+    "relative_volume_20d": 0.4141,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -317,7 +317,7 @@
       "etf_id": "US-HWMV",
       "holding_symbol": "AIG",
       "holding_name": "American International Group Inc",
-      "weight": 0.0431982,
+      "weight": 0.0451376,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -329,40 +329,12 @@
     },
     {
       "etf_id": "US-HWMV",
-      "holding_symbol": "KOS",
-      "holding_name": "Kosmos Energy Ltd",
-      "weight": 0.0430584,
+      "holding_symbol": "FGXXX",
+      "holding_name": "First American Government Obligs X",
+      "weight": 0.0401863,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
-      "holding_name_en": "Kosmos Energy Ltd",
-      "holding_name_zh": null,
-      "display_name": "Kosmos Energy Ltd",
-      "display_label": "(KOS)Kosmos Energy Ltd",
-      "bilingual_name": "Kosmos Energy Ltd"
-    },
-    {
-      "etf_id": "US-HWMV",
-      "holding_symbol": "APA",
-      "holding_name": "APA Corp",
-      "weight": 0.0406213,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 3,
-      "holding_name_en": "APA Corp",
-      "holding_name_zh": null,
-      "display_name": "APA Corp",
-      "display_label": "(APA)APA Corp",
-      "bilingual_name": "APA Corp"
-    },
-    {
-      "etf_id": "US-HWMV",
-      "holding_symbol": "FGXXX",
-      "holding_name": "First American Government Obligs X",
-      "weight": 0.0399426,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 4,
       "holding_name_en": "First American Government Obligs X",
       "holding_name_zh": null,
       "display_name": "First American Government Obligs X",
@@ -371,9 +343,37 @@
     },
     {
       "etf_id": "US-HWMV",
+      "holding_symbol": "FISV",
+      "holding_name": "Fiserv Inc",
+      "weight": 0.0387357,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 3,
+      "holding_name_en": "Fiserv Inc",
+      "holding_name_zh": null,
+      "display_name": "Fiserv Inc",
+      "display_label": "(FISV)Fiserv Inc",
+      "bilingual_name": "Fiserv Inc"
+    },
+    {
+      "etf_id": "US-HWMV",
+      "holding_symbol": "APA",
+      "holding_name": "APA Corp",
+      "weight": 0.0375651,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 4,
+      "holding_name_en": "APA Corp",
+      "holding_name_zh": null,
+      "display_name": "APA Corp",
+      "display_label": "(APA)APA Corp",
+      "bilingual_name": "APA Corp"
+    },
+    {
+      "etf_id": "US-HWMV",
       "holding_symbol": "WDAY",
       "holding_name": "Workday Inc Class A",
-      "weight": 0.037809,
+      "weight": 0.0354511,
       "as_of": null,
       "source": "yahoo",
       "rank": 5,
@@ -387,7 +387,7 @@
       "etf_id": "US-HWMV",
       "holding_symbol": "CRGY",
       "holding_name": "Crescent Energy Co Class A",
-      "weight": 0.0338233,
+      "weight": 0.0272736,
       "as_of": null,
       "source": "yahoo",
       "rank": 6,
@@ -399,37 +399,37 @@
     },
     {
       "etf_id": "US-HWMV",
-      "holding_symbol": "FISV",
-      "holding_name": "Fiserv Inc",
-      "weight": 0.0317405,
+      "holding_symbol": "KOS",
+      "holding_name": "Kosmos Energy Ltd",
+      "weight": 0.0266022,
       "as_of": null,
       "source": "yahoo",
       "rank": 7,
-      "holding_name_en": "Fiserv Inc",
+      "holding_name_en": "Kosmos Energy Ltd",
       "holding_name_zh": null,
-      "display_name": "Fiserv Inc",
-      "display_label": "(FISV)Fiserv Inc",
-      "bilingual_name": "Fiserv Inc"
+      "display_name": "Kosmos Energy Ltd",
+      "display_label": "(KOS)Kosmos Energy Ltd",
+      "bilingual_name": "Kosmos Energy Ltd"
     },
     {
       "etf_id": "US-HWMV",
-      "holding_symbol": "CNC",
-      "holding_name": "Centene Corp",
-      "weight": 0.0260865,
+      "holding_symbol": "SLM",
+      "holding_name": "SLM Corp",
+      "weight": 0.0250365,
       "as_of": null,
       "source": "yahoo",
       "rank": 8,
-      "holding_name_en": "Centene Corp",
+      "holding_name_en": "SLM Corp",
       "holding_name_zh": null,
-      "display_name": "Centene Corp",
-      "display_label": "(CNC)Centene Corp",
-      "bilingual_name": "Centene Corp"
+      "display_name": "SLM Corp",
+      "display_label": "(SLM)SLM Corp",
+      "bilingual_name": "SLM Corp"
     },
     {
       "etf_id": "US-HWMV",
       "holding_symbol": "WPP",
       "holding_name": "WPP PLC ADR",
-      "weight": 0.0247321,
+      "weight": 0.0247725,
       "as_of": null,
       "source": "yahoo",
       "rank": 9,
@@ -443,7 +443,7 @@
       "etf_id": "US-HWMV",
       "holding_symbol": "FLR",
       "holding_name": "Fluor Corp",
-      "weight": 0.0230289,
+      "weight": 0.0243928,
       "as_of": null,
       "source": "yahoo",
       "rank": 10,
@@ -456,8 +456,8 @@
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.344041,
-    "top_3_weight": 0.126878
+    "top_10_weight": 0.325153,
+    "top_3_weight": 0.12406
   },
   "research": {
     "tier": "context",

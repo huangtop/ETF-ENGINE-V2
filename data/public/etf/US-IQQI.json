@@ -57,7 +57,7 @@
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 25.3327,
+    "value": 25.33,
     "currency": "USD"
   },
   "trend": [
@@ -103,7 +103,7 @@
     },
     {
       "date": "2026-12-03",
-      "value": 100.65
+      "value": 100.64
     }
   ],
   "price_history": {
@@ -115,19 +115,34 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 7458.0,
-    "average_volume_20d": 21496.1818,
-    "average_dollar_volume_20d": 519622.2979,
-    "relative_volume_20d": 0.3469,
+    "latest_volume": 7500.0,
+    "average_volume_20d": 21500.0,
+    "average_dollar_volume_20d": 519717.1813,
+    "relative_volume_20d": 0.3488,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 11
   },
-  "top_holdings": [],
+  "top_holdings": [
+    {
+      "etf_id": "US-IQQI",
+      "holding_symbol": "FGXXX",
+      "holding_name": "First American Government Obligs X",
+      "weight": 0.685367,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 1,
+      "holding_name_en": "First American Government Obligs X",
+      "holding_name_zh": null,
+      "display_name": "First American Government Obligs X",
+      "display_label": "(FGXXX)First American Government Obligs X",
+      "bilingual_name": "First American Government Obligs X"
+    }
+  ],
   "holdings_summary": {
-    "holding_count": 0,
-    "top_10_weight": 0,
-    "top_3_weight": 0
+    "holding_count": 1,
+    "top_10_weight": 0.685367,
+    "top_3_weight": 0.685367
   },
   "research": {
     "tier": "context",

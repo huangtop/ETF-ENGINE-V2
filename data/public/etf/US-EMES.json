@@ -51,23 +51,23 @@
   ],
   "metrics": {
     "alpha": {
-      "value": -0.578,
+      "value": 0.2843,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": 11.6585,
+      "value": 12.0959,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 29.2322,
+      "value": 29.2302,
       "unit": "percent"
     },
     "beta": {
-      "value": 1.582,
+      "value": 1.5831,
       "unit": "ratio"
     },
     "data_years": {
-      "value": 1.5476,
+      "value": 1.5516,
       "unit": "years"
     },
     "max_drawdown": {
@@ -75,22 +75,22 @@
       "unit": "percent"
     },
     "sharpe_ratio": {
-      "value": 0.3475,
+      "value": 0.3625,
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": 11.6585,
+      "value": 12.0959,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 19.1475,
+      "value": 19.1364,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
-    "date": "2026-12-02",
-    "value": 24.823,
+    "date": "2026-12-03",
+    "value": 24.85,
     "currency": "USD"
   },
   "trend": [
@@ -1653,21 +1653,25 @@
     {
       "date": "2026-12-02",
       "value": 124.48
+    },
+    {
+      "date": "2026-12-03",
+      "value": 124.61
     }
   ],
   "price_history": {
     "first_date": "2025-05-15",
-    "last_date": "2026-12-02",
-    "observations": 390,
+    "last_date": "2026-12-03",
+    "observations": 391,
     "one_year_eligible": true,
     "status": "complete_1y"
   },
   "liquidity": {
-    "as_of": "2026-12-02",
-    "latest_volume": 600.0,
+    "as_of": "2026-12-03",
+    "latest_volume": 100.0,
     "average_volume_20d": 400.0,
-    "average_dollar_volume_20d": 9538.725,
-    "relative_volume_20d": 1.5,
+    "average_dollar_volume_20d": 9536.525,
+    "relative_volume_20d": 0.25,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -1675,26 +1679,12 @@
   "top_holdings": [
     {
       "etf_id": "US-EMES",
-      "holding_symbol": "005935",
-      "holding_name": "Samsung Electronics Co Ltd Pfd Registered Shs Non-Voting",
-      "weight": 0.1299592,
+      "holding_symbol": "2330.TW",
+      "holding_name": "Taiwan Semiconductor Manufacturing Co Ltd",
+      "weight": 0.1103759,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
-      "holding_name_en": "Samsung Electronics Co Ltd Pfd Registered Shs Non-Voting",
-      "holding_name_zh": null,
-      "display_name": "Samsung Electronics Co Ltd Pfd Registered Shs Non-Voting",
-      "display_label": "(005935)Samsung Electronics Co Ltd Pfd Registered Shs Non-Voting",
-      "bilingual_name": "Samsung Electronics Co Ltd Pfd Registered Shs Non-Voting"
-    },
-    {
-      "etf_id": "US-EMES",
-      "holding_symbol": "2330.TW",
-      "holding_name": "Taiwan Semiconductor Manufacturing Co Ltd",
-      "weight": 0.1160472,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 2,
       "holding_name_en": "Taiwan Semiconductor Manufacturing Co Ltd",
       "holding_name_zh": "台積電",
       "display_name": "台積電",
@@ -1703,68 +1693,40 @@
     },
     {
       "etf_id": "US-EMES",
-      "holding_symbol": "000660.KQ",
-      "holding_name": "SK hynix Inc",
-      "weight": 0.0581727,
+      "holding_symbol": "005935",
+      "holding_name": "Samsung Electronics Co Ltd Pfd Registered Shs Non-Voting",
+      "weight": 0.0756851,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 2,
+      "holding_name_en": "Samsung Electronics Co Ltd Pfd Registered Shs Non-Voting",
+      "holding_name_zh": null,
+      "display_name": "Samsung Electronics Co Ltd Pfd Registered Shs Non-Voting",
+      "display_label": "(005935)Samsung Electronics Co Ltd Pfd Registered Shs Non-Voting",
+      "bilingual_name": "Samsung Electronics Co Ltd Pfd Registered Shs Non-Voting"
+    },
+    {
+      "etf_id": "US-EMES",
+      "holding_symbol": "IBN",
+      "holding_name": "ICICI Bank Ltd ADR",
+      "weight": 0.0366581,
       "as_of": null,
       "source": "yahoo",
       "rank": 3,
-      "holding_name_en": "SK hynix Inc",
+      "holding_name_en": "ICICI Bank Ltd ADR",
       "holding_name_zh": null,
-      "display_name": "SK hynix Inc",
-      "display_label": "(000660.KQ)SK hynix Inc",
-      "bilingual_name": "SK hynix Inc"
-    },
-    {
-      "etf_id": "US-EMES",
-      "holding_symbol": "0700.HK",
-      "holding_name": "Tencent Holdings Ltd",
-      "weight": 0.0371931,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 4,
-      "holding_name_en": "Tencent Holdings Ltd",
-      "holding_name_zh": null,
-      "display_name": "Tencent Holdings Ltd",
-      "display_label": "(0700.HK)Tencent Holdings Ltd",
-      "bilingual_name": "Tencent Holdings Ltd"
-    },
-    {
-      "etf_id": "US-EMES",
-      "holding_symbol": "2454.TW",
-      "holding_name": "MediaTek Inc",
-      "weight": 0.0338291,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 5,
-      "holding_name_en": "MediaTek Inc",
-      "holding_name_zh": "聯發科",
-      "display_name": "聯發科",
-      "display_label": "(2454.TW)聯發科",
-      "bilingual_name": "MediaTek Inc（聯發科）"
-    },
-    {
-      "etf_id": "US-EMES",
-      "holding_symbol": "9988.HK",
-      "holding_name": "Alibaba Group Holding Ltd Ordinary Shares",
-      "weight": 0.027997,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 6,
-      "holding_name_en": "Alibaba Group Holding Ltd Ordinary Shares",
-      "holding_name_zh": null,
-      "display_name": "Alibaba Group Holding Ltd Ordinary Shares",
-      "display_label": "(9988.HK)Alibaba Group Holding Ltd Ordinary Shares",
-      "bilingual_name": "Alibaba Group Holding Ltd Ordinary Shares"
+      "display_name": "ICICI Bank Ltd ADR",
+      "display_label": "(IBN)ICICI Bank Ltd ADR",
+      "bilingual_name": "ICICI Bank Ltd ADR"
     },
     {
       "etf_id": "US-EMES",
       "holding_symbol": "HDB",
       "holding_name": "HDFC Bank Ltd ADR",
-      "weight": 0.0270395,
+      "weight": 0.0363752,
       "as_of": null,
       "source": "yahoo",
-      "rank": 7,
+      "rank": 4,
       "holding_name_en": "HDFC Bank Ltd ADR",
       "holding_name_zh": null,
       "display_name": "HDFC Bank Ltd ADR",
@@ -1773,26 +1735,12 @@
     },
     {
       "etf_id": "US-EMES",
-      "holding_symbol": "0388.HK",
-      "holding_name": "Hong Kong Exchanges and Clearing Ltd",
-      "weight": 0.0263869,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 8,
-      "holding_name_en": "Hong Kong Exchanges and Clearing Ltd",
-      "holding_name_zh": null,
-      "display_name": "Hong Kong Exchanges and Clearing Ltd",
-      "display_label": "(0388.HK)Hong Kong Exchanges and Clearing Ltd",
-      "bilingual_name": "Hong Kong Exchanges and Clearing Ltd"
-    },
-    {
-      "etf_id": "US-EMES",
       "holding_symbol": "NU",
       "holding_name": "Nu Holdings Ltd Ordinary Shares Class A",
-      "weight": 0.025919,
+      "weight": 0.0301424,
       "as_of": null,
       "source": "yahoo",
-      "rank": 9,
+      "rank": 5,
       "holding_name_en": "Nu Holdings Ltd Ordinary Shares Class A",
       "holding_name_zh": null,
       "display_name": "Nu Holdings Ltd Ordinary Shares Class A",
@@ -1801,23 +1749,65 @@
     },
     {
       "etf_id": "US-EMES",
-      "holding_symbol": "IBN",
-      "holding_name": "ICICI Bank Ltd ADR",
-      "weight": 0.0229864,
+      "holding_symbol": "PHOENIXLTD.BO",
+      "holding_name": "Phoenix Mills Ltd",
+      "weight": 0.0301106,
       "as_of": null,
       "source": "yahoo",
-      "rank": 10,
-      "holding_name_en": "ICICI Bank Ltd ADR",
+      "rank": 6,
+      "holding_name_en": "Phoenix Mills Ltd",
       "holding_name_zh": null,
-      "display_name": "ICICI Bank Ltd ADR",
-      "display_label": "(IBN)ICICI Bank Ltd ADR",
-      "bilingual_name": "ICICI Bank Ltd ADR"
+      "display_name": "Phoenix Mills Ltd",
+      "display_label": "(PHOENIXLTD.BO)Phoenix Mills Ltd",
+      "bilingual_name": "Phoenix Mills Ltd"
+    },
+    {
+      "etf_id": "US-EMES",
+      "holding_symbol": "EMBJ",
+      "holding_name": "Embraer SA ADR",
+      "weight": 0.0299764,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 7,
+      "holding_name_en": "Embraer SA ADR",
+      "holding_name_zh": null,
+      "display_name": "Embraer SA ADR",
+      "display_label": "(EMBJ)Embraer SA ADR",
+      "bilingual_name": "Embraer SA ADR"
+    },
+    {
+      "etf_id": "US-EMES",
+      "holding_symbol": "CPI.JO",
+      "holding_name": "Capitec Ltd",
+      "weight": 0.0287773,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 8,
+      "holding_name_en": "Capitec Ltd",
+      "holding_name_zh": null,
+      "display_name": "Capitec Ltd",
+      "display_label": "(CPI.JO)Capitec Ltd",
+      "bilingual_name": "Capitec Ltd"
+    },
+    {
+      "etf_id": "US-EMES",
+      "holding_symbol": "0700.HK",
+      "holding_name": "Tencent Holdings Ltd",
+      "weight": 0.0278145,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 9,
+      "holding_name_en": "Tencent Holdings Ltd",
+      "holding_name_zh": null,
+      "display_name": "Tencent Holdings Ltd",
+      "display_label": "(0700.HK)Tencent Holdings Ltd",
+      "bilingual_name": "Tencent Holdings Ltd"
     }
   ],
   "holdings_summary": {
-    "holding_count": 10,
-    "top_10_weight": 0.50553,
-    "top_3_weight": 0.304179
+    "holding_count": 9,
+    "top_10_weight": 0.405915,
+    "top_3_weight": 0.222719
   },
   "research": {
     "tier": "context",

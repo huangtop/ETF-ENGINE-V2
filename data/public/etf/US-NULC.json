@@ -55,11 +55,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": 1.8773,
+      "value": 1.8775,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": 11.3617,
+      "value": 11.3619,
       "unit": "percent"
     },
     "annualized_volatility": {
@@ -83,18 +83,18 @@
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": 11.3617,
+      "value": 11.3619,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 4.3579,
+      "value": 4.358,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 53.1719,
+    "value": 53.172,
     "currency": "USD"
   },
   "trend": [
@@ -3132,10 +3132,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 2533.0,
-    "average_volume_20d": 21306.65,
-    "average_dollar_volume_20d": 1115462.8319,
-    "relative_volume_20d": 0.1189,
+    "latest_volume": 2500.0,
+    "average_volume_20d": 21305.0,
+    "average_dollar_volume_20d": 1115375.1107,
+    "relative_volume_20d": 0.1173,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -3145,7 +3145,7 @@
       "etf_id": "US-NULC",
       "holding_symbol": "NVDA",
       "holding_name": "NVIDIA Corp",
-      "weight": 0.0839106,
+      "weight": 0.0654255,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -3159,7 +3159,7 @@
       "etf_id": "US-NULC",
       "holding_symbol": "MSFT",
       "holding_name": "Microsoft Corp",
-      "weight": 0.0559105,
+      "weight": 0.0545914,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
@@ -3173,7 +3173,7 @@
       "etf_id": "US-NULC",
       "holding_symbol": "META",
       "holding_name": "Meta Platforms Inc Class A",
-      "weight": 0.0349678,
+      "weight": 0.0376699,
       "as_of": null,
       "source": "yahoo",
       "rank": 3,
@@ -3187,7 +3187,7 @@
       "etf_id": "US-NULC",
       "holding_symbol": "AVGO",
       "holding_name": "Broadcom Inc",
-      "weight": 0.031917,
+      "weight": 0.0332137,
       "as_of": null,
       "source": "yahoo",
       "rank": 4,
@@ -3199,26 +3199,12 @@
     },
     {
       "etf_id": "US-NULC",
-      "holding_symbol": "AMD",
-      "holding_name": "Advanced Micro Devices Inc",
-      "weight": 0.0263403,
+      "holding_symbol": "V",
+      "holding_name": "Visa Inc Class A",
+      "weight": 0.0236328,
       "as_of": null,
       "source": "yahoo",
       "rank": 5,
-      "holding_name_en": "Advanced Micro Devices Inc",
-      "holding_name_zh": "超微半導體",
-      "display_name": "超微半導體",
-      "display_label": "(AMD)超微半導體",
-      "bilingual_name": "Advanced Micro Devices Inc（超微半導體）"
-    },
-    {
-      "etf_id": "US-NULC",
-      "holding_symbol": "V",
-      "holding_name": "Visa Inc Class A",
-      "weight": 0.0217579,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 6,
       "holding_name_en": "Visa Inc Class A",
       "holding_name_zh": null,
       "display_name": "Visa Inc Class A",
@@ -3227,9 +3213,23 @@
     },
     {
       "etf_id": "US-NULC",
+      "holding_symbol": "AMD",
+      "holding_name": "Advanced Micro Devices Inc",
+      "weight": 0.0233429,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 6,
+      "holding_name_en": "Advanced Micro Devices Inc",
+      "holding_name_zh": "超微半導體",
+      "display_name": "超微半導體",
+      "display_label": "(AMD)超微半導體",
+      "bilingual_name": "Advanced Micro Devices Inc（超微半導體）"
+    },
+    {
+      "etf_id": "US-NULC",
       "holding_symbol": "MA",
       "holding_name": "Mastercard Inc Class A",
-      "weight": 0.0202572,
+      "weight": 0.0220447,
       "as_of": null,
       "source": "yahoo",
       "rank": 7,
@@ -3243,7 +3243,7 @@
       "etf_id": "US-NULC",
       "holding_symbol": "KO",
       "holding_name": "Coca-Cola Co",
-      "weight": 0.0188066,
+      "weight": 0.0200403,
       "as_of": null,
       "source": "yahoo",
       "rank": 8,
@@ -3257,7 +3257,7 @@
       "etf_id": "US-NULC",
       "holding_symbol": "PG",
       "holding_name": "Procter & Gamble Co",
-      "weight": 0.0172963,
+      "weight": 0.019382,
       "as_of": null,
       "source": "yahoo",
       "rank": 9,
@@ -3269,23 +3269,23 @@
     },
     {
       "etf_id": "US-NULC",
-      "holding_symbol": "ADI",
-      "holding_name": "Analog Devices Inc",
-      "weight": 0.0172942,
+      "holding_symbol": "PANW",
+      "holding_name": "Palo Alto Networks Inc",
+      "weight": 0.0184937,
       "as_of": null,
       "source": "yahoo",
       "rank": 10,
-      "holding_name_en": "Analog Devices Inc",
-      "holding_name_zh": null,
-      "display_name": "Analog Devices Inc",
-      "display_label": "(ADI)Analog Devices Inc",
-      "bilingual_name": "Analog Devices Inc"
+      "holding_name_en": "Palo Alto Networks Inc",
+      "holding_name_zh": "Palo Alto Networks",
+      "display_name": "Palo Alto Networks",
+      "display_label": "(PANW)Palo Alto Networks",
+      "bilingual_name": "Palo Alto Networks Inc（Palo Alto Networks）"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.328458,
-    "top_3_weight": 0.174789
+    "top_10_weight": 0.317837,
+    "top_3_weight": 0.157687
   },
   "research": {
     "tier": "context",

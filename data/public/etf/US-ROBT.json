@@ -71,11 +71,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": -10.1783,
+      "value": -10.1779,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": 1.5188,
+      "value": 1.5192,
       "unit": "percent"
     },
     "annualized_volatility": {
@@ -99,18 +99,18 @@
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": 1.5188,
+      "value": 1.5192,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 16.2126,
+      "value": 16.2127,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 53.3808,
+    "value": 53.381,
     "currency": "USD"
   },
   "trend": [
@@ -3148,10 +3148,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 39482.0,
-    "average_volume_20d": 61074.1,
-    "average_dollar_volume_20d": 3152131.5423,
-    "relative_volume_20d": 0.6465,
+    "latest_volume": 39700.0,
+    "average_volume_20d": 61085.0,
+    "average_dollar_volume_20d": 3152713.7943,
+    "relative_volume_20d": 0.6499,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -3159,26 +3159,40 @@
   "top_holdings": [
     {
       "etf_id": "US-ROBT",
-      "holding_symbol": "ILMN",
-      "holding_name": "Illumina Inc",
-      "weight": 0.021504,
+      "holding_symbol": "277810.KQ",
+      "holding_name": "Rainbow Robotics Ordinary Shares",
+      "weight": 0.0227949,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
-      "holding_name_en": "Illumina Inc",
+      "holding_name_en": "Rainbow Robotics Ordinary Shares",
       "holding_name_zh": null,
-      "display_name": "Illumina Inc",
-      "display_label": "(ILMN)Illumina Inc",
-      "bilingual_name": "Illumina Inc"
+      "display_name": "Rainbow Robotics Ordinary Shares",
+      "display_label": "(277810.KQ)Rainbow Robotics Ordinary Shares",
+      "bilingual_name": "Rainbow Robotics Ordinary Shares"
+    },
+    {
+      "etf_id": "US-ROBT",
+      "holding_symbol": "APPN",
+      "holding_name": "Appian Corp Class A",
+      "weight": 0.022682,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 2,
+      "holding_name_en": "Appian Corp Class A",
+      "holding_name_zh": null,
+      "display_name": "Appian Corp Class A",
+      "display_label": "(APPN)Appian Corp Class A",
+      "bilingual_name": "Appian Corp Class A"
     },
     {
       "etf_id": "US-ROBT",
       "holding_symbol": "OCDO.L",
       "holding_name": "Ocado Group PLC",
-      "weight": 0.0210082,
+      "weight": 0.0214108,
       "as_of": null,
       "source": "yahoo",
-      "rank": 2,
+      "rank": 3,
       "holding_name_en": "Ocado Group PLC",
       "holding_name_zh": null,
       "display_name": "Ocado Group PLC",
@@ -3187,37 +3201,23 @@
     },
     {
       "etf_id": "US-ROBT",
-      "holding_symbol": "RXRX",
-      "holding_name": "Recursion Pharmaceuticals Inc Class A",
-      "weight": 0.0197511,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 3,
-      "holding_name_en": "Recursion Pharmaceuticals Inc Class A",
-      "holding_name_zh": null,
-      "display_name": "Recursion Pharmaceuticals Inc Class A",
-      "display_label": "(RXRX)Recursion Pharmaceuticals Inc Class A",
-      "bilingual_name": "Recursion Pharmaceuticals Inc Class A"
-    },
-    {
-      "etf_id": "US-ROBT",
-      "holding_symbol": "TEM",
-      "holding_name": "Tempus AI Inc Class A common stock",
-      "weight": 0.0195533,
+      "holding_symbol": "S",
+      "holding_name": "SentinelOne Inc Class A",
+      "weight": 0.0207765,
       "as_of": null,
       "source": "yahoo",
       "rank": 4,
-      "holding_name_en": "Tempus AI Inc Class A common stock",
+      "holding_name_en": "SentinelOne Inc Class A",
       "holding_name_zh": null,
-      "display_name": "Tempus AI Inc Class A common stock",
-      "display_label": "(TEM)Tempus AI Inc Class A common stock",
-      "bilingual_name": "Tempus AI Inc Class A common stock"
+      "display_name": "SentinelOne Inc Class A",
+      "display_label": "(S)SentinelOne Inc Class A",
+      "bilingual_name": "SentinelOne Inc Class A"
     },
     {
       "etf_id": "US-ROBT",
       "holding_symbol": "ISRG",
       "holding_name": "Intuitive Surgical Inc",
-      "weight": 0.0188604,
+      "weight": 0.0201813,
       "as_of": null,
       "source": "yahoo",
       "rank": 5,
@@ -3229,79 +3229,79 @@
     },
     {
       "etf_id": "US-ROBT",
-      "holding_symbol": "APPN",
-      "holding_name": "Appian Corp Class A",
-      "weight": 0.0186113,
+      "holding_symbol": "META",
+      "holding_name": "Meta Platforms Inc Class A",
+      "weight": 0.0196308,
       "as_of": null,
       "source": "yahoo",
       "rank": 6,
-      "holding_name_en": "Appian Corp Class A",
-      "holding_name_zh": null,
-      "display_name": "Appian Corp Class A",
-      "display_label": "(APPN)Appian Corp Class A",
-      "bilingual_name": "Appian Corp Class A"
+      "holding_name_en": "Meta Platforms Inc Class A",
+      "holding_name_zh": "Meta Platforms",
+      "display_name": "Meta Platforms",
+      "display_label": "(META)Meta Platforms",
+      "bilingual_name": "Meta Platforms Inc Class A（Meta Platforms）"
     },
     {
       "etf_id": "US-ROBT",
-      "holding_symbol": "S",
-      "holding_name": "SentinelOne Inc Class A",
-      "weight": 0.0184253,
+      "holding_symbol": "NET",
+      "holding_name": "Cloudflare Inc",
+      "weight": 0.0192836,
       "as_of": null,
       "source": "yahoo",
       "rank": 7,
-      "holding_name_en": "SentinelOne Inc Class A",
+      "holding_name_en": "Cloudflare Inc",
       "holding_name_zh": null,
-      "display_name": "SentinelOne Inc Class A",
-      "display_label": "(S)SentinelOne Inc Class A",
-      "bilingual_name": "SentinelOne Inc Class A"
+      "display_name": "Cloudflare Inc",
+      "display_label": "(NET)Cloudflare Inc",
+      "bilingual_name": "Cloudflare Inc"
     },
     {
       "etf_id": "US-ROBT",
-      "holding_symbol": "AI",
-      "holding_name": "C3.ai Inc Ordinary Shares - Class A",
-      "weight": 0.0178143,
+      "holding_symbol": "PANW",
+      "holding_name": "Palo Alto Networks Inc",
+      "weight": 0.0187473,
       "as_of": null,
       "source": "yahoo",
       "rank": 8,
-      "holding_name_en": "C3.ai Inc Ordinary Shares - Class A",
-      "holding_name_zh": null,
-      "display_name": "C3.ai Inc Ordinary Shares - Class A",
-      "display_label": "(AI)C3.ai Inc Ordinary Shares - Class A",
-      "bilingual_name": "C3.ai Inc Ordinary Shares - Class A"
+      "holding_name_en": "Palo Alto Networks Inc",
+      "holding_name_zh": "Palo Alto Networks",
+      "display_name": "Palo Alto Networks",
+      "display_label": "(PANW)Palo Alto Networks",
+      "bilingual_name": "Palo Alto Networks Inc（Palo Alto Networks）"
     },
     {
       "etf_id": "US-ROBT",
-      "holding_symbol": "DT",
-      "holding_name": "Dynatrace Inc Ordinary Shares",
-      "weight": 0.017692,
+      "holding_symbol": "IBM",
+      "holding_name": "International Business Machines Corp",
+      "weight": 0.0185972,
       "as_of": null,
       "source": "yahoo",
       "rank": 9,
-      "holding_name_en": "Dynatrace Inc Ordinary Shares",
+      "holding_name_en": "International Business Machines Corp",
       "holding_name_zh": null,
-      "display_name": "Dynatrace Inc Ordinary Shares",
-      "display_label": "(DT)Dynatrace Inc Ordinary Shares",
-      "bilingual_name": "Dynatrace Inc Ordinary Shares"
+      "display_name": "International Business Machines Corp",
+      "display_label": "(IBM)International Business Machines Corp",
+      "bilingual_name": "International Business Machines Corp"
     },
     {
       "etf_id": "US-ROBT",
-      "holding_symbol": "SNPS",
-      "holding_name": "Synopsys Inc",
-      "weight": 0.0176609,
+      "holding_symbol": "HEXA-B.ST",
+      "holding_name": "Hexagon AB Class B",
+      "weight": 0.0179166,
       "as_of": null,
       "source": "yahoo",
       "rank": 10,
-      "holding_name_en": "Synopsys Inc",
+      "holding_name_en": "Hexagon AB Class B",
       "holding_name_zh": null,
-      "display_name": "Synopsys Inc",
-      "display_label": "(SNPS)Synopsys Inc",
-      "bilingual_name": "Synopsys Inc"
+      "display_name": "Hexagon AB Class B",
+      "display_label": "(HEXA-B.ST)Hexagon AB Class B",
+      "bilingual_name": "Hexagon AB Class B"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.190881,
-    "top_3_weight": 0.062263
+    "top_10_weight": 0.202021,
+    "top_3_weight": 0.066888
   },
   "research": {
     "tier": "context",

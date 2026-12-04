@@ -51,7 +51,7 @@
   ],
   "metrics": {
     "alpha": {
-      "value": 0.3709,
+      "value": 0.3305,
       "unit": "percent"
     },
     "annualized_return": {
@@ -59,11 +59,11 @@
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 30.1722,
+      "value": 30.2438,
       "unit": "percent"
     },
     "beta": {
-      "value": 1.6388,
+      "value": 1.6452,
       "unit": "ratio"
     },
     "data_years": {
@@ -75,7 +75,7 @@
       "unit": "percent"
     },
     "sharpe_ratio": {
-      "value": 0.3643,
+      "value": 0.3634,
       "unit": "ratio"
     },
     "total_return_1y": {
@@ -83,7 +83,7 @@
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 19.9262,
+      "value": 19.9628,
       "unit": "percent"
     }
   },
@@ -3060,7 +3060,7 @@
     },
     {
       "date": "2026-11-12",
-      "value": 170.83
+      "value": 167.37
     },
     {
       "date": "2026-11-13",
@@ -3072,7 +3072,7 @@
     },
     {
       "date": "2026-11-17",
-      "value": 162.06
+      "value": 158.78
     },
     {
       "date": "2026-11-18",
@@ -3128,10 +3128,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 1991.0,
-    "average_volume_20d": 11004.55,
-    "average_dollar_volume_20d": 512884.7183,
-    "relative_volume_20d": 0.1809,
+    "latest_volume": 2000.0,
+    "average_volume_20d": 11005.0,
+    "average_dollar_volume_20d": 512656.3602,
+    "relative_volume_20d": 0.1817,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -3141,7 +3141,7 @@
       "etf_id": "US-EEMX",
       "holding_symbol": "2330.TW",
       "holding_name": "Taiwan Semiconductor Manufacturing Co Ltd",
-      "weight": 0.1655215,
+      "weight": 0.16177121,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -3155,7 +3155,7 @@
       "etf_id": "US-EEMX",
       "holding_symbol": "005930.KQ",
       "holding_name": "Samsung Electronics Co Ltd",
-      "weight": 0.0728746,
+      "weight": 0.0642195,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
@@ -3169,7 +3169,7 @@
       "etf_id": "US-EEMX",
       "holding_symbol": "000660.KQ",
       "holding_name": "SK hynix Inc",
-      "weight": 0.0542383,
+      "weight": 0.0489385,
       "as_of": null,
       "source": "yahoo",
       "rank": 3,
@@ -3183,7 +3183,7 @@
       "etf_id": "US-EEMX",
       "holding_symbol": "0700.HK",
       "holding_name": "Tencent Holdings Ltd",
-      "weight": 0.0278768,
+      "weight": 0.0268619,
       "as_of": null,
       "source": "yahoo",
       "rank": 4,
@@ -3197,7 +3197,7 @@
       "etf_id": "US-EEMX",
       "holding_symbol": "9988.HK",
       "holding_name": "Alibaba Group Holding Ltd Ordinary Shares",
-      "weight": 0.0180069,
+      "weight": 0.016993,
       "as_of": null,
       "source": "yahoo",
       "rank": 5,
@@ -3211,7 +3211,7 @@
       "etf_id": "US-EEMX",
       "holding_symbol": "2454.TW",
       "holding_name": "MediaTek Inc",
-      "weight": 0.0162193,
+      "weight": 0.0168142,
       "as_of": null,
       "source": "yahoo",
       "rank": 6,
@@ -3225,7 +3225,7 @@
       "etf_id": "US-EEMX",
       "holding_symbol": "00939",
       "holding_name": "China Construction Bank Corp Class H",
-      "weight": 0.0101852,
+      "weight": 0.0103891,
       "as_of": null,
       "source": "yahoo",
       "rank": 7,
@@ -3237,51 +3237,51 @@
     },
     {
       "etf_id": "US-EEMX",
-      "holding_symbol": "005935",
-      "holding_name": "Samsung Electronics Co Ltd Pfd Registered Shs Non-Voting",
-      "weight": 0.0097262,
+      "holding_symbol": "HDFCBANK.NS",
+      "holding_name": "HDFC Bank Ltd",
+      "weight": 0.0102979,
       "as_of": null,
       "source": "yahoo",
       "rank": 8,
-      "holding_name_en": "Samsung Electronics Co Ltd Pfd Registered Shs Non-Voting",
-      "holding_name_zh": null,
-      "display_name": "Samsung Electronics Co Ltd Pfd Registered Shs Non-Voting",
-      "display_label": "(005935)Samsung Electronics Co Ltd Pfd Registered Shs Non-Voting",
-      "bilingual_name": "Samsung Electronics Co Ltd Pfd Registered Shs Non-Voting"
-    },
-    {
-      "etf_id": "US-EEMX",
-      "holding_symbol": "2317.TW",
-      "holding_name": "Hon Hai Precision Industry Co Ltd",
-      "weight": 0.0085779,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 9,
-      "holding_name_en": "Hon Hai Precision Industry Co Ltd",
-      "holding_name_zh": "鴻海",
-      "display_name": "鴻海",
-      "display_label": "(2317.TW)鴻海",
-      "bilingual_name": "Hon Hai Precision Industry Co Ltd（鴻海）"
-    },
-    {
-      "etf_id": "US-EEMX",
-      "holding_symbol": "HDFCBANK.NS",
-      "holding_name": "HDFC Bank Ltd",
-      "weight": 0.0077255,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 10,
       "holding_name_en": "HDFC Bank Ltd",
       "holding_name_zh": null,
       "display_name": "HDFC Bank Ltd",
       "display_label": "(HDFCBANK.NS)HDFC Bank Ltd",
       "bilingual_name": "HDFC Bank Ltd"
+    },
+    {
+      "etf_id": "US-EEMX",
+      "holding_symbol": "ICICIBANK.NS",
+      "holding_name": "ICICI Bank Ltd",
+      "weight": 0.0092454,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 9,
+      "holding_name_en": "ICICI Bank Ltd",
+      "holding_name_zh": null,
+      "display_name": "ICICI Bank Ltd",
+      "display_label": "(ICICIBANK.NS)ICICI Bank Ltd",
+      "bilingual_name": "ICICI Bank Ltd"
+    },
+    {
+      "etf_id": "US-EEMX",
+      "holding_symbol": "005935",
+      "holding_name": "Samsung Electronics Co Ltd Pfd Registered Shs Non-Voting",
+      "weight": 0.0090082,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 10,
+      "holding_name_en": "Samsung Electronics Co Ltd Pfd Registered Shs Non-Voting",
+      "holding_name_zh": null,
+      "display_name": "Samsung Electronics Co Ltd Pfd Registered Shs Non-Voting",
+      "display_label": "(005935)Samsung Electronics Co Ltd Pfd Registered Shs Non-Voting",
+      "bilingual_name": "Samsung Electronics Co Ltd Pfd Registered Shs Non-Voting"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.390952,
-    "top_3_weight": 0.292634
+    "top_10_weight": 0.374539,
+    "top_3_weight": 0.274929
   },
   "research": {
     "tier": "context",

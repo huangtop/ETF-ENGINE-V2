@@ -55,11 +55,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": -31.8919,
+      "value": -31.9139,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 35.7229,
+      "value": 35.7219,
       "unit": "percent"
     },
     "beta": {
@@ -79,18 +79,18 @@
       "unit": "ratio"
     },
     "total_return_since_inception": {
-      "value": -8.3778,
+      "value": -8.3908,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 26.6917,
+      "value": 26.6904,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 23.9134,
+    "value": 23.91,
     "currency": "USD"
   },
   "trend": [
@@ -760,7 +760,7 @@
     },
     {
       "date": "2026-12-03",
-      "value": 91.62
+      "value": 91.61
     }
   ],
   "price_history": {
@@ -772,10 +772,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 7326.0,
-    "average_volume_20d": 14646.3,
-    "average_dollar_volume_20d": 330574.2285,
-    "relative_volume_20d": 0.5002,
+    "latest_volume": 7300.0,
+    "average_volume_20d": 14645.0,
+    "average_dollar_volume_20d": 330541.8998,
+    "relative_volume_20d": 0.4985,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -785,7 +785,7 @@
       "etf_id": "US-IVEP",
       "holding_symbol": "NEE",
       "holding_name": "NextEra Energy Inc",
-      "weight": 0.0490263,
+      "weight": 0.0443259,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -799,7 +799,7 @@
       "etf_id": "US-IVEP",
       "holding_symbol": "SO",
       "holding_name": "Southern Co",
-      "weight": 0.0475859,
+      "weight": 0.0431344,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
@@ -811,82 +811,26 @@
     },
     {
       "etf_id": "US-IVEP",
-      "holding_symbol": "WMB",
-      "holding_name": "Williams Companies Inc",
-      "weight": 0.0435183,
+      "holding_symbol": "SMERY",
+      "holding_name": "Siemens Energy AG ADR - Sponsored",
+      "weight": 0.0412255,
       "as_of": null,
       "source": "yahoo",
       "rank": 3,
-      "holding_name_en": "Williams Companies Inc",
+      "holding_name_en": "Siemens Energy AG ADR - Sponsored",
       "holding_name_zh": null,
-      "display_name": "Williams Companies Inc",
-      "display_label": "(WMB)Williams Companies Inc",
-      "bilingual_name": "Williams Companies Inc"
-    },
-    {
-      "etf_id": "US-IVEP",
-      "holding_symbol": "EQIX",
-      "holding_name": "Equinix Inc",
-      "weight": 0.0434253,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 4,
-      "holding_name_en": "Equinix Inc",
-      "holding_name_zh": "Equinix",
-      "display_name": "Equinix",
-      "display_label": "(EQIX)Equinix",
-      "bilingual_name": "Equinix Inc（Equinix）"
-    },
-    {
-      "etf_id": "US-IVEP",
-      "holding_symbol": "VRT",
-      "holding_name": "Vertiv Holdings Co Class A",
-      "weight": 0.0412298,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 5,
-      "holding_name_en": "Vertiv Holdings Co Class A",
-      "holding_name_zh": null,
-      "display_name": "Vertiv Holdings Co Class A",
-      "display_label": "(VRT)Vertiv Holdings Co Class A",
-      "bilingual_name": "Vertiv Holdings Co Class A"
-    },
-    {
-      "etf_id": "US-IVEP",
-      "holding_symbol": "JCI",
-      "holding_name": "Johnson Controls International PLC Registered Shares",
-      "weight": 0.0409994,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 6,
-      "holding_name_en": "Johnson Controls International PLC Registered Shares",
-      "holding_name_zh": null,
-      "display_name": "Johnson Controls International PLC Registered Shares",
-      "display_label": "(JCI)Johnson Controls International PLC Registered Shares",
-      "bilingual_name": "Johnson Controls International PLC Registered Shares"
-    },
-    {
-      "etf_id": "US-IVEP",
-      "holding_symbol": "KMI",
-      "holding_name": "Kinder Morgan Inc Class P",
-      "weight": 0.040743,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 7,
-      "holding_name_en": "Kinder Morgan Inc Class P",
-      "holding_name_zh": null,
-      "display_name": "Kinder Morgan Inc Class P",
-      "display_label": "(KMI)Kinder Morgan Inc Class P",
-      "bilingual_name": "Kinder Morgan Inc Class P"
+      "display_name": "Siemens Energy AG ADR - Sponsored",
+      "display_label": "(SMERY)Siemens Energy AG ADR - Sponsored",
+      "bilingual_name": "Siemens Energy AG ADR - Sponsored"
     },
     {
       "etf_id": "US-IVEP",
       "holding_symbol": "SBGSY",
       "holding_name": "Schneider Electric SE ADR",
-      "weight": 0.0401795,
+      "weight": 0.0408063,
       "as_of": null,
       "source": "yahoo",
-      "rank": 8,
+      "rank": 4,
       "holding_name_en": "Schneider Electric SE ADR",
       "holding_name_zh": null,
       "display_name": "Schneider Electric SE ADR",
@@ -895,37 +839,93 @@
     },
     {
       "etf_id": "US-IVEP",
-      "holding_symbol": "DLR",
-      "holding_name": "Digital Realty Trust Inc",
-      "weight": 0.0398866,
+      "holding_symbol": "EQIX",
+      "holding_name": "Equinix Inc",
+      "weight": 0.0407973,
       "as_of": null,
       "source": "yahoo",
-      "rank": 9,
-      "holding_name_en": "Digital Realty Trust Inc",
-      "holding_name_zh": "Digital Realty",
-      "display_name": "Digital Realty",
-      "display_label": "(DLR)Digital Realty",
-      "bilingual_name": "Digital Realty Trust Inc（Digital Realty）"
+      "rank": 5,
+      "holding_name_en": "Equinix Inc",
+      "holding_name_zh": "Equinix",
+      "display_name": "Equinix",
+      "display_label": "(EQIX)Equinix",
+      "bilingual_name": "Equinix Inc（Equinix）"
+    },
+    {
+      "etf_id": "US-IVEP",
+      "holding_symbol": "CAT",
+      "holding_name": "Caterpillar Inc",
+      "weight": 0.0402942,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 6,
+      "holding_name_en": "Caterpillar Inc",
+      "holding_name_zh": null,
+      "display_name": "Caterpillar Inc",
+      "display_label": "(CAT)Caterpillar Inc",
+      "bilingual_name": "Caterpillar Inc"
+    },
+    {
+      "etf_id": "US-IVEP",
+      "holding_symbol": "MPWR",
+      "holding_name": "Monolithic Power Systems Inc",
+      "weight": 0.0397791,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 7,
+      "holding_name_en": "Monolithic Power Systems Inc",
+      "holding_name_zh": null,
+      "display_name": "Monolithic Power Systems Inc",
+      "display_label": "(MPWR)Monolithic Power Systems Inc",
+      "bilingual_name": "Monolithic Power Systems Inc"
     },
     {
       "etf_id": "US-IVEP",
       "holding_symbol": "PWR",
       "holding_name": "Quanta Services Inc",
-      "weight": 0.0390352,
+      "weight": 0.0396369,
       "as_of": null,
       "source": "yahoo",
-      "rank": 10,
+      "rank": 8,
       "holding_name_en": "Quanta Services Inc",
       "holding_name_zh": null,
       "display_name": "Quanta Services Inc",
       "display_label": "(PWR)Quanta Services Inc",
       "bilingual_name": "Quanta Services Inc"
+    },
+    {
+      "etf_id": "US-IVEP",
+      "holding_symbol": "GEV",
+      "holding_name": "GE Vernova Inc",
+      "weight": 0.0395705,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 9,
+      "holding_name_en": "GE Vernova Inc",
+      "holding_name_zh": null,
+      "display_name": "GE Vernova Inc",
+      "display_label": "(GEV)GE Vernova Inc",
+      "bilingual_name": "GE Vernova Inc"
+    },
+    {
+      "etf_id": "US-IVEP",
+      "holding_symbol": "ETN",
+      "holding_name": "Eaton Corp PLC",
+      "weight": 0.0389409,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 10,
+      "holding_name_en": "Eaton Corp PLC",
+      "holding_name_zh": null,
+      "display_name": "Eaton Corp PLC",
+      "display_label": "(ETN)Eaton Corp PLC",
+      "bilingual_name": "Eaton Corp PLC"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.425629,
-    "top_3_weight": 0.14013
+    "top_10_weight": 0.408511,
+    "top_3_weight": 0.128686
   },
   "research": {
     "tier": "context",

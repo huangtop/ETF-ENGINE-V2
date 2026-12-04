@@ -51,19 +51,19 @@
   ],
   "metrics": {
     "alpha": {
-      "value": 4.2965,
+      "value": 4.2749,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": 15.2557,
+      "value": 15.2519,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 23.1594,
+      "value": 23.2824,
       "unit": "percent"
     },
     "beta": {
-      "value": 1.295,
+      "value": 1.2998,
       "unit": "ratio"
     },
     "data_years": {
@@ -75,22 +75,22 @@
       "unit": "percent"
     },
     "sharpe_ratio": {
-      "value": 0.594,
+      "value": 0.5907,
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": 15.2557,
+      "value": 15.2519,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 13.3425,
+      "value": 13.4751,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 74.3125,
+    "value": 74.31,
     "currency": "USD"
   },
   "trend": [
@@ -3060,7 +3060,7 @@
     },
     {
       "date": "2026-11-12",
-      "value": 154.53
+      "value": 152.15
     },
     {
       "date": "2026-11-13",
@@ -3072,7 +3072,7 @@
     },
     {
       "date": "2026-11-17",
-      "value": 149.61
+      "value": 147.31
     },
     {
       "date": "2026-11-18",
@@ -3128,10 +3128,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 1699.0,
-    "average_volume_20d": 3139.95,
-    "average_dollar_volume_20d": 227932.1154,
-    "relative_volume_20d": 0.5411,
+    "latest_volume": 1700.0,
+    "average_volume_20d": 3140.0,
+    "average_dollar_volume_20d": 227577.9937,
+    "relative_volume_20d": 0.5414,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -3141,7 +3141,7 @@
       "etf_id": "US-QEMM",
       "holding_symbol": "2330.TW",
       "holding_name": "Taiwan Semiconductor Manufacturing Co Ltd",
-      "weight": 0.0680436,
+      "weight": 0.0658628,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -3155,7 +3155,7 @@
       "etf_id": "US-QEMM",
       "holding_symbol": "2454.TW",
       "holding_name": "MediaTek Inc",
-      "weight": 0.0306852,
+      "weight": 0.0315051,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
@@ -3169,7 +3169,7 @@
       "etf_id": "US-QEMM",
       "holding_symbol": "00939",
       "holding_name": "China Construction Bank Corp Class H",
-      "weight": 0.0160009,
+      "weight": 0.0161645,
       "as_of": null,
       "source": "yahoo",
       "rank": 3,
@@ -3183,7 +3183,7 @@
       "etf_id": "US-QEMM",
       "holding_symbol": "2308.TW",
       "holding_name": "Delta Electronics Inc",
-      "weight": 0.0152083,
+      "weight": 0.0133534,
       "as_of": null,
       "source": "yahoo",
       "rank": 4,
@@ -3195,12 +3195,26 @@
     },
     {
       "etf_id": "US-QEMM",
-      "holding_symbol": "005930.KQ",
-      "holding_name": "Samsung Electronics Co Ltd",
-      "weight": 0.0142224,
+      "holding_symbol": "2222.SR",
+      "holding_name": "Saudi Arabian Oil Co",
+      "weight": 0.0126717,
       "as_of": null,
       "source": "yahoo",
       "rank": 5,
+      "holding_name_en": "Saudi Arabian Oil Co",
+      "holding_name_zh": null,
+      "display_name": "Saudi Arabian Oil Co",
+      "display_label": "(2222.SR)Saudi Arabian Oil Co",
+      "bilingual_name": "Saudi Arabian Oil Co"
+    },
+    {
+      "etf_id": "US-QEMM",
+      "holding_symbol": "005930.KQ",
+      "holding_name": "Samsung Electronics Co Ltd",
+      "weight": 0.0124128,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 6,
       "holding_name_en": "Samsung Electronics Co Ltd",
       "holding_name_zh": null,
       "display_name": "Samsung Electronics Co Ltd",
@@ -3211,10 +3225,10 @@
       "etf_id": "US-QEMM",
       "holding_symbol": "01398",
       "holding_name": "Industrial And Commercial Bank Of China Ltd Class H",
-      "weight": 0.0122271,
+      "weight": 0.0121378,
       "as_of": null,
       "source": "yahoo",
-      "rank": 6,
+      "rank": 7,
       "holding_name_en": "Industrial And Commercial Bank Of China Ltd Class H",
       "holding_name_zh": null,
       "display_name": "Industrial And Commercial Bank Of China Ltd Class H",
@@ -3223,23 +3237,9 @@
     },
     {
       "etf_id": "US-QEMM",
-      "holding_symbol": "2222.SR",
-      "holding_name": "Saudi Arabian Oil Co",
-      "weight": 0.0121089,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 7,
-      "holding_name_en": "Saudi Arabian Oil Co",
-      "holding_name_zh": null,
-      "display_name": "Saudi Arabian Oil Co",
-      "display_label": "(2222.SR)Saudi Arabian Oil Co",
-      "bilingual_name": "Saudi Arabian Oil Co"
-    },
-    {
-      "etf_id": "US-QEMM",
       "holding_symbol": "03988",
       "holding_name": "Bank Of China Ltd Class H",
-      "weight": 0.0112875,
+      "weight": 0.0114195,
       "as_of": null,
       "source": "yahoo",
       "rank": 8,
@@ -3253,7 +3253,7 @@
       "etf_id": "US-QEMM",
       "holding_symbol": "TCS.NS",
       "holding_name": "Tata Consultancy Services Ltd",
-      "weight": 0.0103129,
+      "weight": 0.011209,
       "as_of": null,
       "source": "yahoo",
       "rank": 9,
@@ -3265,23 +3265,23 @@
     },
     {
       "etf_id": "US-QEMM",
-      "holding_symbol": "2383.TW",
-      "holding_name": "Elite Material Co Ltd",
-      "weight": 0.009852,
+      "holding_symbol": "AU",
+      "holding_name": "Anglogold Ashanti PLC",
+      "weight": 0.0097448,
       "as_of": null,
       "source": "yahoo",
       "rank": 10,
-      "holding_name_en": "Elite Material Co Ltd",
-      "holding_name_zh": "台光電",
-      "display_name": "台光電",
-      "display_label": "(2383.TW)台光電",
-      "bilingual_name": "Elite Material Co Ltd（台光電）"
+      "holding_name_en": "Anglogold Ashanti PLC",
+      "holding_name_zh": null,
+      "display_name": "Anglogold Ashanti PLC",
+      "display_label": "(AU)Anglogold Ashanti PLC",
+      "bilingual_name": "Anglogold Ashanti PLC"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.199949,
-    "top_3_weight": 0.11473
+    "top_10_weight": 0.196481,
+    "top_3_weight": 0.113532
   },
   "research": {
     "tier": "context",

@@ -55,11 +55,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": 18.8231,
+      "value": 18.8038,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 13.498,
+      "value": 13.4983,
       "unit": "percent"
     },
     "beta": {
@@ -79,18 +79,18 @@
       "unit": "ratio"
     },
     "total_return_since_inception": {
-      "value": 11.8621,
+      "value": 11.8496,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 14.5939,
+      "value": 14.5941,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 44.1649,
+    "value": 44.16,
     "currency": "USD"
   },
   "trend": [
@@ -676,7 +676,7 @@
     },
     {
       "date": "2026-12-03",
-      "value": 111.86
+      "value": 111.85
     }
   ],
   "price_history": {
@@ -688,10 +688,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 6218.0,
-    "average_volume_20d": 3995.9,
-    "average_dollar_volume_20d": 176265.5672,
-    "relative_volume_20d": 1.5561,
+    "latest_volume": 6200.0,
+    "average_volume_20d": 3995.0,
+    "average_dollar_volume_20d": 176224.2992,
+    "relative_volume_20d": 1.5519,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -699,26 +699,12 @@
   "top_holdings": [
     {
       "etf_id": "US-BUYB",
-      "holding_symbol": "LMT",
-      "holding_name": "Lockheed Martin Corp",
-      "weight": 0.0176692,
+      "holding_symbol": "ALLE",
+      "holding_name": "Allegion PLC",
+      "weight": 0.0177386,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
-      "holding_name_en": "Lockheed Martin Corp",
-      "holding_name_zh": null,
-      "display_name": "Lockheed Martin Corp",
-      "display_label": "(LMT)Lockheed Martin Corp",
-      "bilingual_name": "Lockheed Martin Corp"
-    },
-    {
-      "etf_id": "US-BUYB",
-      "holding_symbol": "ALLE",
-      "holding_name": "Allegion PLC",
-      "weight": 0.0174727,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 2,
       "holding_name_en": "Allegion PLC",
       "holding_name_zh": null,
       "display_name": "Allegion PLC",
@@ -727,68 +713,12 @@
     },
     {
       "etf_id": "US-BUYB",
-      "holding_symbol": "LLY",
-      "holding_name": "Eli Lilly and Co",
-      "weight": 0.0164985,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 3,
-      "holding_name_en": "Eli Lilly and Co",
-      "holding_name_zh": null,
-      "display_name": "Eli Lilly and Co",
-      "display_label": "(LLY)Eli Lilly and Co",
-      "bilingual_name": "Eli Lilly and Co"
-    },
-    {
-      "etf_id": "US-BUYB",
-      "holding_symbol": "NOC",
-      "holding_name": "Northrop Grumman Corp",
-      "weight": 0.0163223,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 4,
-      "holding_name_en": "Northrop Grumman Corp",
-      "holding_name_zh": null,
-      "display_name": "Northrop Grumman Corp",
-      "display_label": "(NOC)Northrop Grumman Corp",
-      "bilingual_name": "Northrop Grumman Corp"
-    },
-    {
-      "etf_id": "US-BUYB",
-      "holding_symbol": "ULTA",
-      "holding_name": "Ulta Beauty Inc",
-      "weight": 0.0162567,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 5,
-      "holding_name_en": "Ulta Beauty Inc",
-      "holding_name_zh": null,
-      "display_name": "Ulta Beauty Inc",
-      "display_label": "(ULTA)Ulta Beauty Inc",
-      "bilingual_name": "Ulta Beauty Inc"
-    },
-    {
-      "etf_id": "US-BUYB",
-      "holding_symbol": "TXT",
-      "holding_name": "Textron Inc",
-      "weight": 0.0162529,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 6,
-      "holding_name_en": "Textron Inc",
-      "holding_name_zh": null,
-      "display_name": "Textron Inc",
-      "display_label": "(TXT)Textron Inc",
-      "bilingual_name": "Textron Inc"
-    },
-    {
-      "etf_id": "US-BUYB",
       "holding_symbol": "MAS",
       "holding_name": "Masco Corp",
-      "weight": 0.0162174,
+      "weight": 0.0172115,
       "as_of": null,
       "source": "yahoo",
-      "rank": 7,
+      "rank": 2,
       "holding_name_en": "Masco Corp",
       "holding_name_zh": null,
       "display_name": "Masco Corp",
@@ -797,12 +727,54 @@
     },
     {
       "etf_id": "US-BUYB",
-      "holding_symbol": "VRSK",
-      "holding_name": "Verisk Analytics Inc",
-      "weight": 0.0161261,
+      "holding_symbol": "LMT",
+      "holding_name": "Lockheed Martin Corp",
+      "weight": 0.0167961,
       "as_of": null,
       "source": "yahoo",
-      "rank": 8,
+      "rank": 3,
+      "holding_name_en": "Lockheed Martin Corp",
+      "holding_name_zh": null,
+      "display_name": "Lockheed Martin Corp",
+      "display_label": "(LMT)Lockheed Martin Corp",
+      "bilingual_name": "Lockheed Martin Corp"
+    },
+    {
+      "etf_id": "US-BUYB",
+      "holding_symbol": "CAH",
+      "holding_name": "Cardinal Health Inc",
+      "weight": 0.0166037,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 4,
+      "holding_name_en": "Cardinal Health Inc",
+      "holding_name_zh": null,
+      "display_name": "Cardinal Health Inc",
+      "display_label": "(CAH)Cardinal Health Inc",
+      "bilingual_name": "Cardinal Health Inc"
+    },
+    {
+      "etf_id": "US-BUYB",
+      "holding_symbol": "MCD",
+      "holding_name": "McDonald's Corp",
+      "weight": 0.016547,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 5,
+      "holding_name_en": "McDonald's Corp",
+      "holding_name_zh": null,
+      "display_name": "McDonald's Corp",
+      "display_label": "(MCD)McDonald's Corp",
+      "bilingual_name": "McDonald's Corp"
+    },
+    {
+      "etf_id": "US-BUYB",
+      "holding_symbol": "VRSK",
+      "holding_name": "Verisk Analytics Inc",
+      "weight": 0.0165458,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 6,
       "holding_name_en": "Verisk Analytics Inc",
       "holding_name_zh": null,
       "display_name": "Verisk Analytics Inc",
@@ -813,10 +785,10 @@
       "etf_id": "US-BUYB",
       "holding_symbol": "WMT",
       "holding_name": "Walmart Inc",
-      "weight": 0.0158258,
+      "weight": 0.0165046,
       "as_of": null,
       "source": "yahoo",
-      "rank": 9,
+      "rank": 7,
       "holding_name_en": "Walmart Inc",
       "holding_name_zh": null,
       "display_name": "Walmart Inc",
@@ -825,23 +797,51 @@
     },
     {
       "etf_id": "US-BUYB",
-      "holding_symbol": "CTSH",
-      "holding_name": "Cognizant Technology Solutions Corp Class A",
-      "weight": 0.0158093,
+      "holding_symbol": "TSCO",
+      "holding_name": "Tractor Supply Co",
+      "weight": 0.0164436,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 8,
+      "holding_name_en": "Tractor Supply Co",
+      "holding_name_zh": null,
+      "display_name": "Tractor Supply Co",
+      "display_label": "(TSCO)Tractor Supply Co",
+      "bilingual_name": "Tractor Supply Co"
+    },
+    {
+      "etf_id": "US-BUYB",
+      "holding_symbol": "ADP",
+      "holding_name": "Automatic Data Processing Inc",
+      "weight": 0.0163905,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 9,
+      "holding_name_en": "Automatic Data Processing Inc",
+      "holding_name_zh": null,
+      "display_name": "Automatic Data Processing Inc",
+      "display_label": "(ADP)Automatic Data Processing Inc",
+      "bilingual_name": "Automatic Data Processing Inc"
+    },
+    {
+      "etf_id": "US-BUYB",
+      "holding_symbol": "ULTA",
+      "holding_name": "Ulta Beauty Inc",
+      "weight": 0.0163595,
       "as_of": null,
       "source": "yahoo",
       "rank": 10,
-      "holding_name_en": "Cognizant Technology Solutions Corp Class A",
+      "holding_name_en": "Ulta Beauty Inc",
       "holding_name_zh": null,
-      "display_name": "Cognizant Technology Solutions Corp Class A",
-      "display_label": "(CTSH)Cognizant Technology Solutions Corp Class A",
-      "bilingual_name": "Cognizant Technology Solutions Corp Class A"
+      "display_name": "Ulta Beauty Inc",
+      "display_label": "(ULTA)Ulta Beauty Inc",
+      "bilingual_name": "Ulta Beauty Inc"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.164451,
-    "top_3_weight": 0.05164
+    "top_10_weight": 0.167141,
+    "top_3_weight": 0.051746
   },
   "research": {
     "tier": "context",

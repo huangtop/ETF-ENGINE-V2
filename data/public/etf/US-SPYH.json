@@ -59,11 +59,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": -0.1882,
+      "value": -0.1874,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": 5.8048,
+      "value": 5.8055,
       "unit": "percent"
     },
     "annualized_volatility": {
@@ -83,11 +83,11 @@
       "unit": "percent"
     },
     "sharpe_ratio": {
-      "value": 0.4316,
+      "value": 0.4317,
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": 5.8048,
+      "value": 5.8055,
       "unit": "percent"
     },
     "tracking_error": {
@@ -98,7 +98,7 @@
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 54.4076,
+    "value": 54.408,
     "currency": "USD"
   },
   "trend": [
@@ -1792,10 +1792,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 4064.0,
-    "average_volume_20d": 10433.2,
-    "average_dollar_volume_20d": 561841.429,
-    "relative_volume_20d": 0.3895,
+    "latest_volume": 4100.0,
+    "average_volume_20d": 10435.0,
+    "average_dollar_volume_20d": 561939.4448,
+    "relative_volume_20d": 0.3929,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -1805,7 +1805,7 @@
       "etf_id": "US-SPYH",
       "holding_symbol": "AAPL",
       "holding_name": "Apple Inc",
-      "weight": 0.0769129,
+      "weight": 0.081214,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -1819,7 +1819,7 @@
       "etf_id": "US-SPYH",
       "holding_symbol": "NVDA",
       "holding_name": "NVIDIA Corp",
-      "weight": 0.075735,
+      "weight": 0.0580363,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
@@ -1833,7 +1833,7 @@
       "etf_id": "US-SPYH",
       "holding_symbol": "MSFT",
       "holding_name": "Microsoft Corp",
-      "weight": 0.0591778,
+      "weight": 0.0567874,
       "as_of": null,
       "source": "yahoo",
       "rank": 3,
@@ -1847,7 +1847,7 @@
       "etf_id": "US-SPYH",
       "holding_symbol": "AMZN",
       "holding_name": "Amazon.com Inc",
-      "weight": 0.0360294,
+      "weight": 0.039871,
       "as_of": null,
       "source": "yahoo",
       "rank": 4,
@@ -1861,7 +1861,7 @@
       "etf_id": "US-SPYH",
       "holding_symbol": "GOOGL",
       "holding_name": "Alphabet Inc Class A",
-      "weight": 0.0250362,
+      "weight": 0.0271454,
       "as_of": null,
       "source": "yahoo",
       "rank": 5,
@@ -1875,7 +1875,7 @@
       "etf_id": "US-SPYH",
       "holding_symbol": "AVGO",
       "holding_name": "Broadcom Inc",
-      "weight": 0.023668,
+      "weight": 0.0241973,
       "as_of": null,
       "source": "yahoo",
       "rank": 6,
@@ -1889,7 +1889,7 @@
       "etf_id": "US-SPYH",
       "holding_symbol": "META",
       "holding_name": "Meta Platforms Inc Class A",
-      "weight": 0.0207161,
+      "weight": 0.0219355,
       "as_of": null,
       "source": "yahoo",
       "rank": 7,
@@ -1903,7 +1903,7 @@
       "etf_id": "US-SPYH",
       "holding_symbol": "GOOG",
       "holding_name": "Alphabet Inc Class C",
-      "weight": 0.0202752,
+      "weight": 0.0218581,
       "as_of": null,
       "source": "yahoo",
       "rank": 8,
@@ -1917,7 +1917,7 @@
       "etf_id": "US-SPYH",
       "holding_symbol": "TSLA",
       "holding_name": "Tesla Inc",
-      "weight": 0.0173928,
+      "weight": 0.0185017,
       "as_of": null,
       "source": "yahoo",
       "rank": 9,
@@ -1931,7 +1931,7 @@
       "etf_id": "US-SPYH",
       "holding_symbol": "LLY",
       "holding_name": "Eli Lilly and Co",
-      "weight": 0.0171421,
+      "weight": 0.0173329,
       "as_of": null,
       "source": "yahoo",
       "rank": 10,
@@ -1944,8 +1944,8 @@
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.372086,
-    "top_3_weight": 0.211826
+    "top_10_weight": 0.36688,
+    "top_3_weight": 0.196038
   },
   "research": {
     "tier": "context",

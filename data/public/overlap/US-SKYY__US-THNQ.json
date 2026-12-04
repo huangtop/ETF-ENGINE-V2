@@ -1,14 +1,26 @@
 {
   "left_etf_id": "US-SKYY",
   "right_etf_id": "US-THNQ",
-  "overlap_ratio": 0.026635,
-  "shared_holdings_count": 1,
+  "overlap_ratio": 0.076965,
+  "shared_holdings_count": 3,
   "shared_holdings": [
     {
+      "holding_symbol": "NET",
+      "left_weight": 0.027848,
+      "right_weight": 0.028578,
+      "overlap_weight": 0.027848
+    },
+    {
       "holding_symbol": "P",
-      "left_weight": 0.050143,
-      "right_weight": 0.026635,
-      "overlap_weight": 0.026635
+      "left_weight": 0.043873,
+      "right_weight": 0.024812,
+      "overlap_weight": 0.024812
+    },
+    {
+      "holding_symbol": "AMZN",
+      "left_weight": 0.038264,
+      "right_weight": 0.024305,
+      "overlap_weight": 0.024305
     }
   ]
 }

@@ -51,11 +51,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": -11.5285,
+      "value": -11.493,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 44.9699,
+      "value": 44.971,
       "unit": "percent"
     },
     "beta": {
@@ -75,18 +75,18 @@
       "unit": "ratio"
     },
     "total_return_since_inception": {
-      "value": -14.6727,
+      "value": -14.6635,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 32.1892,
+      "value": 32.1907,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 21.2977,
+    "value": 21.3,
     "currency": "USD"
   },
   "trend": [
@@ -404,7 +404,7 @@
     },
     {
       "date": "2026-12-03",
-      "value": 85.33
+      "value": 85.34
     }
   ],
   "price_history": {
@@ -416,10 +416,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 3544.0,
-    "average_volume_20d": 5082.2,
-    "average_dollar_volume_20d": 102543.6037,
-    "relative_volume_20d": 0.6973,
+    "latest_volume": 3600.0,
+    "average_volume_20d": 5085.0,
+    "average_dollar_volume_20d": 102603.6509,
+    "relative_volume_20d": 0.708,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -429,7 +429,7 @@
       "etf_id": "US-DEPW",
       "holding_symbol": "GOOGL",
       "holding_name": "Alphabet Inc Class A",
-      "weight": 0.1941914,
+      "weight": 0.2106294,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -443,7 +443,7 @@
       "etf_id": "US-DEPW",
       "holding_symbol": "AVGO",
       "holding_name": "Broadcom Inc",
-      "weight": 0.0569559,
+      "weight": 0.0563413,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
@@ -455,12 +455,40 @@
     },
     {
       "etf_id": "US-DEPW",
-      "holding_symbol": "NI",
-      "holding_name": "NiSource Inc",
-      "weight": 0.0465833,
+      "holding_symbol": "WULF",
+      "holding_name": "TeraWulf Inc",
+      "weight": 0.049661,
       "as_of": null,
       "source": "yahoo",
       "rank": 3,
+      "holding_name_en": "TeraWulf Inc",
+      "holding_name_zh": null,
+      "display_name": "TeraWulf Inc",
+      "display_label": "(WULF)TeraWulf Inc",
+      "bilingual_name": "TeraWulf Inc"
+    },
+    {
+      "etf_id": "US-DEPW",
+      "holding_symbol": "FRVO",
+      "holding_name": "Fervo Energy Co Class A",
+      "weight": 0.0475601,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 4,
+      "holding_name_en": "Fervo Energy Co Class A",
+      "holding_name_zh": null,
+      "display_name": "Fervo Energy Co Class A",
+      "display_label": "(FRVO)Fervo Energy Co Class A",
+      "bilingual_name": "Fervo Energy Co Class A"
+    },
+    {
+      "etf_id": "US-DEPW",
+      "holding_symbol": "NI",
+      "holding_name": "NiSource Inc",
+      "weight": 0.0460655,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 5,
       "holding_name_en": "NiSource Inc",
       "holding_name_zh": null,
       "display_name": "NiSource Inc",
@@ -471,10 +499,10 @@
       "etf_id": "US-DEPW",
       "holding_symbol": "XEL",
       "holding_name": "Xcel Energy Inc",
-      "weight": 0.0461331,
+      "weight": 0.0396439,
       "as_of": null,
       "source": "yahoo",
-      "rank": 4,
+      "rank": 6,
       "holding_name_en": "Xcel Energy Inc",
       "holding_name_zh": null,
       "display_name": "Xcel Energy Inc",
@@ -483,40 +511,26 @@
     },
     {
       "etf_id": "US-DEPW",
-      "holding_symbol": "LITE",
-      "holding_name": "Lumentum Holdings Inc",
-      "weight": 0.0457639,
+      "holding_symbol": "AEP",
+      "holding_name": "American Electric Power Co Inc",
+      "weight": 0.0393399,
       "as_of": null,
       "source": "yahoo",
-      "rank": 5,
-      "holding_name_en": "Lumentum Holdings Inc",
+      "rank": 7,
+      "holding_name_en": "American Electric Power Co Inc",
       "holding_name_zh": null,
-      "display_name": "Lumentum Holdings Inc",
-      "display_label": "(LITE)Lumentum Holdings Inc",
-      "bilingual_name": "Lumentum Holdings Inc"
-    },
-    {
-      "etf_id": "US-DEPW",
-      "holding_symbol": "WULF",
-      "holding_name": "TeraWulf Inc",
-      "weight": 0.0448693,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 6,
-      "holding_name_en": "TeraWulf Inc",
-      "holding_name_zh": null,
-      "display_name": "TeraWulf Inc",
-      "display_label": "(WULF)TeraWulf Inc",
-      "bilingual_name": "TeraWulf Inc"
+      "display_name": "American Electric Power Co Inc",
+      "display_label": "(AEP)American Electric Power Co Inc",
+      "bilingual_name": "American Electric Power Co Inc"
     },
     {
       "etf_id": "US-DEPW",
       "holding_symbol": "MRVL",
       "holding_name": "Marvell Technology Inc",
-      "weight": 0.0422999,
+      "weight": 0.0375898,
       "as_of": null,
       "source": "yahoo",
-      "rank": 7,
+      "rank": 8,
       "holding_name_en": "Marvell Technology Inc",
       "holding_name_zh": "邁威爾科技",
       "display_name": "邁威爾科技",
@@ -525,51 +539,37 @@
     },
     {
       "etf_id": "US-DEPW",
-      "holding_symbol": "SO",
-      "holding_name": "Southern Co",
-      "weight": 0.0381036,
+      "holding_symbol": "LITE",
+      "holding_name": "Lumentum Holdings Inc",
+      "weight": 0.037428,
       "as_of": null,
       "source": "yahoo",
-      "rank": 8,
-      "holding_name_en": "Southern Co",
+      "rank": 9,
+      "holding_name_en": "Lumentum Holdings Inc",
       "holding_name_zh": null,
-      "display_name": "Southern Co",
-      "display_label": "(SO)Southern Co",
-      "bilingual_name": "Southern Co"
+      "display_name": "Lumentum Holdings Inc",
+      "display_label": "(LITE)Lumentum Holdings Inc",
+      "bilingual_name": "Lumentum Holdings Inc"
     },
     {
       "etf_id": "US-DEPW",
       "holding_symbol": "FLEX",
       "holding_name": "Flex Ltd",
-      "weight": 0.0373742,
+      "weight": 0.0370886,
       "as_of": null,
       "source": "yahoo",
-      "rank": 9,
+      "rank": 10,
       "holding_name_en": "Flex Ltd",
       "holding_name_zh": null,
       "display_name": "Flex Ltd",
       "display_label": "(FLEX)Flex Ltd",
       "bilingual_name": "Flex Ltd"
-    },
-    {
-      "etf_id": "US-DEPW",
-      "holding_symbol": "AEP",
-      "holding_name": "American Electric Power Co Inc",
-      "weight": 0.0359333,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 10,
-      "holding_name_en": "American Electric Power Co Inc",
-      "holding_name_zh": null,
-      "display_name": "American Electric Power Co Inc",
-      "display_label": "(AEP)American Electric Power Co Inc",
-      "bilingual_name": "American Electric Power Co Inc"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.588208,
-    "top_3_weight": 0.297731
+    "top_10_weight": 0.601348,
+    "top_3_weight": 0.316632
   },
   "research": {
     "tier": "context",

@@ -1,38 +1,44 @@
 {
   "left_etf_id": "US-FTXL",
   "right_etf_id": "US-SHOC",
-  "overlap_ratio": 0.313697,
-  "shared_holdings_count": 5,
+  "overlap_ratio": 0.344067,
+  "shared_holdings_count": 6,
   "shared_holdings": [
     {
+      "holding_symbol": "AVGO",
+      "left_weight": 0.081755,
+      "right_weight": 0.106684,
+      "overlap_weight": 0.081755
+    },
+    {
       "holding_symbol": "MU",
-      "left_weight": 0.075014,
-      "right_weight": 0.119477,
-      "overlap_weight": 0.075014
+      "left_weight": 0.067239,
+      "right_weight": 0.109761,
+      "overlap_weight": 0.067239
     },
     {
       "holding_symbol": "NVDA",
-      "left_weight": 0.074495,
-      "right_weight": 0.228663,
-      "overlap_weight": 0.074495
-    },
-    {
-      "holding_symbol": "AVGO",
-      "left_weight": 0.07171,
-      "right_weight": 0.09112,
-      "overlap_weight": 0.07171
-    },
-    {
-      "holding_symbol": "AMD",
-      "left_weight": 0.046314,
-      "right_weight": 0.052637,
-      "overlap_weight": 0.046314
+      "left_weight": 0.06451,
+      "right_weight": 0.200673,
+      "overlap_weight": 0.06451
     },
     {
       "holding_symbol": "TXN",
-      "left_weight": 0.046164,
-      "right_weight": 0.051174,
-      "overlap_weight": 0.046164
+      "left_weight": 0.050892,
+      "right_weight": 0.05696,
+      "overlap_weight": 0.050892
+    },
+    {
+      "holding_symbol": "AMD",
+      "left_weight": 0.042423,
+      "right_weight": 0.05251,
+      "overlap_weight": 0.042423
+    },
+    {
+      "holding_symbol": "ADI",
+      "left_weight": 0.045229,
+      "right_weight": 0.037248,
+      "overlap_weight": 0.037248
     }
   ]
 }

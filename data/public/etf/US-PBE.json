@@ -51,15 +51,15 @@
   ],
   "metrics": {
     "alpha": {
-      "value": 18.9486,
+      "value": 18.9535,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": 26.3566,
+      "value": 26.3627,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 21.0436,
+      "value": 21.0437,
       "unit": "percent"
     },
     "beta": {
@@ -75,22 +75,22 @@
       "unit": "percent"
     },
     "sharpe_ratio": {
-      "value": 1.1812,
+      "value": 1.1815,
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": 26.3566,
+      "value": 26.3627,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 18.8759,
+      "value": 18.876,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 102.105,
+    "value": 102.11,
     "currency": "USD"
   },
   "trend": [
@@ -3116,7 +3116,7 @@
     },
     {
       "date": "2026-12-03",
-      "value": 183.06
+      "value": 183.07
     }
   ],
   "price_history": {
@@ -3128,10 +3128,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 6115.0,
-    "average_volume_20d": 18455.75,
-    "average_dollar_volume_20d": 1825436.8888,
-    "relative_volume_20d": 0.3313,
+    "latest_volume": 6100.0,
+    "average_volume_20d": 18455.0,
+    "average_dollar_volume_20d": 1825361.8342,
+    "relative_volume_20d": 0.3305,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -3139,26 +3139,12 @@
   "top_holdings": [
     {
       "etf_id": "US-PBE",
-      "holding_symbol": "NTRA",
-      "holding_name": "Natera Inc",
-      "weight": 0.0591717,
+      "holding_symbol": "BIIB",
+      "holding_name": "Biogen Inc",
+      "weight": 0.0587066,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
-      "holding_name_en": "Natera Inc",
-      "holding_name_zh": null,
-      "display_name": "Natera Inc",
-      "display_label": "(NTRA)Natera Inc",
-      "bilingual_name": "Natera Inc"
-    },
-    {
-      "etf_id": "US-PBE",
-      "holding_symbol": "BIIB",
-      "holding_name": "Biogen Inc",
-      "weight": 0.0552488,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 2,
       "holding_name_en": "Biogen Inc",
       "holding_name_zh": null,
       "display_name": "Biogen Inc",
@@ -3169,10 +3155,10 @@
       "etf_id": "US-PBE",
       "holding_symbol": "GILD",
       "holding_name": "Gilead Sciences Inc",
-      "weight": 0.0551737,
+      "weight": 0.0584539,
       "as_of": null,
       "source": "yahoo",
-      "rank": 3,
+      "rank": 2,
       "holding_name_en": "Gilead Sciences Inc",
       "holding_name_zh": null,
       "display_name": "Gilead Sciences Inc",
@@ -3183,10 +3169,10 @@
       "etf_id": "US-PBE",
       "holding_symbol": "REGN",
       "holding_name": "Regeneron Pharmaceuticals Inc",
-      "weight": 0.0535347,
+      "weight": 0.057778,
       "as_of": null,
       "source": "yahoo",
-      "rank": 4,
+      "rank": 3,
       "holding_name_en": "Regeneron Pharmaceuticals Inc",
       "holding_name_zh": null,
       "display_name": "Regeneron Pharmaceuticals Inc",
@@ -3197,10 +3183,10 @@
       "etf_id": "US-PBE",
       "holding_symbol": "RPRX",
       "holding_name": "Royalty Pharma PLC Class A",
-      "weight": 0.0520508,
+      "weight": 0.0556211,
       "as_of": null,
       "source": "yahoo",
-      "rank": 5,
+      "rank": 4,
       "holding_name_en": "Royalty Pharma PLC Class A",
       "holding_name_zh": null,
       "display_name": "Royalty Pharma PLC Class A",
@@ -3211,10 +3197,10 @@
       "etf_id": "US-PBE",
       "holding_symbol": "AMGN",
       "holding_name": "Amgen Inc",
-      "weight": 0.0506747,
+      "weight": 0.0524052,
       "as_of": null,
       "source": "yahoo",
-      "rank": 6,
+      "rank": 5,
       "holding_name_en": "Amgen Inc",
       "holding_name_zh": "安進",
       "display_name": "安進",
@@ -3223,9 +3209,23 @@
     },
     {
       "etf_id": "US-PBE",
+      "holding_symbol": "NTRA",
+      "holding_name": "Natera Inc",
+      "weight": 0.0472102,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 6,
+      "holding_name_en": "Natera Inc",
+      "holding_name_zh": null,
+      "display_name": "Natera Inc",
+      "display_label": "(NTRA)Natera Inc",
+      "bilingual_name": "Natera Inc"
+    },
+    {
+      "etf_id": "US-PBE",
       "holding_symbol": "ILMN",
       "holding_name": "Illumina Inc",
-      "weight": 0.0504439,
+      "weight": 0.0470246,
       "as_of": null,
       "source": "yahoo",
       "rank": 7,
@@ -3239,7 +3239,7 @@
       "etf_id": "US-PBE",
       "holding_symbol": "VRTX",
       "holding_name": "Vertex Pharmaceuticals Inc",
-      "weight": 0.0486179,
+      "weight": 0.0465175,
       "as_of": null,
       "source": "yahoo",
       "rank": 8,
@@ -3253,7 +3253,7 @@
       "etf_id": "US-PBE",
       "holding_symbol": "MRNA",
       "holding_name": "Moderna Inc",
-      "weight": 0.0366216,
+      "weight": 0.0415913,
       "as_of": null,
       "source": "yahoo",
       "rank": 9,
@@ -3265,23 +3265,23 @@
     },
     {
       "etf_id": "US-PBE",
-      "holding_symbol": "EXEL",
-      "holding_name": "Exelixis Inc",
-      "weight": 0.0320916,
+      "holding_symbol": "VCEL",
+      "holding_name": "Vericel Corp",
+      "weight": 0.0382736,
       "as_of": null,
       "source": "yahoo",
       "rank": 10,
-      "holding_name_en": "Exelixis Inc",
+      "holding_name_en": "Vericel Corp",
       "holding_name_zh": null,
-      "display_name": "Exelixis Inc",
-      "display_label": "(EXEL)Exelixis Inc",
-      "bilingual_name": "Exelixis Inc"
+      "display_name": "Vericel Corp",
+      "display_label": "(VCEL)Vericel Corp",
+      "bilingual_name": "Vericel Corp"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.493629,
-    "top_3_weight": 0.169594
+    "top_10_weight": 0.503582,
+    "top_3_weight": 0.174938
   },
   "research": {
     "tier": "context",

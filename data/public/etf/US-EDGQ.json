@@ -55,7 +55,7 @@
   ],
   "metrics": {
     "alpha": {
-      "value": -3.006,
+      "value": -3.0035,
       "unit": "percent"
     },
     "annualized_volatility": {
@@ -79,18 +79,18 @@
       "unit": "ratio"
     },
     "total_return_since_inception": {
-      "value": 7.718,
+      "value": 7.7202,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 9.6264,
+      "value": 9.6265,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 24.8595,
+    "value": 24.86,
     "currency": "USD"
   },
   "trend": [
@@ -908,10 +908,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 3234.0,
-    "average_volume_20d": 8726.7,
-    "average_dollar_volume_20d": 210743.4173,
-    "relative_volume_20d": 0.3706,
+    "latest_volume": 3200.0,
+    "average_volume_20d": 8725.0,
+    "average_dollar_volume_20d": 210701.2355,
+    "relative_volume_20d": 0.3668,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -921,7 +921,7 @@
       "etf_id": "US-EDGQ",
       "holding_symbol": "QQQM",
       "holding_name": "Invesco NASDAQ 100 ETF",
-      "weight": 0.73891634,
+      "weight": 0.5910145,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -935,7 +935,7 @@
       "etf_id": "US-EDGQ",
       "holding_symbol": "IQQ",
       "holding_name": "iShares Nasdaq 100 ETF",
-      "weight": 0.1752906,
+      "weight": 0.35333568,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
@@ -948,22 +948,22 @@
     {
       "etf_id": "US-EDGQ",
       "holding_symbol": "SCHG",
-      "holding_name": "Schwab US Large-Cap Growth ETF™",
-      "weight": 0.057538,
+      "holding_name": "Schwab US Large-Cap Growth ETF",
+      "weight": 0.0355462,
       "as_of": null,
       "source": "yahoo",
       "rank": 3,
-      "holding_name_en": "Schwab US Large-Cap Growth ETF™",
+      "holding_name_en": "Schwab US Large-Cap Growth ETF",
       "holding_name_zh": null,
-      "display_name": "Schwab US Large-Cap Growth ETF™",
-      "display_label": "(SCHG)Schwab US Large-Cap Growth ETF™",
-      "bilingual_name": "Schwab US Large-Cap Growth ETF™"
+      "display_name": "Schwab US Large-Cap Growth ETF",
+      "display_label": "(SCHG)Schwab US Large-Cap Growth ETF",
+      "bilingual_name": "Schwab US Large-Cap Growth ETF"
     },
     {
       "etf_id": "US-EDGQ",
       "holding_symbol": "VGT",
       "holding_name": "Vanguard Information Technology ETF",
-      "weight": 0.02503,
+      "weight": 0.0211765,
       "as_of": null,
       "source": "yahoo",
       "rank": 4,
@@ -976,8 +976,8 @@
   ],
   "holdings_summary": {
     "holding_count": 4,
-    "top_10_weight": 0.996775,
-    "top_3_weight": 0.971745
+    "top_10_weight": 1.001073,
+    "top_3_weight": 0.979896
   },
   "research": {
     "tier": "context",

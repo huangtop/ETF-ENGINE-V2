@@ -51,11 +51,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": -5.9763,
+      "value": -5.9766,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": 0.4889,
+      "value": 0.4886,
       "unit": "percent"
     },
     "annualized_volatility": {
@@ -79,7 +79,7 @@
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": 0.4889,
+      "value": 0.4886,
       "unit": "percent"
     },
     "tracking_error": {
@@ -90,7 +90,7 @@
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 30.6771,
+    "value": 30.677,
     "currency": "USD"
   },
   "trend": [
@@ -2516,10 +2516,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 1873.0,
-    "average_volume_20d": 518.65,
-    "average_dollar_volume_20d": 15857.0553,
-    "relative_volume_20d": 3.6113,
+    "latest_volume": 1900.0,
+    "average_volume_20d": 520.0,
+    "average_dollar_volume_20d": 15898.46,
+    "relative_volume_20d": 3.6538,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -2527,12 +2527,68 @@
   "top_holdings": [
     {
       "etf_id": "US-DRAI",
-      "holding_symbol": "SPXL",
-      "holding_name": "Direxion Daily S&P500® Bull 3X ETF",
-      "weight": 0.16294979,
+      "holding_symbol": "USDU",
+      "holding_name": "WisdomTree Bloomberg US Dllr Bullish ETF",
+      "weight": 0.34247053,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
+      "holding_name_en": "WisdomTree Bloomberg US Dllr Bullish ETF",
+      "holding_name_zh": null,
+      "display_name": "WisdomTree Bloomberg US Dllr Bullish ETF",
+      "display_label": "(USDU)WisdomTree Bloomberg US Dllr Bullish ETF",
+      "bilingual_name": "WisdomTree Bloomberg US Dllr Bullish ETF"
+    },
+    {
+      "etf_id": "US-DRAI",
+      "holding_symbol": "TLT",
+      "holding_name": "iShares 20+ Year Treasury Bond ETF",
+      "weight": 0.2157395,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 2,
+      "holding_name_en": "iShares 20+ Year Treasury Bond ETF",
+      "holding_name_zh": null,
+      "display_name": "iShares 20+ Year Treasury Bond ETF",
+      "display_label": "(TLT)iShares 20+ Year Treasury Bond ETF",
+      "bilingual_name": "iShares 20+ Year Treasury Bond ETF"
+    },
+    {
+      "etf_id": "US-DRAI",
+      "holding_symbol": "FGXXX",
+      "holding_name": "First American Government Obligs X",
+      "weight": 0.2032934,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 3,
+      "holding_name_en": "First American Government Obligs X",
+      "holding_name_zh": null,
+      "display_name": "First American Government Obligs X",
+      "display_label": "(FGXXX)First American Government Obligs X",
+      "bilingual_name": "First American Government Obligs X"
+    },
+    {
+      "etf_id": "US-DRAI",
+      "holding_symbol": "IAU",
+      "holding_name": "iShares Gold Trust",
+      "weight": 0.127702,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 4,
+      "holding_name_en": "iShares Gold Trust",
+      "holding_name_zh": null,
+      "display_name": "iShares Gold Trust",
+      "display_label": "(IAU)iShares Gold Trust",
+      "bilingual_name": "iShares Gold Trust"
+    },
+    {
+      "etf_id": "US-DRAI",
+      "holding_symbol": "SPXL",
+      "holding_name": "Direxion Daily S&P500® Bull 3X ETF",
+      "weight": 0.057726,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 5,
       "holding_name_en": "Direxion Daily S&P500® Bull 3X ETF",
       "holding_name_zh": null,
       "display_name": "Direxion Daily S&P500® Bull 3X ETF",
@@ -2543,119 +2599,21 @@
       "etf_id": "US-DRAI",
       "holding_symbol": "TQQQ",
       "holding_name": "ProShares UltraPro QQQ",
-      "weight": 0.15091349,
+      "weight": 0.0531292,
       "as_of": null,
       "source": "yahoo",
-      "rank": 2,
+      "rank": 6,
       "holding_name_en": "ProShares UltraPro QQQ",
       "holding_name_zh": null,
       "display_name": "ProShares UltraPro QQQ",
       "display_label": "(TQQQ)ProShares UltraPro QQQ",
       "bilingual_name": "ProShares UltraPro QQQ"
-    },
-    {
-      "etf_id": "US-DRAI",
-      "holding_symbol": "IEF",
-      "holding_name": "iShares 7-10 Year Treasury Bond ETF",
-      "weight": 0.1445241,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 3,
-      "holding_name_en": "iShares 7-10 Year Treasury Bond ETF",
-      "holding_name_zh": null,
-      "display_name": "iShares 7-10 Year Treasury Bond ETF",
-      "display_label": "(IEF)iShares 7-10 Year Treasury Bond ETF",
-      "bilingual_name": "iShares 7-10 Year Treasury Bond ETF"
-    },
-    {
-      "etf_id": "US-DRAI",
-      "holding_symbol": "BND",
-      "holding_name": "Vanguard Total Bond Market ETF",
-      "weight": 0.1439148,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 4,
-      "holding_name_en": "Vanguard Total Bond Market ETF",
-      "holding_name_zh": null,
-      "display_name": "Vanguard Total Bond Market ETF",
-      "display_label": "(BND)Vanguard Total Bond Market ETF",
-      "bilingual_name": "Vanguard Total Bond Market ETF"
-    },
-    {
-      "etf_id": "US-DRAI",
-      "holding_symbol": "HYG",
-      "holding_name": "iShares iBoxx $ High Yield Corp Bd ETF",
-      "weight": 0.1429877,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 5,
-      "holding_name_en": "iShares iBoxx $ High Yield Corp Bd ETF",
-      "holding_name_zh": null,
-      "display_name": "iShares iBoxx $ High Yield Corp Bd ETF",
-      "display_label": "(HYG)iShares iBoxx $ High Yield Corp Bd ETF",
-      "bilingual_name": "iShares iBoxx $ High Yield Corp Bd ETF"
-    },
-    {
-      "etf_id": "US-DRAI",
-      "holding_symbol": "FGXXX",
-      "holding_name": "First American Government Obligs X",
-      "weight": 0.0675957,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 6,
-      "holding_name_en": "First American Government Obligs X",
-      "holding_name_zh": null,
-      "display_name": "First American Government Obligs X",
-      "display_label": "(FGXXX)First American Government Obligs X",
-      "bilingual_name": "First American Government Obligs X"
-    },
-    {
-      "etf_id": "US-DRAI",
-      "holding_symbol": "TNA",
-      "holding_name": "Direxion Daily Small Cap Bull 3X ETF",
-      "weight": 0.0188596,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 7,
-      "holding_name_en": "Direxion Daily Small Cap Bull 3X ETF",
-      "holding_name_zh": null,
-      "display_name": "Direxion Daily Small Cap Bull 3X ETF",
-      "display_label": "(TNA)Direxion Daily Small Cap Bull 3X ETF",
-      "bilingual_name": "Direxion Daily Small Cap Bull 3X ETF"
-    },
-    {
-      "etf_id": "US-DRAI",
-      "holding_symbol": "UDOW",
-      "holding_name": "ProShares UltraPro Dow30",
-      "weight": 0.018266,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 8,
-      "holding_name_en": "ProShares UltraPro Dow30",
-      "holding_name_zh": null,
-      "display_name": "ProShares UltraPro Dow30",
-      "display_label": "(UDOW)ProShares UltraPro Dow30",
-      "bilingual_name": "ProShares UltraPro Dow30"
-    },
-    {
-      "etf_id": "US-DRAI",
-      "holding_symbol": "SOXL",
-      "holding_name": "Direxion Daily Semicondct Bull 3X ETF",
-      "weight": 0.0141421,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 9,
-      "holding_name_en": "Direxion Daily Semicondct Bull 3X ETF",
-      "holding_name_zh": null,
-      "display_name": "Direxion Daily Semicondct Bull 3X ETF",
-      "display_label": "(SOXL)Direxion Daily Semicondct Bull 3X ETF",
-      "bilingual_name": "Direxion Daily Semicondct Bull 3X ETF"
     }
   ],
   "holdings_summary": {
-    "holding_count": 9,
-    "top_10_weight": 0.864153,
-    "top_3_weight": 0.458387
+    "holding_count": 6,
+    "top_10_weight": 1.000061,
+    "top_3_weight": 0.761503
   },
   "research": {
     "tier": "context",

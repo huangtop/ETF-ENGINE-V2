@@ -1,26 +1,32 @@
 {
   "left_etf_id": "US-CHAT",
   "right_etf_id": "US-SKYY",
-  "overlap_ratio": 0.095794,
-  "shared_holdings_count": 3,
+  "overlap_ratio": 0.136421,
+  "shared_holdings_count": 4,
   "shared_holdings": [
     {
-      "holding_symbol": "MSFT",
-      "left_weight": 0.052937,
-      "right_weight": 0.035501,
-      "overlap_weight": 0.035501
+      "holding_symbol": "AMZN",
+      "left_weight": 0.048991,
+      "right_weight": 0.038264,
+      "overlap_weight": 0.038264
     },
     {
-      "holding_symbol": "AMZN",
-      "left_weight": 0.038018,
-      "right_weight": 0.031881,
-      "overlap_weight": 0.031881
+      "holding_symbol": "MSFT",
+      "left_weight": 0.049518,
+      "right_weight": 0.036896,
+      "overlap_weight": 0.036896
     },
     {
       "holding_symbol": "GOOGL",
-      "left_weight": 0.046555,
-      "right_weight": 0.028412,
-      "overlap_weight": 0.028412
+      "left_weight": 0.059727,
+      "right_weight": 0.033413,
+      "overlap_weight": 0.033413
+    },
+    {
+      "holding_symbol": "NET",
+      "left_weight": 0.042235,
+      "right_weight": 0.027848,
+      "overlap_weight": 0.027848
     }
   ]
 }

@@ -51,7 +51,7 @@
   ],
   "metrics": {
     "alpha": {
-      "value": 2.086,
+      "value": 2.078,
       "unit": "percent"
     },
     "annualized_volatility": {
@@ -75,7 +75,7 @@
       "unit": "ratio"
     },
     "total_return_since_inception": {
-      "value": 9.3063,
+      "value": 9.2996,
       "unit": "percent"
     },
     "tracking_error": {
@@ -86,7 +86,7 @@
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 27.6217,
+    "value": 27.62,
     "currency": "USD"
   },
   "trend": [
@@ -868,7 +868,7 @@
     },
     {
       "date": "2026-12-03",
-      "value": 109.31
+      "value": 109.3
     }
   ],
   "price_history": {
@@ -880,10 +880,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 577.0,
-    "average_volume_20d": 152233.85,
-    "average_dollar_volume_20d": 4201858.8189,
-    "relative_volume_20d": 0.0038,
+    "latest_volume": 600.0,
+    "average_volume_20d": 152235.0,
+    "average_dollar_volume_20d": 4201890.5328,
+    "relative_volume_20d": 0.0039,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -891,26 +891,12 @@
   "top_holdings": [
     {
       "etf_id": "US-PQUS",
-      "holding_symbol": "NVDA",
-      "holding_name": "NVIDIA Corp",
-      "weight": 0.0697713,
+      "holding_symbol": "AAPL",
+      "holding_name": "Apple Inc",
+      "weight": 0.08322,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
-      "holding_name_en": "NVIDIA Corp",
-      "holding_name_zh": "輝達",
-      "display_name": "輝達",
-      "display_label": "(NVDA)輝達",
-      "bilingual_name": "NVIDIA Corp（輝達）"
-    },
-    {
-      "etf_id": "US-PQUS",
-      "holding_symbol": "AAPL",
-      "holding_name": "Apple Inc",
-      "weight": 0.0676608,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 2,
       "holding_name_en": "Apple Inc",
       "holding_name_zh": "蘋果",
       "display_name": "蘋果",
@@ -921,10 +907,10 @@
       "etf_id": "US-PQUS",
       "holding_symbol": "MSFT",
       "holding_name": "Microsoft Corp",
-      "weight": 0.0537818,
+      "weight": 0.0549632,
       "as_of": null,
       "source": "yahoo",
-      "rank": 3,
+      "rank": 2,
       "holding_name_en": "Microsoft Corp",
       "holding_name_zh": "微軟",
       "display_name": "微軟",
@@ -933,40 +919,26 @@
     },
     {
       "etf_id": "US-PQUS",
-      "holding_symbol": "VOO",
-      "holding_name": "Vanguard S&P 500 ETF",
-      "weight": 0.047089,
+      "holding_symbol": "NVDA",
+      "holding_name": "NVIDIA Corp",
+      "weight": 0.0548835,
       "as_of": null,
       "source": "yahoo",
-      "rank": 4,
-      "holding_name_en": "Vanguard S&P 500 ETF",
-      "holding_name_zh": null,
-      "display_name": "Vanguard S&P 500 ETF",
-      "display_label": "(VOO)Vanguard S&P 500 ETF",
-      "bilingual_name": "Vanguard S&P 500 ETF"
-    },
-    {
-      "etf_id": "US-PQUS",
-      "holding_symbol": "IVV",
-      "holding_name": "iShares Core S&P 500 ETF",
-      "weight": 0.046687,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 5,
-      "holding_name_en": "iShares Core S&P 500 ETF",
-      "holding_name_zh": null,
-      "display_name": "iShares Core S&P 500 ETF",
-      "display_label": "(IVV)iShares Core S&P 500 ETF",
-      "bilingual_name": "iShares Core S&P 500 ETF"
+      "rank": 3,
+      "holding_name_en": "NVIDIA Corp",
+      "holding_name_zh": "輝達",
+      "display_name": "輝達",
+      "display_label": "(NVDA)輝達",
+      "bilingual_name": "NVIDIA Corp（輝達）"
     },
     {
       "etf_id": "US-PQUS",
       "holding_symbol": "AMZN",
       "holding_name": "Amazon.com Inc",
-      "weight": 0.0317928,
+      "weight": 0.0326424,
       "as_of": null,
       "source": "yahoo",
-      "rank": 6,
+      "rank": 4,
       "holding_name_en": "Amazon.com Inc",
       "holding_name_zh": "亞馬遜",
       "display_name": "亞馬遜",
@@ -975,26 +947,12 @@
     },
     {
       "etf_id": "US-PQUS",
-      "holding_symbol": "LLY",
-      "holding_name": "Eli Lilly and Co",
-      "weight": 0.027708,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 7,
-      "holding_name_en": "Eli Lilly and Co",
-      "holding_name_zh": null,
-      "display_name": "Eli Lilly and Co",
-      "display_label": "(LLY)Eli Lilly and Co",
-      "bilingual_name": "Eli Lilly and Co"
-    },
-    {
-      "etf_id": "US-PQUS",
       "holding_symbol": "BRK-B",
       "holding_name": "Berkshire Hathaway Inc Class B",
-      "weight": 0.02377,
+      "weight": 0.0252947,
       "as_of": null,
       "source": "yahoo",
-      "rank": 8,
+      "rank": 5,
       "holding_name_en": "Berkshire Hathaway Inc Class B",
       "holding_name_zh": null,
       "display_name": "Berkshire Hathaway Inc Class B",
@@ -1005,10 +963,10 @@
       "etf_id": "US-PQUS",
       "holding_symbol": "GOOGL",
       "holding_name": "Alphabet Inc Class A",
-      "weight": 0.0213759,
+      "weight": 0.0252176,
       "as_of": null,
       "source": "yahoo",
-      "rank": 9,
+      "rank": 6,
       "holding_name_en": "Alphabet Inc Class A",
       "holding_name_zh": "Alphabet A類股",
       "display_name": "Alphabet A類股",
@@ -1017,9 +975,51 @@
     },
     {
       "etf_id": "US-PQUS",
+      "holding_symbol": "GOOG",
+      "holding_name": "Alphabet Inc Class C",
+      "weight": 0.0222063,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 7,
+      "holding_name_en": "Alphabet Inc Class C",
+      "holding_name_zh": "Alphabet C類股",
+      "display_name": "Alphabet C類股",
+      "display_label": "(GOOG)Alphabet C類股",
+      "bilingual_name": "Alphabet Inc Class C（Alphabet C類股）"
+    },
+    {
+      "etf_id": "US-PQUS",
+      "holding_symbol": "LLY",
+      "holding_name": "Eli Lilly and Co",
+      "weight": 0.0221827,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 8,
+      "holding_name_en": "Eli Lilly and Co",
+      "holding_name_zh": null,
+      "display_name": "Eli Lilly and Co",
+      "display_label": "(LLY)Eli Lilly and Co",
+      "bilingual_name": "Eli Lilly and Co"
+    },
+    {
+      "etf_id": "US-PQUS",
+      "holding_symbol": "TSLA",
+      "holding_name": "Tesla Inc",
+      "weight": 0.021144,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 9,
+      "holding_name_en": "Tesla Inc",
+      "holding_name_zh": "特斯拉",
+      "display_name": "特斯拉",
+      "display_label": "(TSLA)特斯拉",
+      "bilingual_name": "Tesla Inc（特斯拉）"
+    },
+    {
+      "etf_id": "US-PQUS",
       "holding_symbol": "AVGO",
       "holding_name": "Broadcom Inc",
-      "weight": 0.0208643,
+      "weight": 0.0192074,
       "as_of": null,
       "source": "yahoo",
       "rank": 10,
@@ -1032,8 +1032,8 @@
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.410501,
-    "top_3_weight": 0.191214
+    "top_10_weight": 0.360962,
+    "top_3_weight": 0.193067
   },
   "research": {
     "tier": "context",

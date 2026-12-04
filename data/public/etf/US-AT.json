@@ -55,11 +55,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": -0.6184,
+      "value": -0.5969,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 40.9448,
+      "value": 40.9457,
       "unit": "percent"
     },
     "beta": {
@@ -79,18 +79,18 @@
       "unit": "ratio"
     },
     "total_return_since_inception": {
-      "value": -5.5601,
+      "value": -5.5555,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 25.4293,
+      "value": 25.4307,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 18.8691,
+    "value": 18.87,
     "currency": "USD"
   },
   "trend": [
@@ -336,10 +336,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 345.0,
-    "average_volume_20d": 3192.25,
-    "average_dollar_volume_20d": 55976.9914,
-    "relative_volume_20d": 0.1081,
+    "latest_volume": 300.0,
+    "average_volume_20d": 3190.0,
+    "average_dollar_volume_20d": 55934.5494,
+    "relative_volume_20d": 0.094,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -349,7 +349,7 @@
       "etf_id": "US-AT",
       "holding_symbol": "6954.T",
       "holding_name": "Fanuc Corp",
-      "weight": 0.0844645,
+      "weight": 0.080635,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -363,7 +363,7 @@
       "etf_id": "US-AT",
       "holding_symbol": "6273.T",
       "holding_name": "SMC Corp",
-      "weight": 0.0804686,
+      "weight": 0.0759024,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
@@ -377,7 +377,7 @@
       "etf_id": "US-AT",
       "holding_symbol": "RBC",
       "holding_name": "RBC Bearings Inc",
-      "weight": 0.0676814,
+      "weight": 0.0739232,
       "as_of": null,
       "source": "yahoo",
       "rank": 3,
@@ -389,26 +389,12 @@
     },
     {
       "etf_id": "US-AT",
-      "holding_symbol": "SKF-B.ST",
-      "holding_name": "SKF AB Class B",
-      "weight": 0.0658809,
+      "holding_symbol": "RRX",
+      "holding_name": "Regal Rexnord Corp",
+      "weight": 0.063577,
       "as_of": null,
       "source": "yahoo",
       "rank": 4,
-      "holding_name_en": "SKF AB Class B",
-      "holding_name_zh": null,
-      "display_name": "SKF AB Class B",
-      "display_label": "(SKF-B.ST)SKF AB Class B",
-      "bilingual_name": "SKF AB Class B"
-    },
-    {
-      "etf_id": "US-AT",
-      "holding_symbol": "RRX",
-      "holding_name": "Regal Rexnord Corp",
-      "weight": 0.0596934,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 5,
       "holding_name_en": "Regal Rexnord Corp",
       "holding_name_zh": null,
       "display_name": "Regal Rexnord Corp",
@@ -417,12 +403,54 @@
     },
     {
       "etf_id": "US-AT",
-      "holding_symbol": "TKR",
-      "holding_name": "The Timken Co",
-      "weight": 0.0523258,
+      "holding_symbol": "SKF-B.ST",
+      "holding_name": "SKF AB Class B",
+      "weight": 0.0610566,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 5,
+      "holding_name_en": "SKF AB Class B",
+      "holding_name_zh": null,
+      "display_name": "SKF AB Class B",
+      "display_label": "(SKF-B.ST)SKF AB Class B",
+      "bilingual_name": "SKF AB Class B"
+    },
+    {
+      "etf_id": "US-AT",
+      "holding_symbol": "277810.KQ",
+      "holding_name": "Rainbow Robotics Ordinary Shares",
+      "weight": 0.0520059,
       "as_of": null,
       "source": "yahoo",
       "rank": 6,
+      "holding_name_en": "Rainbow Robotics Ordinary Shares",
+      "holding_name_zh": null,
+      "display_name": "Rainbow Robotics Ordinary Shares",
+      "display_label": "(277810.KQ)Rainbow Robotics Ordinary Shares",
+      "bilingual_name": "Rainbow Robotics Ordinary Shares"
+    },
+    {
+      "etf_id": "US-AT",
+      "holding_symbol": "300124.SZ",
+      "holding_name": "Shenzhen Inovance Technology Co Ltd Class A",
+      "weight": 0.0509739,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 7,
+      "holding_name_en": "Shenzhen Inovance Technology Co Ltd Class A",
+      "holding_name_zh": null,
+      "display_name": "Shenzhen Inovance Technology Co Ltd Class A",
+      "display_label": "(300124.SZ)Shenzhen Inovance Technology Co Ltd Class A",
+      "bilingual_name": "Shenzhen Inovance Technology Co Ltd Class A"
+    },
+    {
+      "etf_id": "US-AT",
+      "holding_symbol": "TKR",
+      "holding_name": "The Timken Co",
+      "weight": 0.0503223,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 8,
       "holding_name_en": "The Timken Co",
       "holding_name_zh": null,
       "display_name": "The Timken Co",
@@ -433,10 +461,10 @@
       "etf_id": "US-AT",
       "holding_symbol": "6594.T",
       "holding_name": "Nidec Corp",
-      "weight": 0.0520975,
+      "weight": 0.047017,
       "as_of": null,
       "source": "yahoo",
-      "rank": 7,
+      "rank": 9,
       "holding_name_en": "Nidec Corp",
       "holding_name_zh": null,
       "display_name": "Nidec Corp",
@@ -445,51 +473,23 @@
     },
     {
       "etf_id": "US-AT",
-      "holding_symbol": "300124.SZ",
-      "holding_name": "Shenzhen Inovance Technology Co Ltd Class A",
-      "weight": 0.0496473,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 8,
-      "holding_name_en": "Shenzhen Inovance Technology Co Ltd Class A",
-      "holding_name_zh": null,
-      "display_name": "Shenzhen Inovance Technology Co Ltd Class A",
-      "display_label": "(300124.SZ)Shenzhen Inovance Technology Co Ltd Class A",
-      "bilingual_name": "Shenzhen Inovance Technology Co Ltd Class A"
-    },
-    {
-      "etf_id": "US-AT",
       "holding_symbol": "MOG-A",
       "holding_name": "Moog Inc Class A",
-      "weight": 0.0475452,
+      "weight": 0.0466174,
       "as_of": null,
       "source": "yahoo",
-      "rank": 9,
+      "rank": 10,
       "holding_name_en": "Moog Inc Class A",
       "holding_name_zh": null,
       "display_name": "Moog Inc Class A",
       "display_label": "(MOG-A)Moog Inc Class A",
       "bilingual_name": "Moog Inc Class A"
-    },
-    {
-      "etf_id": "US-AT",
-      "holding_symbol": "2049.TW",
-      "holding_name": "Hiwin Technologies Corp",
-      "weight": 0.043456,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 10,
-      "holding_name_en": "Hiwin Technologies Corp",
-      "holding_name_zh": null,
-      "display_name": "Hiwin Technologies Corp",
-      "display_label": "(2049.TW)Hiwin Technologies Corp",
-      "bilingual_name": "Hiwin Technologies Corp"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.603261,
-    "top_3_weight": 0.232615
+    "top_10_weight": 0.602031,
+    "top_3_weight": 0.230461
   },
   "research": {
     "tier": "context",

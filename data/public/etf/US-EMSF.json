@@ -51,15 +51,15 @@
   ],
   "metrics": {
     "alpha": {
-      "value": 8.7562,
+      "value": 8.7571,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": 23.0127,
+      "value": 23.0138,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 33.1478,
+      "value": 33.1479,
       "unit": "percent"
     },
     "beta": {
@@ -79,7 +79,7 @@
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": 23.0127,
+      "value": 23.0138,
       "unit": "percent"
     },
     "tracking_error": {
@@ -90,7 +90,7 @@
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 34.3237,
+    "value": 34.324,
     "currency": "USD"
   },
   "trend": [
@@ -3128,10 +3128,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 7876.0,
-    "average_volume_20d": 17243.8,
-    "average_dollar_volume_20d": 568940.8924,
-    "relative_volume_20d": 0.4567,
+    "latest_volume": 7900.0,
+    "average_volume_20d": 17245.0,
+    "average_dollar_volume_20d": 568982.1999,
+    "relative_volume_20d": 0.4581,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -3141,7 +3141,7 @@
       "etf_id": "US-EMSF",
       "holding_symbol": "2330.TW",
       "holding_name": "Taiwan Semiconductor Manufacturing Co Ltd",
-      "weight": 0.0988346,
+      "weight": 0.0914829,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -3155,7 +3155,7 @@
       "etf_id": "US-EMSF",
       "holding_symbol": "005930.KQ",
       "holding_name": "Samsung Electronics Co Ltd",
-      "weight": 0.07313021,
+      "weight": 0.0624714,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
@@ -3169,7 +3169,7 @@
       "etf_id": "US-EMSF",
       "holding_symbol": "402340.KQ",
       "holding_name": "SK Square",
-      "weight": 0.0516682,
+      "weight": 0.0444842,
       "as_of": null,
       "source": "yahoo",
       "rank": 3,
@@ -3181,40 +3181,12 @@
     },
     {
       "etf_id": "US-EMSF",
-      "holding_symbol": "2383.TW",
-      "holding_name": "Elite Material Co Ltd",
-      "weight": 0.0361034,
+      "holding_symbol": "BANDHANBNK.BO",
+      "holding_name": "Bandhan Bank Ltd",
+      "weight": 0.0401453,
       "as_of": null,
       "source": "yahoo",
       "rank": 4,
-      "holding_name_en": "Elite Material Co Ltd",
-      "holding_name_zh": "台光電",
-      "display_name": "台光電",
-      "display_label": "(2383.TW)台光電",
-      "bilingual_name": "Elite Material Co Ltd（台光電）"
-    },
-    {
-      "etf_id": "US-EMSF",
-      "holding_symbol": "9988.HK",
-      "holding_name": "Alibaba Group Holding Ltd Ordinary Shares",
-      "weight": 0.0359077,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 5,
-      "holding_name_en": "Alibaba Group Holding Ltd Ordinary Shares",
-      "holding_name_zh": null,
-      "display_name": "Alibaba Group Holding Ltd Ordinary Shares",
-      "display_label": "(9988.HK)Alibaba Group Holding Ltd Ordinary Shares",
-      "bilingual_name": "Alibaba Group Holding Ltd Ordinary Shares"
-    },
-    {
-      "etf_id": "US-EMSF",
-      "holding_symbol": "BANDHANBNK.BO",
-      "holding_name": "Bandhan Bank Ltd",
-      "weight": 0.0357289,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 6,
       "holding_name_en": "Bandhan Bank Ltd",
       "holding_name_zh": null,
       "display_name": "Bandhan Bank Ltd",
@@ -3223,9 +3195,37 @@
     },
     {
       "etf_id": "US-EMSF",
+      "holding_symbol": "MARICO.BO",
+      "holding_name": "Marico Ltd",
+      "weight": 0.0391549,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 5,
+      "holding_name_en": "Marico Ltd",
+      "holding_name_zh": null,
+      "display_name": "Marico Ltd",
+      "display_label": "(MARICO.BO)Marico Ltd",
+      "bilingual_name": "Marico Ltd"
+    },
+    {
+      "etf_id": "US-EMSF",
+      "holding_symbol": "9988.HK",
+      "holding_name": "Alibaba Group Holding Ltd Ordinary Shares",
+      "weight": 0.0328969,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 6,
+      "holding_name_en": "Alibaba Group Holding Ltd Ordinary Shares",
+      "holding_name_zh": null,
+      "display_name": "Alibaba Group Holding Ltd Ordinary Shares",
+      "display_label": "(9988.HK)Alibaba Group Holding Ltd Ordinary Shares",
+      "bilingual_name": "Alibaba Group Holding Ltd Ordinary Shares"
+    },
+    {
+      "etf_id": "US-EMSF",
       "holding_symbol": "084370.KQ",
       "holding_name": "Eugene Technology Co Ltd",
-      "weight": 0.0356057,
+      "weight": 0.0273778,
       "as_of": null,
       "source": "yahoo",
       "rank": 7,
@@ -3237,51 +3237,51 @@
     },
     {
       "etf_id": "US-EMSF",
-      "holding_symbol": "MARICO.BO",
-      "holding_name": "Marico Ltd",
-      "weight": 0.0334095,
+      "holding_symbol": "2383.TW",
+      "holding_name": "Elite Material Co Ltd",
+      "weight": 0.0259166,
       "as_of": null,
       "source": "yahoo",
       "rank": 8,
-      "holding_name_en": "Marico Ltd",
+      "holding_name_en": "Elite Material Co Ltd",
+      "holding_name_zh": "台光電",
+      "display_name": "台光電",
+      "display_label": "(2383.TW)台光電",
+      "bilingual_name": "Elite Material Co Ltd（台光電）"
+    },
+    {
+      "etf_id": "US-EMSF",
+      "holding_symbol": "LENSKART.NS",
+      "holding_name": "Lenskart Solutions Ltd",
+      "weight": 0.024018,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 9,
+      "holding_name_en": "Lenskart Solutions Ltd",
       "holding_name_zh": null,
-      "display_name": "Marico Ltd",
-      "display_label": "(MARICO.BO)Marico Ltd",
-      "bilingual_name": "Marico Ltd"
+      "display_name": "Lenskart Solutions Ltd",
+      "display_label": "(LENSKART.NS)Lenskart Solutions Ltd",
+      "bilingual_name": "Lenskart Solutions Ltd"
     },
     {
       "etf_id": "US-EMSF",
       "holding_symbol": "5904.TWO",
       "holding_name": "Poya International Co Ltd",
-      "weight": 0.0231913,
+      "weight": 0.0217742,
       "as_of": null,
       "source": "yahoo",
-      "rank": 9,
+      "rank": 10,
       "holding_name_en": "Poya International Co Ltd",
       "holding_name_zh": null,
       "display_name": "Poya International Co Ltd",
       "display_label": "(5904.TWO)Poya International Co Ltd",
       "bilingual_name": "Poya International Co Ltd"
-    },
-    {
-      "etf_id": "US-EMSF",
-      "holding_symbol": "TPEIR.AT",
-      "holding_name": "Piraeus Bank SA",
-      "weight": 0.0219282,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 10,
-      "holding_name_en": "Piraeus Bank SA",
-      "holding_name_zh": null,
-      "display_name": "Piraeus Bank SA",
-      "display_label": "(TPEIR.AT)Piraeus Bank SA",
-      "bilingual_name": "Piraeus Bank SA"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.445508,
-    "top_3_weight": 0.223633
+    "top_10_weight": 0.409722,
+    "top_3_weight": 0.198439
   },
   "research": {
     "tier": "context",

@@ -59,11 +59,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": 15.2012,
+      "value": 14.7281,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 12.0054,
+      "value": 11.9865,
       "unit": "percent"
     },
     "beta": {
@@ -71,7 +71,7 @@
       "unit": "ratio"
     },
     "data_years": {
-      "value": 0.8849,
+      "value": 0.8889,
       "unit": "years"
     },
     "max_drawdown": {
@@ -83,18 +83,18 @@
       "unit": "ratio"
     },
     "total_return_since_inception": {
-      "value": 15.8187,
+      "value": 15.4151,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 16.6537,
+      "value": 16.6222,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
-    "date": "2026-12-02",
-    "value": 28.696,
+    "date": "2026-12-03",
+    "value": 28.596,
     "currency": "USD"
   },
   "trend": [
@@ -989,20 +989,24 @@
     {
       "date": "2026-12-02",
       "value": 115.82
+    },
+    {
+      "date": "2026-12-03",
+      "value": 115.42
     }
   ],
   "price_history": {
     "first_date": "2026-01-14",
-    "last_date": "2026-12-02",
-    "observations": 223,
+    "last_date": "2026-12-03",
+    "observations": 224,
     "one_year_eligible": false,
     "status": "insufficient_history"
   },
   "liquidity": {
-    "as_of": "2026-12-02",
+    "as_of": "2026-12-03",
     "latest_volume": 100.0,
     "average_volume_20d": 890.0,
-    "average_dollar_volume_20d": 25490.6998,
+    "average_dollar_volume_20d": 25486.6998,
     "relative_volume_20d": 0.1124,
     "currency": "USD",
     "volume_unit": "shares",
@@ -1013,7 +1017,7 @@
       "etf_id": "US-QFHD",
       "holding_symbol": "PFE",
       "holding_name": "Pfizer Inc",
-      "weight": 0.0431405,
+      "weight": 0.0406346,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -1027,7 +1031,7 @@
       "etf_id": "US-QFHD",
       "holding_symbol": "BMY",
       "holding_name": "Bristol-Myers Squibb Co",
-      "weight": 0.0252329,
+      "weight": 0.0252534,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
@@ -1041,7 +1045,7 @@
       "etf_id": "US-QFHD",
       "holding_symbol": "ZTS",
       "holding_name": "Zoetis Inc Class A",
-      "weight": 0.0220646,
+      "weight": 0.0225574,
       "as_of": null,
       "source": "yahoo",
       "rank": 3,
@@ -1053,12 +1057,26 @@
     },
     {
       "etf_id": "US-QFHD",
-      "holding_symbol": "PRU",
-      "holding_name": "Prudential Financial Inc",
-      "weight": 0.0200697,
+      "holding_symbol": "CLX",
+      "holding_name": "Clorox Co",
+      "weight": 0.021028,
       "as_of": null,
       "source": "yahoo",
       "rank": 4,
+      "holding_name_en": "Clorox Co",
+      "holding_name_zh": null,
+      "display_name": "Clorox Co",
+      "display_label": "(CLX)Clorox Co",
+      "bilingual_name": "Clorox Co"
+    },
+    {
+      "etf_id": "US-QFHD",
+      "holding_symbol": "PRU",
+      "holding_name": "Prudential Financial Inc",
+      "weight": 0.0209547,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 5,
       "holding_name_en": "Prudential Financial Inc",
       "holding_name_zh": null,
       "display_name": "Prudential Financial Inc",
@@ -1069,10 +1087,10 @@
       "etf_id": "US-QFHD",
       "holding_symbol": "AMGN",
       "holding_name": "Amgen Inc",
-      "weight": 0.0194691,
+      "weight": 0.0195247,
       "as_of": null,
       "source": "yahoo",
-      "rank": 5,
+      "rank": 6,
       "holding_name_en": "Amgen Inc",
       "holding_name_zh": "安進",
       "display_name": "安進",
@@ -1081,26 +1099,26 @@
     },
     {
       "etf_id": "US-QFHD",
-      "holding_symbol": "ABT",
-      "holding_name": "Abbott Laboratories",
-      "weight": 0.0177474,
+      "holding_symbol": "CMCSA",
+      "holding_name": "Comcast Corp Class A",
+      "weight": 0.0188847,
       "as_of": null,
       "source": "yahoo",
-      "rank": 6,
-      "holding_name_en": "Abbott Laboratories",
+      "rank": 7,
+      "holding_name_en": "Comcast Corp Class A",
       "holding_name_zh": null,
-      "display_name": "Abbott Laboratories",
-      "display_label": "(ABT)Abbott Laboratories",
-      "bilingual_name": "Abbott Laboratories"
+      "display_name": "Comcast Corp Class A",
+      "display_label": "(CMCSA)Comcast Corp Class A",
+      "bilingual_name": "Comcast Corp Class A"
     },
     {
       "etf_id": "US-QFHD",
       "holding_symbol": "GILD",
       "holding_name": "Gilead Sciences Inc",
-      "weight": 0.0175298,
+      "weight": 0.0180128,
       "as_of": null,
       "source": "yahoo",
-      "rank": 7,
+      "rank": 8,
       "holding_name_en": "Gilead Sciences Inc",
       "holding_name_zh": null,
       "display_name": "Gilead Sciences Inc",
@@ -1109,51 +1127,37 @@
     },
     {
       "etf_id": "US-QFHD",
-      "holding_symbol": "GIS",
-      "holding_name": "General Mills Inc",
-      "weight": 0.0174306,
+      "holding_symbol": "ABT",
+      "holding_name": "Abbott Laboratories",
+      "weight": 0.0177843,
       "as_of": null,
       "source": "yahoo",
-      "rank": 8,
+      "rank": 9,
+      "holding_name_en": "Abbott Laboratories",
+      "holding_name_zh": null,
+      "display_name": "Abbott Laboratories",
+      "display_label": "(ABT)Abbott Laboratories",
+      "bilingual_name": "Abbott Laboratories"
+    },
+    {
+      "etf_id": "US-QFHD",
+      "holding_symbol": "GIS",
+      "holding_name": "General Mills Inc",
+      "weight": 0.0175123,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 10,
       "holding_name_en": "General Mills Inc",
       "holding_name_zh": null,
       "display_name": "General Mills Inc",
       "display_label": "(GIS)General Mills Inc",
       "bilingual_name": "General Mills Inc"
-    },
-    {
-      "etf_id": "US-QFHD",
-      "holding_symbol": "LYB",
-      "holding_name": "LyondellBasell Industries NV Class A",
-      "weight": 0.0172061,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 9,
-      "holding_name_en": "LyondellBasell Industries NV Class A",
-      "holding_name_zh": null,
-      "display_name": "LyondellBasell Industries NV Class A",
-      "display_label": "(LYB)LyondellBasell Industries NV Class A",
-      "bilingual_name": "LyondellBasell Industries NV Class A"
-    },
-    {
-      "etf_id": "US-QFHD",
-      "holding_symbol": "CMCSA",
-      "holding_name": "Comcast Corp Class A",
-      "weight": 0.0170981,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 10,
-      "holding_name_en": "Comcast Corp Class A",
-      "holding_name_zh": null,
-      "display_name": "Comcast Corp Class A",
-      "display_label": "(CMCSA)Comcast Corp Class A",
-      "bilingual_name": "Comcast Corp Class A"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.216989,
-    "top_3_weight": 0.090438
+    "top_10_weight": 0.222147,
+    "top_3_weight": 0.088445
   },
   "research": {
     "tier": "context",

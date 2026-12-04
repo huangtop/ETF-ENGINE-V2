@@ -59,11 +59,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": -15.2207,
+      "value": -15.2204,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": -5.8013,
+      "value": -5.8011,
       "unit": "percent"
     },
     "annualized_volatility": {
@@ -87,18 +87,18 @@
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": -5.8013,
+      "value": -5.8011,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 13.0717,
+      "value": 13.0718,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 44.6539,
+    "value": 44.654,
     "currency": "USD"
   },
   "trend": [
@@ -3136,10 +3136,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 26833.0,
-    "average_volume_20d": 20906.65,
-    "average_dollar_volume_20d": 893445.6467,
-    "relative_volume_20d": 1.2835,
+    "latest_volume": 26800.0,
+    "average_volume_20d": 20905.0,
+    "average_dollar_volume_20d": 893372.1006,
+    "relative_volume_20d": 1.282,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -3147,23 +3147,23 @@
   "top_holdings": [
     {
       "etf_id": "US-NUMG",
-      "holding_symbol": "LITE",
-      "holding_name": "Lumentum Holdings Inc",
-      "weight": 0.0426667,
+      "holding_symbol": "IDXX",
+      "holding_name": "IDEXX Laboratories Inc",
+      "weight": 0.0424012,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
-      "holding_name_en": "Lumentum Holdings Inc",
+      "holding_name_en": "IDEXX Laboratories Inc",
       "holding_name_zh": null,
-      "display_name": "Lumentum Holdings Inc",
-      "display_label": "(LITE)Lumentum Holdings Inc",
-      "bilingual_name": "Lumentum Holdings Inc"
+      "display_name": "IDEXX Laboratories Inc",
+      "display_label": "(IDXX)IDEXX Laboratories Inc",
+      "bilingual_name": "IDEXX Laboratories Inc"
     },
     {
       "etf_id": "US-NUMG",
       "holding_symbol": "VEEV",
       "holding_name": "Veeva Systems Inc Class A",
-      "weight": 0.0371175,
+      "weight": 0.0323332,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
@@ -3175,82 +3175,12 @@
     },
     {
       "etf_id": "US-NUMG",
-      "holding_symbol": "IDXX",
-      "holding_name": "IDEXX Laboratories Inc",
-      "weight": 0.0320076,
+      "holding_symbol": "ZS",
+      "holding_name": "Zscaler Inc",
+      "weight": 0.0315627,
       "as_of": null,
       "source": "yahoo",
       "rank": 3,
-      "holding_name_en": "IDEXX Laboratories Inc",
-      "holding_name_zh": null,
-      "display_name": "IDEXX Laboratories Inc",
-      "display_label": "(IDXX)IDEXX Laboratories Inc",
-      "bilingual_name": "IDEXX Laboratories Inc"
-    },
-    {
-      "etf_id": "US-NUMG",
-      "holding_symbol": "CIEN",
-      "holding_name": "Ciena Corp",
-      "weight": 0.030928,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 4,
-      "holding_name_en": "Ciena Corp",
-      "holding_name_zh": null,
-      "display_name": "Ciena Corp",
-      "display_label": "(CIEN)Ciena Corp",
-      "bilingual_name": "Ciena Corp"
-    },
-    {
-      "etf_id": "US-NUMG",
-      "holding_symbol": "FIX",
-      "holding_name": "Comfort Systems USA Inc",
-      "weight": 0.0289962,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 5,
-      "holding_name_en": "Comfort Systems USA Inc",
-      "holding_name_zh": null,
-      "display_name": "Comfort Systems USA Inc",
-      "display_label": "(FIX)Comfort Systems USA Inc",
-      "bilingual_name": "Comfort Systems USA Inc"
-    },
-    {
-      "etf_id": "US-NUMG",
-      "holding_symbol": "ULTA",
-      "holding_name": "Ulta Beauty Inc",
-      "weight": 0.0286149,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 6,
-      "holding_name_en": "Ulta Beauty Inc",
-      "holding_name_zh": null,
-      "display_name": "Ulta Beauty Inc",
-      "display_label": "(ULTA)Ulta Beauty Inc",
-      "bilingual_name": "Ulta Beauty Inc"
-    },
-    {
-      "etf_id": "US-NUMG",
-      "holding_symbol": "KEYS",
-      "holding_name": "Keysight Technologies Inc",
-      "weight": 0.0281074,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 7,
-      "holding_name_en": "Keysight Technologies Inc",
-      "holding_name_zh": null,
-      "display_name": "Keysight Technologies Inc",
-      "display_label": "(KEYS)Keysight Technologies Inc",
-      "bilingual_name": "Keysight Technologies Inc"
-    },
-    {
-      "etf_id": "US-NUMG",
-      "holding_symbol": "ZS",
-      "holding_name": "Zscaler Inc",
-      "weight": 0.0279995,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 8,
       "holding_name_en": "Zscaler Inc",
       "holding_name_zh": null,
       "display_name": "Zscaler Inc",
@@ -3259,37 +3189,107 @@
     },
     {
       "etf_id": "US-NUMG",
-      "holding_symbol": "TEAM",
-      "holding_name": "Atlassian Corp Class A",
-      "weight": 0.0278381,
+      "holding_symbol": "RBLX",
+      "holding_name": "Roblox Corp Ordinary Shares - Class A",
+      "weight": 0.0305906,
       "as_of": null,
       "source": "yahoo",
-      "rank": 9,
-      "holding_name_en": "Atlassian Corp Class A",
+      "rank": 4,
+      "holding_name_en": "Roblox Corp Ordinary Shares - Class A",
       "holding_name_zh": null,
-      "display_name": "Atlassian Corp Class A",
-      "display_label": "(TEAM)Atlassian Corp Class A",
-      "bilingual_name": "Atlassian Corp Class A"
+      "display_name": "Roblox Corp Ordinary Shares - Class A",
+      "display_label": "(RBLX)Roblox Corp Ordinary Shares - Class A",
+      "bilingual_name": "Roblox Corp Ordinary Shares - Class A"
+    },
+    {
+      "etf_id": "US-NUMG",
+      "holding_symbol": "ULTA",
+      "holding_name": "Ulta Beauty Inc",
+      "weight": 0.0298904,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 5,
+      "holding_name_en": "Ulta Beauty Inc",
+      "holding_name_zh": null,
+      "display_name": "Ulta Beauty Inc",
+      "display_label": "(ULTA)Ulta Beauty Inc",
+      "bilingual_name": "Ulta Beauty Inc"
     },
     {
       "etf_id": "US-NUMG",
       "holding_symbol": "RMD",
       "holding_name": "ResMed Inc",
-      "weight": 0.0277264,
+      "weight": 0.0296962,
       "as_of": null,
       "source": "yahoo",
-      "rank": 10,
+      "rank": 6,
       "holding_name_en": "ResMed Inc",
       "holding_name_zh": null,
       "display_name": "ResMed Inc",
       "display_label": "(RMD)ResMed Inc",
       "bilingual_name": "ResMed Inc"
+    },
+    {
+      "etf_id": "US-NUMG",
+      "holding_symbol": "GWW",
+      "holding_name": "W.W. Grainger Inc",
+      "weight": 0.0295268,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 7,
+      "holding_name_en": "W.W. Grainger Inc",
+      "holding_name_zh": null,
+      "display_name": "W.W. Grainger Inc",
+      "display_label": "(GWW)W.W. Grainger Inc",
+      "bilingual_name": "W.W. Grainger Inc"
+    },
+    {
+      "etf_id": "US-NUMG",
+      "holding_symbol": "LITE",
+      "holding_name": "Lumentum Holdings Inc",
+      "weight": 0.0287599,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 8,
+      "holding_name_en": "Lumentum Holdings Inc",
+      "holding_name_zh": null,
+      "display_name": "Lumentum Holdings Inc",
+      "display_label": "(LITE)Lumentum Holdings Inc",
+      "bilingual_name": "Lumentum Holdings Inc"
+    },
+    {
+      "etf_id": "US-NUMG",
+      "holding_symbol": "FIX",
+      "holding_name": "Comfort Systems USA Inc",
+      "weight": 0.0279441,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 9,
+      "holding_name_en": "Comfort Systems USA Inc",
+      "holding_name_zh": null,
+      "display_name": "Comfort Systems USA Inc",
+      "display_label": "(FIX)Comfort Systems USA Inc",
+      "bilingual_name": "Comfort Systems USA Inc"
+    },
+    {
+      "etf_id": "US-NUMG",
+      "holding_symbol": "CIEN",
+      "holding_name": "Ciena Corp",
+      "weight": 0.0274446,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 10,
+      "holding_name_en": "Ciena Corp",
+      "holding_name_zh": null,
+      "display_name": "Ciena Corp",
+      "display_label": "(CIEN)Ciena Corp",
+      "bilingual_name": "Ciena Corp"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.312002,
-    "top_3_weight": 0.111792
+    "top_10_weight": 0.31015,
+    "top_3_weight": 0.106297
   },
   "research": {
     "tier": "context",

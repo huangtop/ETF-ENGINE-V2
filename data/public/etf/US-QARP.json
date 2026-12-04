@@ -55,11 +55,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": 9.6299,
+      "value": 9.6298,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": 16.4858,
+      "value": 16.4856,
       "unit": "percent"
     },
     "annualized_volatility": {
@@ -83,7 +83,7 @@
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": 16.4858,
+      "value": 16.4856,
       "unit": "percent"
     },
     "tracking_error": {
@@ -94,7 +94,7 @@
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 68.1141,
+    "value": 68.114,
     "currency": "USD"
   },
   "trend": [
@@ -3132,10 +3132,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 52578.0,
-    "average_volume_20d": 5353.9,
-    "average_dollar_volume_20d": 362489.4636,
-    "relative_volume_20d": 9.8205,
+    "latest_volume": 52600.0,
+    "average_volume_20d": 5355.0,
+    "average_dollar_volume_20d": 362564.1283,
+    "relative_volume_20d": 9.8226,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -3145,7 +3145,7 @@
       "etf_id": "US-QARP",
       "holding_symbol": "AAPL",
       "holding_name": "Apple Inc",
-      "weight": 0.0550025,
+      "weight": 0.0566208,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -3159,7 +3159,7 @@
       "etf_id": "US-QARP",
       "holding_symbol": "MSFT",
       "holding_name": "Microsoft Corp",
-      "weight": 0.0502081,
+      "weight": 0.0468148,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
@@ -3173,7 +3173,7 @@
       "etf_id": "US-QARP",
       "holding_symbol": "META",
       "holding_name": "Meta Platforms Inc Class A",
-      "weight": 0.0400229,
+      "weight": 0.0411917,
       "as_of": null,
       "source": "yahoo",
       "rank": 3,
@@ -3187,7 +3187,7 @@
       "etf_id": "US-QARP",
       "holding_symbol": "BRK-B",
       "holding_name": "Berkshire Hathaway Inc Class B",
-      "weight": 0.0316029,
+      "weight": 0.0339684,
       "as_of": null,
       "source": "yahoo",
       "rank": 4,
@@ -3201,7 +3201,7 @@
       "etf_id": "US-QARP",
       "holding_symbol": "XOM",
       "holding_name": "ExxonMobil Holdings Corp",
-      "weight": 0.0274845,
+      "weight": 0.0245723,
       "as_of": null,
       "source": "yahoo",
       "rank": 5,
@@ -3213,23 +3213,23 @@
     },
     {
       "etf_id": "US-QARP",
-      "holding_symbol": "NVDA",
-      "holding_name": "NVIDIA Corp",
-      "weight": 0.025999,
+      "holding_symbol": "WMT",
+      "holding_name": "Walmart Inc",
+      "weight": 0.0242322,
       "as_of": null,
       "source": "yahoo",
       "rank": 6,
-      "holding_name_en": "NVIDIA Corp",
-      "holding_name_zh": "輝達",
-      "display_name": "輝達",
-      "display_label": "(NVDA)輝達",
-      "bilingual_name": "NVIDIA Corp（輝達）"
+      "holding_name_en": "Walmart Inc",
+      "holding_name_zh": null,
+      "display_name": "Walmart Inc",
+      "display_label": "(WMT)Walmart Inc",
+      "bilingual_name": "Walmart Inc"
     },
     {
       "etf_id": "US-QARP",
       "holding_symbol": "V",
       "holding_name": "Visa Inc Class A",
-      "weight": 0.0226489,
+      "weight": 0.0239971,
       "as_of": null,
       "source": "yahoo",
       "rank": 7,
@@ -3243,7 +3243,7 @@
       "etf_id": "US-QARP",
       "holding_symbol": "JNJ",
       "holding_name": "Johnson & Johnson",
-      "weight": 0.0225927,
+      "weight": 0.0225689,
       "as_of": null,
       "source": "yahoo",
       "rank": 8,
@@ -3255,37 +3255,37 @@
     },
     {
       "etf_id": "US-QARP",
-      "holding_symbol": "WMT",
-      "holding_name": "Walmart Inc",
-      "weight": 0.0222695,
+      "holding_symbol": "AMZN",
+      "holding_name": "Amazon.com Inc",
+      "weight": 0.0213964,
       "as_of": null,
       "source": "yahoo",
       "rank": 9,
-      "holding_name_en": "Walmart Inc",
-      "holding_name_zh": null,
-      "display_name": "Walmart Inc",
-      "display_label": "(WMT)Walmart Inc",
-      "bilingual_name": "Walmart Inc"
-    },
-    {
-      "etf_id": "US-QARP",
-      "holding_symbol": "AMZN",
-      "holding_name": "Amazon.com Inc",
-      "weight": 0.0198706,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 10,
       "holding_name_en": "Amazon.com Inc",
       "holding_name_zh": "亞馬遜",
       "display_name": "亞馬遜",
       "display_label": "(AMZN)亞馬遜",
       "bilingual_name": "Amazon.com Inc（亞馬遜）"
+    },
+    {
+      "etf_id": "US-QARP",
+      "holding_symbol": "COST",
+      "holding_name": "Costco Wholesale Corp",
+      "weight": 0.0204247,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 10,
+      "holding_name_en": "Costco Wholesale Corp",
+      "holding_name_zh": null,
+      "display_name": "Costco Wholesale Corp",
+      "display_label": "(COST)Costco Wholesale Corp",
+      "bilingual_name": "Costco Wholesale Corp"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.317702,
-    "top_3_weight": 0.145234
+    "top_10_weight": 0.315787,
+    "top_3_weight": 0.144627
   },
   "research": {
     "tier": "context",

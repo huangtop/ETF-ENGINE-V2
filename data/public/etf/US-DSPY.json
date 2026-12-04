@@ -55,11 +55,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": 4.5479,
+      "value": 4.5476,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": 13.0971,
+      "value": 13.0968,
       "unit": "percent"
     },
     "annualized_volatility": {
@@ -83,7 +83,7 @@
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": 13.0971,
+      "value": 13.0968,
       "unit": "percent"
     },
     "tracking_error": {
@@ -94,7 +94,7 @@
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 65.2832,
+    "value": 65.283,
     "currency": "USD"
   },
   "trend": [
@@ -1792,10 +1792,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 2445.0,
-    "average_volume_20d": 11827.25,
-    "average_dollar_volume_20d": 759726.1739,
-    "relative_volume_20d": 0.2067,
+    "latest_volume": 2400.0,
+    "average_volume_20d": 11825.0,
+    "average_dollar_volume_20d": 759579.262,
+    "relative_volume_20d": 0.203,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -1803,26 +1803,12 @@
   "top_holdings": [
     {
       "etf_id": "US-DSPY",
-      "holding_symbol": "NVDA",
-      "holding_name": "NVIDIA Corp",
-      "weight": 0.0385813,
+      "holding_symbol": "AAPL",
+      "holding_name": "Apple Inc",
+      "weight": 0.0361322,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
-      "holding_name_en": "NVIDIA Corp",
-      "holding_name_zh": "輝達",
-      "display_name": "輝達",
-      "display_label": "(NVDA)輝達",
-      "bilingual_name": "NVIDIA Corp（輝達）"
-    },
-    {
-      "etf_id": "US-DSPY",
-      "holding_symbol": "AAPL",
-      "holding_name": "Apple Inc",
-      "weight": 0.0342843,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 2,
       "holding_name_en": "Apple Inc",
       "holding_name_zh": "蘋果",
       "display_name": "蘋果",
@@ -1831,9 +1817,23 @@
     },
     {
       "etf_id": "US-DSPY",
+      "holding_symbol": "NVDA",
+      "holding_name": "NVIDIA Corp",
+      "weight": 0.0295099,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 2,
+      "holding_name_en": "NVIDIA Corp",
+      "holding_name_zh": "輝達",
+      "display_name": "輝達",
+      "display_label": "(NVDA)輝達",
+      "bilingual_name": "NVIDIA Corp（輝達）"
+    },
+    {
+      "etf_id": "US-DSPY",
       "holding_symbol": "MSFT",
       "holding_name": "Microsoft Corp",
-      "weight": 0.0258491,
+      "weight": 0.0247555,
       "as_of": null,
       "source": "yahoo",
       "rank": 3,
@@ -1847,7 +1847,7 @@
       "etf_id": "US-DSPY",
       "holding_symbol": "AMZN",
       "holding_name": "Amazon.com Inc",
-      "weight": 0.0192199,
+      "weight": 0.0212278,
       "as_of": null,
       "source": "yahoo",
       "rank": 4,
@@ -1859,26 +1859,12 @@
     },
     {
       "etf_id": "US-DSPY",
-      "holding_symbol": "AVGO",
-      "holding_name": "Broadcom Inc",
-      "weight": 0.0165917,
+      "holding_symbol": "META",
+      "holding_name": "Meta Platforms Inc Class A",
+      "weight": 0.016959,
       "as_of": null,
       "source": "yahoo",
       "rank": 5,
-      "holding_name_en": "Broadcom Inc",
-      "holding_name_zh": "博通",
-      "display_name": "博通",
-      "display_label": "(AVGO)博通",
-      "bilingual_name": "Broadcom Inc（博通）"
-    },
-    {
-      "etf_id": "US-DSPY",
-      "holding_symbol": "META",
-      "holding_name": "Meta Platforms Inc Class A",
-      "weight": 0.0160474,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 6,
       "holding_name_en": "Meta Platforms Inc Class A",
       "holding_name_zh": "Meta Platforms",
       "display_name": "Meta Platforms",
@@ -1889,10 +1875,10 @@
       "etf_id": "US-DSPY",
       "holding_symbol": "TSLA",
       "holding_name": "Tesla Inc",
-      "weight": 0.0159552,
+      "weight": 0.0169397,
       "as_of": null,
       "source": "yahoo",
-      "rank": 7,
+      "rank": 6,
       "holding_name_en": "Tesla Inc",
       "holding_name_zh": "特斯拉",
       "display_name": "特斯拉",
@@ -1901,26 +1887,26 @@
     },
     {
       "etf_id": "US-DSPY",
-      "holding_symbol": "LLY",
-      "holding_name": "Eli Lilly and Co",
-      "weight": 0.0157272,
+      "holding_symbol": "AVGO",
+      "holding_name": "Broadcom Inc",
+      "weight": 0.0169293,
       "as_of": null,
       "source": "yahoo",
-      "rank": 8,
-      "holding_name_en": "Eli Lilly and Co",
-      "holding_name_zh": null,
-      "display_name": "Eli Lilly and Co",
-      "display_label": "(LLY)Eli Lilly and Co",
-      "bilingual_name": "Eli Lilly and Co"
+      "rank": 7,
+      "holding_name_en": "Broadcom Inc",
+      "holding_name_zh": "博通",
+      "display_name": "博通",
+      "display_label": "(AVGO)博通",
+      "bilingual_name": "Broadcom Inc（博通）"
     },
     {
       "etf_id": "US-DSPY",
       "holding_symbol": "BRK-B",
       "holding_name": "Berkshire Hathaway Inc Class B",
-      "weight": 0.0148592,
+      "weight": 0.0161352,
       "as_of": null,
       "source": "yahoo",
-      "rank": 9,
+      "rank": 8,
       "holding_name_en": "Berkshire Hathaway Inc Class B",
       "holding_name_zh": null,
       "display_name": "Berkshire Hathaway Inc Class B",
@@ -1929,23 +1915,37 @@
     },
     {
       "etf_id": "US-DSPY",
-      "holding_symbol": "MU",
-      "holding_name": "Micron Technology Inc",
-      "weight": 0.0142257,
+      "holding_symbol": "LLY",
+      "holding_name": "Eli Lilly and Co",
+      "weight": 0.015868,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 9,
+      "holding_name_en": "Eli Lilly and Co",
+      "holding_name_zh": null,
+      "display_name": "Eli Lilly and Co",
+      "display_label": "(LLY)Eli Lilly and Co",
+      "bilingual_name": "Eli Lilly and Co"
+    },
+    {
+      "etf_id": "US-DSPY",
+      "holding_symbol": "JPM",
+      "holding_name": "JPMorgan Chase & Co",
+      "weight": 0.0125843,
       "as_of": null,
       "source": "yahoo",
       "rank": 10,
-      "holding_name_en": "Micron Technology Inc",
-      "holding_name_zh": "美光科技",
-      "display_name": "美光科技",
-      "display_label": "(MU)美光科技",
-      "bilingual_name": "Micron Technology Inc（美光科技）"
+      "holding_name_en": "JPMorgan Chase & Co",
+      "holding_name_zh": null,
+      "display_name": "JPMorgan Chase & Co",
+      "display_label": "(JPM)JPMorgan Chase & Co",
+      "bilingual_name": "JPMorgan Chase & Co"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.211341,
-    "top_3_weight": 0.098715
+    "top_10_weight": 0.207041,
+    "top_3_weight": 0.090398
   },
   "research": {
     "tier": "context",

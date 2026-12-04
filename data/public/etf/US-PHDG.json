@@ -55,11 +55,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": 6.4353,
+      "value": 6.4334,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": 10.2449,
+      "value": 10.2428,
       "unit": "percent"
     },
     "annualized_volatility": {
@@ -79,11 +79,11 @@
       "unit": "percent"
     },
     "sharpe_ratio": {
-      "value": 0.7297,
+      "value": 0.7295,
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": 10.2449,
+      "value": 10.2428,
       "unit": "percent"
     },
     "tracking_error": {
@@ -94,7 +94,7 @@
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 41.5308,
+    "value": 41.53,
     "currency": "USD"
   },
   "trend": [
@@ -3132,10 +3132,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 4632.0,
-    "average_volume_20d": 4791.6,
-    "average_dollar_volume_20d": 198916.6324,
-    "relative_volume_20d": 0.9667,
+    "latest_volume": 4600.0,
+    "average_volume_20d": 4790.0,
+    "average_dollar_volume_20d": 198849.9989,
+    "relative_volume_20d": 0.9603,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -3145,7 +3145,7 @@
       "etf_id": "US-PHDG",
       "holding_symbol": "IUGXX",
       "holding_name": "Invesco Premier US Government Money Inst",
-      "weight": 0.1005954,
+      "weight": 0.1983261,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -3159,7 +3159,7 @@
       "etf_id": "US-PHDG",
       "holding_symbol": "AAPL",
       "holding_name": "Apple Inc",
-      "weight": 0.0553872,
+      "weight": 0.043067,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
@@ -3173,7 +3173,7 @@
       "etf_id": "US-PHDG",
       "holding_symbol": "NVDA",
       "holding_name": "NVIDIA Corp",
-      "weight": 0.0545343,
+      "weight": 0.0307736,
       "as_of": null,
       "source": "yahoo",
       "rank": 3,
@@ -3187,7 +3187,7 @@
       "etf_id": "US-PHDG",
       "holding_symbol": "MSFT",
       "holding_name": "Microsoft Corp",
-      "weight": 0.0426832,
+      "weight": 0.0301552,
       "as_of": null,
       "source": "yahoo",
       "rank": 4,
@@ -3201,7 +3201,7 @@
       "etf_id": "US-PHDG",
       "holding_symbol": "AMZN",
       "holding_name": "Amazon.com Inc",
-      "weight": 0.0259803,
+      "weight": 0.0211712,
       "as_of": null,
       "source": "yahoo",
       "rank": 5,
@@ -3215,7 +3215,7 @@
       "etf_id": "US-PHDG",
       "holding_symbol": "GOOGL",
       "holding_name": "Alphabet Inc Class A",
-      "weight": 0.0180844,
+      "weight": 0.0144397,
       "as_of": null,
       "source": "yahoo",
       "rank": 6,
@@ -3229,7 +3229,7 @@
       "etf_id": "US-PHDG",
       "holding_symbol": "AVGO",
       "holding_name": "Broadcom Inc",
-      "weight": 0.0170768,
+      "weight": 0.0128629,
       "as_of": null,
       "source": "yahoo",
       "rank": 7,
@@ -3243,7 +3243,7 @@
       "etf_id": "US-PHDG",
       "holding_symbol": "META",
       "holding_name": "Meta Platforms Inc Class A",
-      "weight": 0.0149262,
+      "weight": 0.0116445,
       "as_of": null,
       "source": "yahoo",
       "rank": 8,
@@ -3257,7 +3257,7 @@
       "etf_id": "US-PHDG",
       "holding_symbol": "GOOG",
       "holding_name": "Alphabet Inc Class C",
-      "weight": 0.0145548,
+      "weight": 0.0115623,
       "as_of": null,
       "source": "yahoo",
       "rank": 9,
@@ -3270,8 +3270,8 @@
   ],
   "holdings_summary": {
     "holding_count": 9,
-    "top_10_weight": 0.343823,
-    "top_3_weight": 0.210517
+    "top_10_weight": 0.374003,
+    "top_3_weight": 0.272167
   },
   "research": {
     "tier": "context",

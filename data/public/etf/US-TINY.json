@@ -51,11 +51,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": 9.3549,
+      "value": 9.3546,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": 21.7508,
+      "value": 21.7505,
       "unit": "percent"
     },
     "annualized_volatility": {
@@ -79,18 +79,18 @@
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": 21.7508,
+      "value": 21.7505,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 35.1076,
+      "value": 35.1075,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 64.6222,
+    "value": 64.622,
     "currency": "USD"
   },
   "trend": [
@@ -3128,10 +3128,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 1271.0,
-    "average_volume_20d": 2273.55,
-    "average_dollar_volume_20d": 137540.5496,
-    "relative_volume_20d": 0.559,
+    "latest_volume": 1300.0,
+    "average_volume_20d": 2275.0,
+    "average_dollar_volume_20d": 137634.2389,
+    "relative_volume_20d": 0.5714,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -3139,12 +3139,26 @@
   "top_holdings": [
     {
       "etf_id": "US-TINY",
-      "holding_symbol": "BRKR",
-      "holding_name": "Bruker Corp",
-      "weight": 0.08026849,
+      "holding_symbol": "ACLS",
+      "holding_name": "Axcelis Technologies Inc",
+      "weight": 0.0515003,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
+      "holding_name_en": "Axcelis Technologies Inc",
+      "holding_name_zh": null,
+      "display_name": "Axcelis Technologies Inc",
+      "display_label": "(ACLS)Axcelis Technologies Inc",
+      "bilingual_name": "Axcelis Technologies Inc"
+    },
+    {
+      "etf_id": "US-TINY",
+      "holding_symbol": "BRKR",
+      "holding_name": "Bruker Corp",
+      "weight": 0.051222,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 2,
       "holding_name_en": "Bruker Corp",
       "holding_name_zh": null,
       "display_name": "Bruker Corp",
@@ -3153,96 +3167,54 @@
     },
     {
       "etf_id": "US-TINY",
-      "holding_symbol": "7735.T",
-      "holding_name": "Screen Holdings Co Ltd",
-      "weight": 0.0559141,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 2,
-      "holding_name_en": "Screen Holdings Co Ltd",
-      "holding_name_zh": null,
-      "display_name": "Screen Holdings Co Ltd",
-      "display_label": "(7735.T)Screen Holdings Co Ltd",
-      "bilingual_name": "Screen Holdings Co Ltd"
-    },
-    {
-      "etf_id": "US-TINY",
-      "holding_symbol": "ASML.AS",
-      "holding_name": "ASML Holding NV",
-      "weight": 0.0555722,
+      "holding_symbol": "LASR",
+      "holding_name": "nLight Inc",
+      "weight": 0.0504122,
       "as_of": null,
       "source": "yahoo",
       "rank": 3,
-      "holding_name_en": "ASML Holding NV",
+      "holding_name_en": "nLight Inc",
       "holding_name_zh": null,
-      "display_name": "ASML Holding NV",
-      "display_label": "(ASML.AS)ASML Holding NV",
-      "bilingual_name": "ASML Holding NV"
+      "display_name": "nLight Inc",
+      "display_label": "(LASR)nLight Inc",
+      "bilingual_name": "nLight Inc"
     },
     {
       "etf_id": "US-TINY",
-      "holding_symbol": "2330.TW",
-      "holding_name": "Taiwan Semiconductor Manufacturing Co Ltd",
-      "weight": 0.0537584,
+      "holding_symbol": "VECO",
+      "holding_name": "Veeco Instruments Inc",
+      "weight": 0.0497816,
       "as_of": null,
       "source": "yahoo",
       "rank": 4,
-      "holding_name_en": "Taiwan Semiconductor Manufacturing Co Ltd",
-      "holding_name_zh": "台積電",
-      "display_name": "台積電",
-      "display_label": "(2330.TW)台積電",
-      "bilingual_name": "Taiwan Semiconductor Manufacturing Co Ltd（台積電）"
+      "holding_name_en": "Veeco Instruments Inc",
+      "holding_name_zh": null,
+      "display_name": "Veeco Instruments Inc",
+      "display_label": "(VECO)Veeco Instruments Inc",
+      "bilingual_name": "Veeco Instruments Inc"
     },
     {
       "etf_id": "US-TINY",
-      "holding_symbol": "7731.T",
-      "holding_name": "Nikon Corp",
-      "weight": 0.0509262,
+      "holding_symbol": "6951.T",
+      "holding_name": "Jeol Ltd",
+      "weight": 0.0486814,
       "as_of": null,
       "source": "yahoo",
       "rank": 5,
-      "holding_name_en": "Nikon Corp",
+      "holding_name_en": "Jeol Ltd",
       "holding_name_zh": null,
-      "display_name": "Nikon Corp",
-      "display_label": "(7731.T)Nikon Corp",
-      "bilingual_name": "Nikon Corp"
-    },
-    {
-      "etf_id": "US-TINY",
-      "holding_symbol": "ENTG",
-      "holding_name": "Entegris Inc",
-      "weight": 0.05087,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 6,
-      "holding_name_en": "Entegris Inc",
-      "holding_name_zh": null,
-      "display_name": "Entegris Inc",
-      "display_label": "(ENTG)Entegris Inc",
-      "bilingual_name": "Entegris Inc"
-    },
-    {
-      "etf_id": "US-TINY",
-      "holding_symbol": "NVDA",
-      "holding_name": "NVIDIA Corp",
-      "weight": 0.0505261,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 7,
-      "holding_name_en": "NVIDIA Corp",
-      "holding_name_zh": "輝達",
-      "display_name": "輝達",
-      "display_label": "(NVDA)輝達",
-      "bilingual_name": "NVIDIA Corp（輝達）"
+      "display_name": "Jeol Ltd",
+      "display_label": "(6951.T)Jeol Ltd",
+      "bilingual_name": "Jeol Ltd"
     },
     {
       "etf_id": "US-TINY",
       "holding_symbol": "CBT",
       "holding_name": "Cabot Corp",
-      "weight": 0.0497851,
+      "weight": 0.0475148,
       "as_of": null,
       "source": "yahoo",
-      "rank": 8,
+      "rank": 6,
       "holding_name_en": "Cabot Corp",
       "holding_name_zh": null,
       "display_name": "Cabot Corp",
@@ -3251,37 +3223,65 @@
     },
     {
       "etf_id": "US-TINY",
-      "holding_symbol": "AMAT",
-      "holding_name": "Applied Materials Inc",
-      "weight": 0.0481067,
+      "holding_symbol": "Q",
+      "holding_name": "Qnity Electronics Inc",
+      "weight": 0.0474537,
       "as_of": null,
       "source": "yahoo",
-      "rank": 9,
-      "holding_name_en": "Applied Materials Inc",
-      "holding_name_zh": "應用材料",
-      "display_name": "應用材料",
-      "display_label": "(AMAT)應用材料",
-      "bilingual_name": "Applied Materials Inc（應用材料）"
+      "rank": 7,
+      "holding_name_en": "Qnity Electronics Inc",
+      "holding_name_zh": null,
+      "display_name": "Qnity Electronics Inc",
+      "display_label": "(Q)Qnity Electronics Inc",
+      "bilingual_name": "Qnity Electronics Inc"
     },
     {
       "etf_id": "US-TINY",
       "holding_symbol": "1963.T",
       "holding_name": "JGC Holdings Corp",
-      "weight": 0.046881,
+      "weight": 0.0465368,
       "as_of": null,
       "source": "yahoo",
-      "rank": 10,
+      "rank": 8,
       "holding_name_en": "JGC Holdings Corp",
       "holding_name_zh": null,
       "display_name": "JGC Holdings Corp",
       "display_label": "(1963.T)JGC Holdings Corp",
       "bilingual_name": "JGC Holdings Corp"
+    },
+    {
+      "etf_id": "US-TINY",
+      "holding_symbol": "051910.KQ",
+      "holding_name": "LG Chem Ltd",
+      "weight": 0.0462765,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 9,
+      "holding_name_en": "LG Chem Ltd",
+      "holding_name_zh": null,
+      "display_name": "LG Chem Ltd",
+      "display_label": "(051910.KQ)LG Chem Ltd",
+      "bilingual_name": "LG Chem Ltd"
+    },
+    {
+      "etf_id": "US-TINY",
+      "holding_symbol": "ENTG",
+      "holding_name": "Entegris Inc",
+      "weight": 0.0457766,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 10,
+      "holding_name_en": "Entegris Inc",
+      "holding_name_zh": null,
+      "display_name": "Entegris Inc",
+      "display_label": "(ENTG)Entegris Inc",
+      "bilingual_name": "Entegris Inc"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.542608,
-    "top_3_weight": 0.191755
+    "top_10_weight": 0.485156,
+    "top_3_weight": 0.153135
   },
   "research": {
     "tier": "context",

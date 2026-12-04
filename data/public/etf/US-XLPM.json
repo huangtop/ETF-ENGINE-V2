@@ -55,11 +55,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": 47.7753,
+      "value": 47.7311,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 19.8493,
+      "value": 19.5463,
       "unit": "percent"
     },
     "beta": {
@@ -67,7 +67,7 @@
       "unit": "ratio"
     },
     "data_years": {
-      "value": 0.1349,
+      "value": 0.1389,
       "unit": "years"
     },
     "max_drawdown": {
@@ -79,18 +79,18 @@
       "unit": "ratio"
     },
     "total_return_since_inception": {
-      "value": 6.1829,
+      "value": 6.378,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 32.6714,
+      "value": 32.1758,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
-    "date": "2026-12-02",
-    "value": 27.22,
+    "date": "2026-12-03",
+    "value": 27.27,
     "currency": "USD"
   },
   "trend": [
@@ -229,21 +229,25 @@
     {
       "date": "2026-12-02",
       "value": 106.18
+    },
+    {
+      "date": "2026-12-03",
+      "value": 106.38
     }
   ],
   "price_history": {
     "first_date": "2026-10-15",
-    "last_date": "2026-12-02",
-    "observations": 34,
+    "last_date": "2026-12-03",
+    "observations": 35,
     "one_year_eligible": false,
     "status": "insufficient_history"
   },
   "liquidity": {
-    "as_of": "2026-12-02",
-    "latest_volume": 500.0,
-    "average_volume_20d": 1570.0,
-    "average_dollar_volume_20d": 43035.1005,
-    "relative_volume_20d": 0.3185,
+    "as_of": "2026-12-03",
+    "latest_volume": 100.0,
+    "average_volume_20d": 1540.0,
+    "average_dollar_volume_20d": 42213.8505,
+    "relative_volume_20d": 0.0649,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -253,7 +257,7 @@
       "etf_id": "US-XLPM",
       "holding_symbol": "XLP",
       "holding_name": "State Street®CnsmrStpSelSectSPDR®ETF",
-      "weight": 0.5186365,
+      "weight": 0.5175888,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -267,7 +271,7 @@
       "etf_id": "US-XLPM",
       "holding_symbol": "WMT",
       "holding_name": "Walmart Inc",
-      "weight": 0.1107819,
+      "weight": 0.1141457,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
@@ -281,7 +285,7 @@
       "etf_id": "US-XLPM",
       "holding_symbol": "COST",
       "holding_name": "Costco Wholesale Corp",
-      "weight": 0.0915591,
+      "weight": 0.095447,
       "as_of": null,
       "source": "yahoo",
       "rank": 3,
@@ -295,7 +299,7 @@
       "etf_id": "US-XLPM",
       "holding_symbol": "PG",
       "holding_name": "Procter & Gamble Co",
-      "weight": 0.0761133,
+      "weight": 0.07963231,
       "as_of": null,
       "source": "yahoo",
       "rank": 4,
@@ -309,7 +313,7 @@
       "etf_id": "US-XLPM",
       "holding_symbol": "KO",
       "holding_name": "Coca-Cola Co",
-      "weight": 0.0733935,
+      "weight": 0.0732663,
       "as_of": null,
       "source": "yahoo",
       "rank": 5,
@@ -323,7 +327,7 @@
       "etf_id": "US-XLPM",
       "holding_symbol": "PM",
       "holding_name": "Philip Morris International Inc",
-      "weight": 0.0653097,
+      "weight": 0.0559329,
       "as_of": null,
       "source": "yahoo",
       "rank": 6,
@@ -337,7 +341,7 @@
       "etf_id": "US-XLPM",
       "holding_symbol": "PEP",
       "holding_name": "PepsiCo Inc",
-      "weight": 0.0362314,
+      "weight": 0.0366608,
       "as_of": null,
       "source": "yahoo",
       "rank": 7,
@@ -351,7 +355,7 @@
       "etf_id": "US-XLPM",
       "holding_symbol": "MO",
       "holding_name": "Altria Group Inc",
-      "weight": 0.0152917,
+      "weight": 0.0146385,
       "as_of": null,
       "source": "yahoo",
       "rank": 8,
@@ -365,7 +369,7 @@
       "etf_id": "US-XLPM",
       "holding_symbol": "VYLR",
       "holding_name": "Vylor Inc",
-      "weight": 0.0070942,
+      "weight": 0.0064715,
       "as_of": null,
       "source": "yahoo",
       "rank": 9,
@@ -379,7 +383,7 @@
       "etf_id": "US-XLPM",
       "holding_symbol": "MDLZ",
       "holding_name": "Mondelez International Inc Class A",
-      "weight": 0.0034263,
+      "weight": 0.0034525,
       "as_of": null,
       "source": "yahoo",
       "rank": 10,
@@ -392,8 +396,8 @@
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.997838,
-    "top_3_weight": 0.720977
+    "top_10_weight": 0.997236,
+    "top_3_weight": 0.727181
   },
   "research": {
     "tier": "context",

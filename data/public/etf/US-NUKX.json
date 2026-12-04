@@ -59,11 +59,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": -78.2663,
+      "value": -78.2894,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 46.1554,
+      "value": 46.1548,
       "unit": "percent"
     },
     "beta": {
@@ -83,18 +83,18 @@
       "unit": "ratio"
     },
     "total_return_since_inception": {
-      "value": -38.2349,
+      "value": -38.2456,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 37.0388,
+      "value": 37.0381,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 26.9847,
+    "value": 26.98,
     "currency": "USD"
   },
   "trend": [
@@ -864,7 +864,7 @@
     },
     {
       "date": "2026-12-03",
-      "value": 61.77
+      "value": 61.75
     }
   ],
   "price_history": {
@@ -876,10 +876,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 1622.0,
-    "average_volume_20d": 6451.1,
-    "average_dollar_volume_20d": 162323.6425,
-    "relative_volume_20d": 0.2514,
+    "latest_volume": 1600.0,
+    "average_volume_20d": 6450.0,
+    "average_dollar_volume_20d": 162293.5833,
+    "relative_volume_20d": 0.2481,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -889,7 +889,7 @@
       "etf_id": "US-NUKX",
       "holding_symbol": "FGXXX",
       "holding_name": "First American Government Obligs X",
-      "weight": 0.2739077,
+      "weight": 0.25709102,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -903,7 +903,7 @@
       "etf_id": "US-NUKX",
       "holding_symbol": "D",
       "holding_name": "Dominion Energy Inc",
-      "weight": 0.0733462,
+      "weight": 0.0653646,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
@@ -917,7 +917,7 @@
       "etf_id": "US-NUKX",
       "holding_symbol": "DUK",
       "holding_name": "Duke Energy Corp",
-      "weight": 0.0670949,
+      "weight": 0.0552923,
       "as_of": null,
       "source": "yahoo",
       "rank": 3,
@@ -929,26 +929,40 @@
     },
     {
       "etf_id": "US-NUKX",
-      "holding_symbol": "GEV",
-      "holding_name": "GE Vernova Inc",
-      "weight": 0.0659704,
+      "holding_symbol": "MIR",
+      "holding_name": "Mirion Technologies Inc Ordinary Shares Class A",
+      "weight": 0.0550225,
       "as_of": null,
       "source": "yahoo",
       "rank": 4,
-      "holding_name_en": "GE Vernova Inc",
+      "holding_name_en": "Mirion Technologies Inc Ordinary Shares Class A",
       "holding_name_zh": null,
-      "display_name": "GE Vernova Inc",
-      "display_label": "(GEV)GE Vernova Inc",
-      "bilingual_name": "GE Vernova Inc"
+      "display_name": "Mirion Technologies Inc Ordinary Shares Class A",
+      "display_label": "(MIR)Mirion Technologies Inc Ordinary Shares Class A",
+      "bilingual_name": "Mirion Technologies Inc Ordinary Shares Class A"
+    },
+    {
+      "etf_id": "US-NUKX",
+      "holding_symbol": "SO",
+      "holding_name": "Southern Co",
+      "weight": 0.0548452,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 5,
+      "holding_name_en": "Southern Co",
+      "holding_name_zh": null,
+      "display_name": "Southern Co",
+      "display_label": "(SO)Southern Co",
+      "bilingual_name": "Southern Co"
     },
     {
       "etf_id": "US-NUKX",
       "holding_symbol": "NEE",
       "holding_name": "NextEra Energy Inc",
-      "weight": 0.0626187,
+      "weight": 0.0536668,
       "as_of": null,
       "source": "yahoo",
-      "rank": 5,
+      "rank": 6,
       "holding_name_en": "NextEra Energy Inc",
       "holding_name_zh": null,
       "display_name": "NextEra Energy Inc",
@@ -957,65 +971,51 @@
     },
     {
       "etf_id": "US-NUKX",
-      "holding_symbol": "VST",
-      "holding_name": "Vistra Corp",
-      "weight": 0.05677,
+      "holding_symbol": "GEV",
+      "holding_name": "GE Vernova Inc",
+      "weight": 0.0520498,
       "as_of": null,
       "source": "yahoo",
-      "rank": 6,
+      "rank": 7,
+      "holding_name_en": "GE Vernova Inc",
+      "holding_name_zh": null,
+      "display_name": "GE Vernova Inc",
+      "display_label": "(GEV)GE Vernova Inc",
+      "bilingual_name": "GE Vernova Inc"
+    },
+    {
+      "etf_id": "US-NUKX",
+      "holding_symbol": "BWXT",
+      "holding_name": "BWX Technologies Inc",
+      "weight": 0.0412364,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 8,
+      "holding_name_en": "BWX Technologies Inc",
+      "holding_name_zh": null,
+      "display_name": "BWX Technologies Inc",
+      "display_label": "(BWXT)BWX Technologies Inc",
+      "bilingual_name": "BWX Technologies Inc"
+    },
+    {
+      "etf_id": "US-NUKX",
+      "holding_symbol": "VST",
+      "holding_name": "Vistra Corp",
+      "weight": 0.0408379,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 9,
       "holding_name_en": "Vistra Corp",
       "holding_name_zh": null,
       "display_name": "Vistra Corp",
       "display_label": "(VST)Vistra Corp",
       "bilingual_name": "Vistra Corp"
-    },
-    {
-      "etf_id": "US-NUKX",
-      "holding_symbol": "CEG",
-      "holding_name": "Constellation Energy Corp",
-      "weight": 0.0552919,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 7,
-      "holding_name_en": "Constellation Energy Corp",
-      "holding_name_zh": null,
-      "display_name": "Constellation Energy Corp",
-      "display_label": "(CEG)Constellation Energy Corp",
-      "bilingual_name": "Constellation Energy Corp"
-    },
-    {
-      "etf_id": "US-NUKX",
-      "holding_symbol": "NXE.TO",
-      "holding_name": "NexGen Energy Ltd",
-      "weight": 0.0433464,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 8,
-      "holding_name_en": "NexGen Energy Ltd",
-      "holding_name_zh": null,
-      "display_name": "NexGen Energy Ltd",
-      "display_label": "(NXE.TO)NexGen Energy Ltd",
-      "bilingual_name": "NexGen Energy Ltd"
-    },
-    {
-      "etf_id": "US-NUKX",
-      "holding_symbol": "CCO.TO",
-      "holding_name": "Cameco Corp",
-      "weight": 0.0424138,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 9,
-      "holding_name_en": "Cameco Corp",
-      "holding_name_zh": null,
-      "display_name": "Cameco Corp",
-      "display_label": "(CCO.TO)Cameco Corp",
-      "bilingual_name": "Cameco Corp"
     }
   ],
   "holdings_summary": {
     "holding_count": 9,
-    "top_10_weight": 0.74076,
-    "top_3_weight": 0.414349
+    "top_10_weight": 0.675407,
+    "top_3_weight": 0.377748
   },
   "research": {
     "tier": "context",

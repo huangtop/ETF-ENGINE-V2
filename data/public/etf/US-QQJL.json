@@ -55,19 +55,19 @@
   ],
   "metrics": {
     "alpha": {
-      "value": -3.1922,
+      "value": -2.282,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 15.1391,
+      "value": 15.0816,
       "unit": "percent"
     },
     "beta": {
-      "value": 0.8406,
+      "value": 0.8408,
       "unit": "ratio"
     },
     "data_years": {
-      "value": 0.4246,
+      "value": 0.4286,
       "unit": "years"
     },
     "max_drawdown": {
@@ -79,18 +79,18 @@
       "unit": "ratio"
     },
     "total_return_since_inception": {
-      "value": -1.9703,
+      "value": -1.5682,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 5.8219,
+      "value": 5.8235,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
-    "date": "2026-12-02",
-    "value": 24.38,
+    "date": "2026-12-03",
+    "value": 24.48,
     "currency": "USD"
   },
   "trend": [
@@ -521,20 +521,24 @@
     {
       "date": "2026-12-02",
       "value": 98.03
+    },
+    {
+      "date": "2026-12-03",
+      "value": 98.43
     }
   ],
   "price_history": {
     "first_date": "2026-07-02",
-    "last_date": "2026-12-02",
-    "observations": 107,
+    "last_date": "2026-12-03",
+    "observations": 108,
     "one_year_eligible": false,
     "status": "insufficient_history"
   },
   "liquidity": {
-    "as_of": "2026-12-02",
+    "as_of": "2026-12-03",
     "latest_volume": 100.0,
     "average_volume_20d": 1650.0,
-    "average_dollar_volume_20d": 39896.2996,
+    "average_dollar_volume_20d": 39894.1496,
     "relative_volume_20d": 0.0606,
     "currency": "USD",
     "volume_unit": "shares",

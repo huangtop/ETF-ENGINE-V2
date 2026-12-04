@@ -1,20 +1,26 @@
 {
   "left_etf_id": "US-ARKX",
   "right_etf_id": "US-BAI",
-  "overlap_ratio": 0.086898,
-  "shared_holdings_count": 2,
+  "overlap_ratio": 0.099359,
+  "shared_holdings_count": 3,
   "shared_holdings": [
     {
-      "holding_symbol": "NVDA",
-      "left_weight": 0.05168,
-      "right_weight": 0.056696,
-      "overlap_weight": 0.05168
+      "holding_symbol": "SPCX",
+      "left_weight": 0.114332,
+      "right_weight": 0.041741,
+      "overlap_weight": 0.041741
     },
     {
-      "holding_symbol": "SPCX",
-      "left_weight": 0.106385,
-      "right_weight": 0.035218,
-      "overlap_weight": 0.035218
+      "holding_symbol": "AMZN",
+      "left_weight": 0.053133,
+      "right_weight": 0.029445,
+      "overlap_weight": 0.029445
+    },
+    {
+      "holding_symbol": "NVDA",
+      "left_weight": 0.042744,
+      "right_weight": 0.028173,
+      "overlap_weight": 0.028173
     }
   ]
 }

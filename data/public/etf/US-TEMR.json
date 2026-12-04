@@ -51,19 +51,19 @@
   ],
   "metrics": {
     "alpha": {
-      "value": -14.7776,
+      "value": -13.5035,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 31.7311,
+      "value": 31.6616,
       "unit": "percent"
     },
     "beta": {
-      "value": 1.6425,
+      "value": 1.6424,
       "unit": "ratio"
     },
     "data_years": {
-      "value": 0.7302,
+      "value": 0.7341,
       "unit": "years"
     },
     "max_drawdown": {
@@ -75,18 +75,18 @@
       "unit": "ratio"
     },
     "total_return_since_inception": {
-      "value": 5.2436,
+      "value": 6.2345,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 20.1442,
+      "value": 20.1177,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
-    "date": "2026-12-02",
-    "value": 25.49,
+    "date": "2026-12-03",
+    "value": 25.73,
     "currency": "USD"
   },
   "trend": [
@@ -825,21 +825,25 @@
     {
       "date": "2026-12-02",
       "value": 105.24
+    },
+    {
+      "date": "2026-12-03",
+      "value": 106.23
     }
   ],
   "price_history": {
     "first_date": "2026-03-12",
-    "last_date": "2026-12-02",
-    "observations": 184,
+    "last_date": "2026-12-03",
+    "observations": 185,
     "one_year_eligible": false,
     "status": "insufficient_history"
   },
   "liquidity": {
-    "as_of": "2026-12-02",
-    "latest_volume": 500.0,
-    "average_volume_20d": 1875.0,
-    "average_dollar_volume_20d": 47108.7006,
-    "relative_volume_20d": 0.2667,
+    "as_of": "2026-12-03",
+    "latest_volume": 100.0,
+    "average_volume_20d": 1870.0,
+    "average_dollar_volume_20d": 46975.3506,
+    "relative_volume_20d": 0.0535,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -849,7 +853,7 @@
       "etf_id": "US-TEMR",
       "holding_symbol": "2330.TW",
       "holding_name": "Taiwan Semiconductor Manufacturing Co Ltd",
-      "weight": 0.136848,
+      "weight": 0.1322242,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -863,7 +867,7 @@
       "etf_id": "US-TEMR",
       "holding_symbol": "005930.KQ",
       "holding_name": "Samsung Electronics Co Ltd",
-      "weight": 0.0528701,
+      "weight": 0.0461439,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
@@ -877,7 +881,7 @@
       "etf_id": "US-TEMR",
       "holding_symbol": "000660.KQ",
       "holding_name": "SK hynix Inc",
-      "weight": 0.0520664,
+      "weight": 0.0452322,
       "as_of": null,
       "source": "yahoo",
       "rank": 3,
@@ -891,7 +895,7 @@
       "etf_id": "US-TEMR",
       "holding_symbol": "TSM",
       "holding_name": "Taiwan Semiconductor Manufacturing Co Ltd ADR",
-      "weight": 0.0347861,
+      "weight": 0.0300471,
       "as_of": null,
       "source": "yahoo",
       "rank": 4,
@@ -905,7 +909,7 @@
       "etf_id": "US-TEMR",
       "holding_symbol": "0700.HK",
       "holding_name": "Tencent Holdings Ltd",
-      "weight": 0.0267858,
+      "weight": 0.0260002,
       "as_of": null,
       "source": "yahoo",
       "rank": 5,
@@ -919,7 +923,7 @@
       "etf_id": "US-TEMR",
       "holding_symbol": "9988.HK",
       "holding_name": "Alibaba Group Holding Ltd Ordinary Shares",
-      "weight": 0.0226485,
+      "weight": 0.0206202,
       "as_of": null,
       "source": "yahoo",
       "rank": 6,
@@ -933,7 +937,7 @@
       "etf_id": "US-TEMR",
       "holding_symbol": "00939",
       "holding_name": "China Construction Bank Corp Class H",
-      "weight": 0.0178035,
+      "weight": 0.0174348,
       "as_of": null,
       "source": "yahoo",
       "rank": 7,
@@ -947,7 +951,7 @@
       "etf_id": "US-TEMR",
       "holding_symbol": "2454.TW",
       "holding_name": "MediaTek Inc",
-      "weight": 0.0161154,
+      "weight": 0.0160936,
       "as_of": null,
       "source": "yahoo",
       "rank": 8,
@@ -961,7 +965,7 @@
       "etf_id": "US-TEMR",
       "holding_symbol": "005935",
       "holding_name": "Samsung Electronics Co Ltd Pfd Registered Shs Non-Voting",
-      "weight": 0.0135574,
+      "weight": 0.0142755,
       "as_of": null,
       "source": "yahoo",
       "rank": 9,
@@ -970,12 +974,26 @@
       "display_name": "Samsung Electronics Co Ltd Pfd Registered Shs Non-Voting",
       "display_label": "(005935)Samsung Electronics Co Ltd Pfd Registered Shs Non-Voting",
       "bilingual_name": "Samsung Electronics Co Ltd Pfd Registered Shs Non-Voting"
+    },
+    {
+      "etf_id": "US-TEMR",
+      "holding_symbol": "IBN",
+      "holding_name": "ICICI Bank Ltd ADR",
+      "weight": 0.0118848,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 10,
+      "holding_name_en": "ICICI Bank Ltd ADR",
+      "holding_name_zh": null,
+      "display_name": "ICICI Bank Ltd ADR",
+      "display_label": "(IBN)ICICI Bank Ltd ADR",
+      "bilingual_name": "ICICI Bank Ltd ADR"
     }
   ],
   "holdings_summary": {
-    "holding_count": 9,
-    "top_10_weight": 0.373481,
-    "top_3_weight": 0.241785
+    "holding_count": 10,
+    "top_10_weight": 0.359957,
+    "top_3_weight": 0.2236
   },
   "research": {
     "tier": "context",

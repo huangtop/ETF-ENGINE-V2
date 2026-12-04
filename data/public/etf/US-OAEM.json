@@ -51,15 +51,15 @@
   ],
   "metrics": {
     "alpha": {
-      "value": 12.2564,
+      "value": 12.2575,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": 25.9005,
+      "value": 25.9019,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 32.0344,
+      "value": 32.0345,
       "unit": "percent"
     },
     "beta": {
@@ -79,7 +79,7 @@
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": 25.9005,
+      "value": 25.9019,
       "unit": "percent"
     },
     "tracking_error": {
@@ -90,7 +90,7 @@
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 43.8545,
+    "value": 43.855,
     "currency": "USD"
   },
   "trend": [
@@ -3116,7 +3116,7 @@
     },
     {
       "date": "2026-12-03",
-      "value": 158.91
+      "value": 158.92
     }
   ],
   "price_history": {
@@ -3128,10 +3128,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 3690.0,
-    "average_volume_20d": 10214.5,
-    "average_dollar_volume_20d": 433294.5317,
-    "relative_volume_20d": 0.3613,
+    "latest_volume": 3700.0,
+    "average_volume_20d": 10215.0,
+    "average_dollar_volume_20d": 433316.5514,
+    "relative_volume_20d": 0.3622,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -3141,7 +3141,7 @@
       "etf_id": "US-OAEM",
       "holding_symbol": "2330.TW",
       "holding_name": "Taiwan Semiconductor Manufacturing Co Ltd",
-      "weight": 0.1190442,
+      "weight": 0.1189837,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -3155,7 +3155,7 @@
       "etf_id": "US-OAEM",
       "holding_symbol": "005930.KQ",
       "holding_name": "Samsung Electronics Co Ltd",
-      "weight": 0.08634949,
+      "weight": 0.0774117,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
@@ -3169,7 +3169,7 @@
       "etf_id": "US-OAEM",
       "holding_symbol": "000660.KQ",
       "holding_name": "SK hynix Inc",
-      "weight": 0.0452034,
+      "weight": 0.0414927,
       "as_of": null,
       "source": "yahoo",
       "rank": 3,
@@ -3181,23 +3181,23 @@
     },
     {
       "etf_id": "US-OAEM",
-      "holding_symbol": "2890.TW",
-      "holding_name": "SinoPac Financial Holdings Co Ltd",
-      "weight": 0.0394906,
+      "holding_symbol": "NYKAA.BO",
+      "holding_name": "FSN E-Commerce Ventures Ltd",
+      "weight": 0.0367897,
       "as_of": null,
       "source": "yahoo",
       "rank": 4,
-      "holding_name_en": "SinoPac Financial Holdings Co Ltd",
-      "holding_name_zh": "永豐金",
-      "display_name": "永豐金",
-      "display_label": "(2890.TW)永豐金",
-      "bilingual_name": "SinoPac Financial Holdings Co Ltd（永豐金）"
+      "holding_name_en": "FSN E-Commerce Ventures Ltd",
+      "holding_name_zh": null,
+      "display_name": "FSN E-Commerce Ventures Ltd",
+      "display_label": "(NYKAA.BO)FSN E-Commerce Ventures Ltd",
+      "bilingual_name": "FSN E-Commerce Ventures Ltd"
     },
     {
       "etf_id": "US-OAEM",
       "holding_symbol": "GMEXICOB.MX",
       "holding_name": "Grupo Mexico SAB de CV Class B",
-      "weight": 0.0377705,
+      "weight": 0.0344784,
       "as_of": null,
       "source": "yahoo",
       "rank": 5,
@@ -3209,26 +3209,54 @@
     },
     {
       "etf_id": "US-OAEM",
-      "holding_symbol": "NYKAA.BO",
-      "holding_name": "FSN E-Commerce Ventures Ltd",
-      "weight": 0.0329919,
+      "holding_symbol": "2890.TW",
+      "holding_name": "SinoPac Financial Holdings Co Ltd",
+      "weight": 0.0321141,
       "as_of": null,
       "source": "yahoo",
       "rank": 6,
-      "holding_name_en": "FSN E-Commerce Ventures Ltd",
+      "holding_name_en": "SinoPac Financial Holdings Co Ltd",
+      "holding_name_zh": "永豐金",
+      "display_name": "永豐金",
+      "display_label": "(2890.TW)永豐金",
+      "bilingual_name": "SinoPac Financial Holdings Co Ltd（永豐金）"
+    },
+    {
+      "etf_id": "US-OAEM",
+      "holding_symbol": "MCX.NS",
+      "holding_name": "Multi Commodity Exchange of India Ltd",
+      "weight": 0.0316001,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 7,
+      "holding_name_en": "Multi Commodity Exchange of India Ltd",
       "holding_name_zh": null,
-      "display_name": "FSN E-Commerce Ventures Ltd",
-      "display_label": "(NYKAA.BO)FSN E-Commerce Ventures Ltd",
-      "bilingual_name": "FSN E-Commerce Ventures Ltd"
+      "display_name": "Multi Commodity Exchange of India Ltd",
+      "display_label": "(MCX.NS)Multi Commodity Exchange of India Ltd",
+      "bilingual_name": "Multi Commodity Exchange of India Ltd"
+    },
+    {
+      "etf_id": "US-OAEM",
+      "holding_symbol": "2618.TW",
+      "holding_name": "Eva Airways Corp",
+      "weight": 0.0287022,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 8,
+      "holding_name_en": "Eva Airways Corp",
+      "holding_name_zh": "長榮航",
+      "display_name": "長榮航",
+      "display_label": "(2618.TW)長榮航",
+      "bilingual_name": "Eva Airways Corp（長榮航）"
     },
     {
       "etf_id": "US-OAEM",
       "holding_symbol": "PINFRA.MX",
       "holding_name": "Promotora Y Operadora de Infraestructura SAB de CV",
-      "weight": 0.0251243,
+      "weight": 0.0273741,
       "as_of": null,
       "source": "yahoo",
-      "rank": 7,
+      "rank": 9,
       "holding_name_en": "Promotora Y Operadora de Infraestructura SAB de CV",
       "holding_name_zh": null,
       "display_name": "Promotora Y Operadora de Infraestructura SAB de CV",
@@ -3237,51 +3265,23 @@
     },
     {
       "etf_id": "US-OAEM",
-      "holding_symbol": "2885.TW",
-      "holding_name": "Yuanta Financial Holdings Co Ltd",
-      "weight": 0.0246911,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 8,
-      "holding_name_en": "Yuanta Financial Holdings Co Ltd",
-      "holding_name_zh": "元大金",
-      "display_name": "元大金",
-      "display_label": "(2885.TW)元大金",
-      "bilingual_name": "Yuanta Financial Holdings Co Ltd（元大金）"
-    },
-    {
-      "etf_id": "US-OAEM",
-      "holding_symbol": "MTELEKOM.BD",
-      "holding_name": "Magyar Telekom Telecommunications PLC",
-      "weight": 0.0236452,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 9,
-      "holding_name_en": "Magyar Telekom Telecommunications PLC",
-      "holding_name_zh": null,
-      "display_name": "Magyar Telekom Telecommunications PLC",
-      "display_label": "(MTELEKOM.BD)Magyar Telekom Telecommunications PLC",
-      "bilingual_name": "Magyar Telekom Telecommunications PLC"
-    },
-    {
-      "etf_id": "US-OAEM",
-      "holding_symbol": "2618.TW",
-      "holding_name": "Eva Airways Corp",
-      "weight": 0.0236165,
+      "holding_symbol": "SOUTHBANK.BO",
+      "holding_name": "The South Indian Bank Ltd",
+      "weight": 0.025355,
       "as_of": null,
       "source": "yahoo",
       "rank": 10,
-      "holding_name_en": "Eva Airways Corp",
-      "holding_name_zh": "長榮航",
-      "display_name": "長榮航",
-      "display_label": "(2618.TW)長榮航",
-      "bilingual_name": "Eva Airways Corp（長榮航）"
+      "holding_name_en": "The South Indian Bank Ltd",
+      "holding_name_zh": null,
+      "display_name": "The South Indian Bank Ltd",
+      "display_label": "(SOUTHBANK.BO)The South Indian Bank Ltd",
+      "bilingual_name": "The South Indian Bank Ltd"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.457927,
-    "top_3_weight": 0.250597
+    "top_10_weight": 0.454302,
+    "top_3_weight": 0.237888
   },
   "research": {
     "tier": "context",

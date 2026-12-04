@@ -1,14 +1,20 @@
 {
   "left_etf_id": "US-BOTZ",
   "right_etf_id": "US-ROBT",
-  "overlap_ratio": 0.01886,
-  "shared_holdings_count": 1,
+  "overlap_ratio": 0.042976,
+  "shared_holdings_count": 2,
   "shared_holdings": [
     {
+      "holding_symbol": "277810.KQ",
+      "left_weight": 0.024406,
+      "right_weight": 0.022795,
+      "overlap_weight": 0.022795
+    },
+    {
       "holding_symbol": "ISRG",
-      "left_weight": 0.099417,
-      "right_weight": 0.01886,
-      "overlap_weight": 0.01886
+      "left_weight": 0.103557,
+      "right_weight": 0.020181,
+      "overlap_weight": 0.020181
     }
   ]
 }

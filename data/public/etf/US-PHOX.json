@@ -55,11 +55,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": -61.1309,
+      "value": -61.0919,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 77.4105,
+      "value": 77.4113,
       "unit": "percent"
     },
     "beta": {
@@ -79,18 +79,18 @@
       "unit": "ratio"
     },
     "total_return_since_inception": {
-      "value": -34.4337,
+      "value": -34.4256,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 65.0505,
+      "value": 65.0514,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 16.208,
+    "value": 16.21,
     "currency": "USD"
   },
   "trend": [
@@ -432,10 +432,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 5147.0,
-    "average_volume_20d": 4592.35,
-    "average_dollar_volume_20d": 68011.1287,
-    "relative_volume_20d": 1.1208,
+    "latest_volume": 5100.0,
+    "average_volume_20d": 4590.0,
+    "average_dollar_volume_20d": 67973.5496,
+    "relative_volume_20d": 1.1111,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -443,54 +443,12 @@
   "top_holdings": [
     {
       "etf_id": "US-PHOX",
-      "holding_symbol": "LITE",
-      "holding_name": "Lumentum Holdings Inc",
-      "weight": 0.0868763,
+      "holding_symbol": "COHR",
+      "holding_name": "Coherent Corp",
+      "weight": 0.0934016,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
-      "holding_name_en": "Lumentum Holdings Inc",
-      "holding_name_zh": null,
-      "display_name": "Lumentum Holdings Inc",
-      "display_label": "(LITE)Lumentum Holdings Inc",
-      "bilingual_name": "Lumentum Holdings Inc"
-    },
-    {
-      "etf_id": "US-PHOX",
-      "holding_symbol": "CRDO",
-      "holding_name": "Credo Technology Group Holding Ltd",
-      "weight": 0.0776126,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 2,
-      "holding_name_en": "Credo Technology Group Holding Ltd",
-      "holding_name_zh": null,
-      "display_name": "Credo Technology Group Holding Ltd",
-      "display_label": "(CRDO)Credo Technology Group Holding Ltd",
-      "bilingual_name": "Credo Technology Group Holding Ltd"
-    },
-    {
-      "etf_id": "US-PHOX",
-      "holding_symbol": "300308.SZ",
-      "holding_name": "Zhongji Innolight Co Ltd Class A",
-      "weight": 0.077407,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 3,
-      "holding_name_en": "Zhongji Innolight Co Ltd Class A",
-      "holding_name_zh": null,
-      "display_name": "Zhongji Innolight Co Ltd Class A",
-      "display_label": "(300308.SZ)Zhongji Innolight Co Ltd Class A",
-      "bilingual_name": "Zhongji Innolight Co Ltd Class A"
-    },
-    {
-      "etf_id": "US-PHOX",
-      "holding_symbol": "COHR",
-      "holding_name": "Coherent Corp",
-      "weight": 0.0739404,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 4,
       "holding_name_en": "Coherent Corp",
       "holding_name_zh": null,
       "display_name": "Coherent Corp",
@@ -499,12 +457,26 @@
     },
     {
       "etf_id": "US-PHOX",
-      "holding_symbol": "300502.SZ",
-      "holding_name": "Eoptolink Technology Inc Ltd Class A",
-      "weight": 0.0575528,
+      "holding_symbol": "300308.SZ",
+      "holding_name": "Zhongji Innolight Co Ltd Class A",
+      "weight": 0.0799275,
       "as_of": null,
       "source": "yahoo",
-      "rank": 5,
+      "rank": 2,
+      "holding_name_en": "Zhongji Innolight Co Ltd Class A",
+      "holding_name_zh": null,
+      "display_name": "Zhongji Innolight Co Ltd Class A",
+      "display_label": "(300308.SZ)Zhongji Innolight Co Ltd Class A",
+      "bilingual_name": "Zhongji Innolight Co Ltd Class A"
+    },
+    {
+      "etf_id": "US-PHOX",
+      "holding_symbol": "300502.SZ",
+      "holding_name": "Eoptolink Technology Inc Ltd Class A",
+      "weight": 0.0763745,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 3,
       "holding_name_en": "Eoptolink Technology Inc Ltd Class A",
       "holding_name_zh": null,
       "display_name": "Eoptolink Technology Inc Ltd Class A",
@@ -513,9 +485,37 @@
     },
     {
       "etf_id": "US-PHOX",
+      "holding_symbol": "CRDO",
+      "holding_name": "Credo Technology Group Holding Ltd",
+      "weight": 0.0677702,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 4,
+      "holding_name_en": "Credo Technology Group Holding Ltd",
+      "holding_name_zh": null,
+      "display_name": "Credo Technology Group Holding Ltd",
+      "display_label": "(CRDO)Credo Technology Group Holding Ltd",
+      "bilingual_name": "Credo Technology Group Holding Ltd"
+    },
+    {
+      "etf_id": "US-PHOX",
+      "holding_symbol": "LITE",
+      "holding_name": "Lumentum Holdings Inc",
+      "weight": 0.0623121,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 5,
+      "holding_name_en": "Lumentum Holdings Inc",
+      "holding_name_zh": null,
+      "display_name": "Lumentum Holdings Inc",
+      "display_label": "(LITE)Lumentum Holdings Inc",
+      "bilingual_name": "Lumentum Holdings Inc"
+    },
+    {
+      "etf_id": "US-PHOX",
       "holding_symbol": "300394.SZ",
       "holding_name": "Suzhou TFC Optical Communications Co Ltd Class A",
-      "weight": 0.0493097,
+      "weight": 0.0591152,
       "as_of": null,
       "source": "yahoo",
       "rank": 6,
@@ -529,7 +529,7 @@
       "etf_id": "US-PHOX",
       "holding_symbol": "AVGO",
       "holding_name": "Broadcom Inc",
-      "weight": 0.0479392,
+      "weight": 0.0522795,
       "as_of": null,
       "source": "yahoo",
       "rank": 7,
@@ -541,26 +541,12 @@
     },
     {
       "etf_id": "US-PHOX",
-      "holding_symbol": "LWLG",
-      "holding_name": "Lightwave Logic Inc",
-      "weight": 0.0461302,
+      "holding_symbol": "APH",
+      "holding_name": "Amphenol Corp Class A",
+      "weight": 0.0484577,
       "as_of": null,
       "source": "yahoo",
       "rank": 8,
-      "holding_name_en": "Lightwave Logic Inc",
-      "holding_name_zh": null,
-      "display_name": "Lightwave Logic Inc",
-      "display_label": "(LWLG)Lightwave Logic Inc",
-      "bilingual_name": "Lightwave Logic Inc"
-    },
-    {
-      "etf_id": "US-PHOX",
-      "holding_symbol": "APH",
-      "holding_name": "Amphenol Corp Class A",
-      "weight": 0.044268,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 9,
       "holding_name_en": "Amphenol Corp Class A",
       "holding_name_zh": null,
       "display_name": "Amphenol Corp Class A",
@@ -571,21 +557,35 @@
       "etf_id": "US-PHOX",
       "holding_symbol": "ANET",
       "holding_name": "Arista Networks Inc",
-      "weight": 0.0403859,
+      "weight": 0.0476432,
       "as_of": null,
       "source": "yahoo",
-      "rank": 10,
+      "rank": 9,
       "holding_name_en": "Arista Networks Inc",
       "holding_name_zh": null,
       "display_name": "Arista Networks Inc",
       "display_label": "(ANET)Arista Networks Inc",
       "bilingual_name": "Arista Networks Inc"
+    },
+    {
+      "etf_id": "US-PHOX",
+      "holding_symbol": "1879.HK",
+      "holding_name": "Shanghai Xizhi Technology Co Ltd Class H",
+      "weight": 0.0427142,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 10,
+      "holding_name_en": "Shanghai Xizhi Technology Co Ltd Class H",
+      "holding_name_zh": null,
+      "display_name": "Shanghai Xizhi Technology Co Ltd Class H",
+      "display_label": "(1879.HK)Shanghai Xizhi Technology Co Ltd Class H",
+      "bilingual_name": "Shanghai Xizhi Technology Co Ltd Class H"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.601422,
-    "top_3_weight": 0.241896
+    "top_10_weight": 0.629996,
+    "top_3_weight": 0.249704
   },
   "research": {
     "tier": "context",

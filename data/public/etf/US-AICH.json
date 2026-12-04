@@ -51,11 +51,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": -89.2656,
+      "value": -89.2146,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 73.6385,
+      "value": 73.6376,
       "unit": "percent"
     },
     "beta": {
@@ -75,18 +75,18 @@
       "unit": "ratio"
     },
     "total_return_since_inception": {
-      "value": -24.6693,
+      "value": -24.6607,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 60.8083,
+      "value": 60.8071,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 19.4278,
+    "value": 19.43,
     "currency": "USD"
   },
   "trend": [
@@ -312,7 +312,7 @@
     },
     {
       "date": "2026-12-03",
-      "value": 75.33
+      "value": 75.34
     }
   ],
   "price_history": {
@@ -324,10 +324,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 11934.0,
-    "average_volume_20d": 10221.7,
-    "average_dollar_volume_20d": 189731.8673,
-    "relative_volume_20d": 1.1675,
+    "latest_volume": 11900.0,
+    "average_volume_20d": 10220.0,
+    "average_dollar_volume_20d": 189700.1497,
+    "relative_volume_20d": 1.1644,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -337,7 +337,7 @@
       "etf_id": "US-AICH",
       "holding_symbol": "FGXXX",
       "holding_name": "First American Government Obligs X",
-      "weight": 0.10740051,
+      "weight": 0.1045696,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -351,7 +351,7 @@
       "etf_id": "US-AICH",
       "holding_symbol": "688041.SS",
       "holding_name": "Hygon Information Technology Co Ltd Class A",
-      "weight": 0.0635125,
+      "weight": 0.072402,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
@@ -363,12 +363,26 @@
     },
     {
       "etf_id": "US-AICH",
-      "holding_symbol": "688008.SS",
-      "holding_name": "Montage Technology Co Ltd Class A",
-      "weight": 0.0631745,
+      "holding_symbol": "688256.SS",
+      "holding_name": "Cambricon Technologies Corp Ltd Class A",
+      "weight": 0.0691871,
       "as_of": null,
       "source": "yahoo",
       "rank": 3,
+      "holding_name_en": "Cambricon Technologies Corp Ltd Class A",
+      "holding_name_zh": null,
+      "display_name": "Cambricon Technologies Corp Ltd Class A",
+      "display_label": "(688256.SS)Cambricon Technologies Corp Ltd Class A",
+      "bilingual_name": "Cambricon Technologies Corp Ltd Class A"
+    },
+    {
+      "etf_id": "US-AICH",
+      "holding_symbol": "688008.SS",
+      "holding_name": "Montage Technology Co Ltd Class A",
+      "weight": 0.0616648,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 4,
       "holding_name_en": "Montage Technology Co Ltd Class A",
       "holding_name_zh": null,
       "display_name": "Montage Technology Co Ltd Class A",
@@ -377,23 +391,9 @@
     },
     {
       "etf_id": "US-AICH",
-      "holding_symbol": "2513.HK",
-      "holding_name": "Z.AI Co Ltd Ordinary Shares - Class H",
-      "weight": 0.0595407,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 4,
-      "holding_name_en": "Z.AI Co Ltd Ordinary Shares - Class H",
-      "holding_name_zh": null,
-      "display_name": "Z.AI Co Ltd Ordinary Shares - Class H",
-      "display_label": "(2513.HK)Z.AI Co Ltd Ordinary Shares - Class H",
-      "bilingual_name": "Z.AI Co Ltd Ordinary Shares - Class H"
-    },
-    {
-      "etf_id": "US-AICH",
       "holding_symbol": "300308.SZ",
       "holding_name": "Zhongji Innolight Co Ltd Class A",
-      "weight": 0.0573226,
+      "weight": 0.0562761,
       "as_of": null,
       "source": "yahoo",
       "rank": 5,
@@ -405,23 +405,23 @@
     },
     {
       "etf_id": "US-AICH",
-      "holding_symbol": "688256.SS",
-      "holding_name": "Cambricon Technologies Corp Ltd Class A",
-      "weight": 0.0547307,
+      "holding_symbol": "002371.SZ",
+      "holding_name": "NAURA Technology Group Co Ltd Class A",
+      "weight": 0.0525807,
       "as_of": null,
       "source": "yahoo",
       "rank": 6,
-      "holding_name_en": "Cambricon Technologies Corp Ltd Class A",
+      "holding_name_en": "NAURA Technology Group Co Ltd Class A",
       "holding_name_zh": null,
-      "display_name": "Cambricon Technologies Corp Ltd Class A",
-      "display_label": "(688256.SS)Cambricon Technologies Corp Ltd Class A",
-      "bilingual_name": "Cambricon Technologies Corp Ltd Class A"
+      "display_name": "NAURA Technology Group Co Ltd Class A",
+      "display_label": "(002371.SZ)NAURA Technology Group Co Ltd Class A",
+      "bilingual_name": "NAURA Technology Group Co Ltd Class A"
     }
   ],
   "holdings_summary": {
     "holding_count": 6,
-    "top_10_weight": 0.405682,
-    "top_3_weight": 0.234088
+    "top_10_weight": 0.41668,
+    "top_3_weight": 0.246159
   },
   "research": {
     "tier": "context",

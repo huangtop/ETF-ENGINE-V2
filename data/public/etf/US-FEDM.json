@@ -55,11 +55,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": 5.2906,
+      "value": 5.291,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": 12.754,
+      "value": 12.7545,
       "unit": "percent"
     },
     "annualized_volatility": {
@@ -83,7 +83,7 @@
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": 12.754,
+      "value": 12.7545,
       "unit": "percent"
     },
     "tracking_error": {
@@ -94,7 +94,7 @@
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 63.9067,
+    "value": 63.907,
     "currency": "USD"
   },
   "trend": [
@@ -3132,10 +3132,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 794.0,
-    "average_volume_20d": 2629.7,
-    "average_dollar_volume_20d": 165250.11,
-    "relative_volume_20d": 0.3019,
+    "latest_volume": 800.0,
+    "average_volume_20d": 2630.0,
+    "average_dollar_volume_20d": 165269.2941,
+    "relative_volume_20d": 0.3042,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -3145,7 +3145,7 @@
       "etf_id": "US-FEDM",
       "holding_symbol": "ASML.AS",
       "holding_name": "ASML Holding NV",
-      "weight": 0.0285512,
+      "weight": 0.0246423,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -3159,7 +3159,7 @@
       "etf_id": "US-FEDM",
       "holding_symbol": "RY",
       "holding_name": "Royal Bank of Canada",
-      "weight": 0.018924,
+      "weight": 0.0179466,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
@@ -3173,7 +3173,7 @@
       "etf_id": "US-FEDM",
       "holding_symbol": "SHEL.L",
       "holding_name": "Shell PLC",
-      "weight": 0.0183456,
+      "weight": 0.0167108,
       "as_of": null,
       "source": "yahoo",
       "rank": 3,
@@ -3187,7 +3187,7 @@
       "etf_id": "US-FEDM",
       "holding_symbol": "NOVN.SW",
       "holding_name": "Novartis AG Registered Shares",
-      "weight": 0.0169365,
+      "weight": 0.0159233,
       "as_of": null,
       "source": "yahoo",
       "rank": 4,
@@ -3199,40 +3199,12 @@
     },
     {
       "etf_id": "US-FEDM",
-      "holding_symbol": "SAP.DE",
-      "holding_name": "SAP SE",
-      "weight": 0.0152111,
+      "holding_symbol": "AZN.L",
+      "holding_name": "AstraZeneca PLC",
+      "weight": 0.0144462,
       "as_of": null,
       "source": "yahoo",
       "rank": 5,
-      "holding_name_en": "SAP SE",
-      "holding_name_zh": null,
-      "display_name": "SAP SE",
-      "display_label": "(SAP.DE)SAP SE",
-      "bilingual_name": "SAP SE"
-    },
-    {
-      "etf_id": "US-FEDM",
-      "holding_symbol": "SIE.DE",
-      "holding_name": "Siemens AG",
-      "weight": 0.0148979,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 6,
-      "holding_name_en": "Siemens AG",
-      "holding_name_zh": null,
-      "display_name": "Siemens AG",
-      "display_label": "(SIE.DE)Siemens AG",
-      "bilingual_name": "Siemens AG"
-    },
-    {
-      "etf_id": "US-FEDM",
-      "holding_symbol": "AZN.L",
-      "holding_name": "AstraZeneca PLC",
-      "weight": 0.0146149,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 7,
       "holding_name_en": "AstraZeneca PLC",
       "holding_name_zh": null,
       "display_name": "AstraZeneca PLC",
@@ -3241,51 +3213,79 @@
     },
     {
       "etf_id": "US-FEDM",
-      "holding_symbol": "6857.T",
-      "holding_name": "Advantest Corp",
-      "weight": 0.013988,
+      "holding_symbol": "SAN.PA",
+      "holding_name": "Sanofi SA",
+      "weight": 0.0143462,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 6,
+      "holding_name_en": "Sanofi SA",
+      "holding_name_zh": null,
+      "display_name": "Sanofi SA",
+      "display_label": "(SAN.PA)Sanofi SA",
+      "bilingual_name": "Sanofi SA"
+    },
+    {
+      "etf_id": "US-FEDM",
+      "holding_symbol": "SIE.DE",
+      "holding_name": "Siemens AG",
+      "weight": 0.0141524,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 7,
+      "holding_name_en": "Siemens AG",
+      "holding_name_zh": null,
+      "display_name": "Siemens AG",
+      "display_label": "(SIE.DE)Siemens AG",
+      "bilingual_name": "Siemens AG"
+    },
+    {
+      "etf_id": "US-FEDM",
+      "holding_symbol": "SAP.DE",
+      "holding_name": "SAP SE",
+      "weight": 0.0138211,
       "as_of": null,
       "source": "yahoo",
       "rank": 8,
-      "holding_name_en": "Advantest Corp",
+      "holding_name_en": "SAP SE",
       "holding_name_zh": null,
-      "display_name": "Advantest Corp",
-      "display_label": "(6857.T)Advantest Corp",
-      "bilingual_name": "Advantest Corp"
+      "display_name": "SAP SE",
+      "display_label": "(SAP.DE)SAP SE",
+      "bilingual_name": "SAP SE"
     },
     {
       "etf_id": "US-FEDM",
-      "holding_symbol": "6098.T",
-      "holding_name": "Recruit Holdings Co Ltd",
-      "weight": 0.0136964,
+      "holding_symbol": "6501.T",
+      "holding_name": "Hitachi Ltd",
+      "weight": 0.0137621,
       "as_of": null,
       "source": "yahoo",
       "rank": 9,
-      "holding_name_en": "Recruit Holdings Co Ltd",
+      "holding_name_en": "Hitachi Ltd",
       "holding_name_zh": null,
-      "display_name": "Recruit Holdings Co Ltd",
-      "display_label": "(6098.T)Recruit Holdings Co Ltd",
-      "bilingual_name": "Recruit Holdings Co Ltd"
+      "display_name": "Hitachi Ltd",
+      "display_label": "(6501.T)Hitachi Ltd",
+      "bilingual_name": "Hitachi Ltd"
     },
     {
       "etf_id": "US-FEDM",
-      "holding_symbol": "CBA.AX",
-      "holding_name": "Commonwealth Bank of Australia",
-      "weight": 0.0132395,
+      "holding_symbol": "ZURN.SW",
+      "holding_name": "Zurich Insurance Group AG",
+      "weight": 0.0132738,
       "as_of": null,
       "source": "yahoo",
       "rank": 10,
-      "holding_name_en": "Commonwealth Bank of Australia",
+      "holding_name_en": "Zurich Insurance Group AG",
       "holding_name_zh": null,
-      "display_name": "Commonwealth Bank of Australia",
-      "display_label": "(CBA.AX)Commonwealth Bank of Australia",
-      "bilingual_name": "Commonwealth Bank of Australia"
+      "display_name": "Zurich Insurance Group AG",
+      "display_label": "(ZURN.SW)Zurich Insurance Group AG",
+      "bilingual_name": "Zurich Insurance Group AG"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.168405,
-    "top_3_weight": 0.065821
+    "top_10_weight": 0.159025,
+    "top_3_weight": 0.0593
   },
   "research": {
     "tier": "context",

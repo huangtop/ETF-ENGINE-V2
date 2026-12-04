@@ -55,11 +55,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": -58.9884,
+      "value": -58.9614,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 46.2091,
+      "value": 46.2101,
       "unit": "percent"
     },
     "beta": {
@@ -79,18 +79,18 @@
       "unit": "ratio"
     },
     "total_return_since_inception": {
-      "value": -29.4793,
+      "value": -29.4645,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 35.7906,
+      "value": 35.7918,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 18.1062,
+    "value": 18.11,
     "currency": "USD"
   },
   "trend": [
@@ -892,7 +892,7 @@
     },
     {
       "date": "2026-12-03",
-      "value": 70.52
+      "value": 70.54
     }
   ],
   "price_history": {
@@ -904,10 +904,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 18385.0,
-    "average_volume_20d": 11094.25,
-    "average_dollar_volume_20d": 198396.5396,
-    "relative_volume_20d": 1.6572,
+    "latest_volume": 18400.0,
+    "average_volume_20d": 11095.0,
+    "average_dollar_volume_20d": 198413.6165,
+    "relative_volume_20d": 1.6584,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -917,7 +917,7 @@
       "etf_id": "US-SMRF",
       "holding_symbol": "1816.HK",
       "holding_name": "CGN Power Co Ltd Class H",
-      "weight": 0.0552232,
+      "weight": 0.0618317,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -931,7 +931,7 @@
       "etf_id": "US-SMRF",
       "holding_symbol": "NXE.TO",
       "holding_name": "NexGen Energy Ltd",
-      "weight": 0.0491061,
+      "weight": 0.0499951,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
@@ -945,7 +945,7 @@
       "etf_id": "US-SMRF",
       "holding_symbol": "BWXT",
       "holding_name": "BWX Technologies Inc",
-      "weight": 0.0472959,
+      "weight": 0.0487505,
       "as_of": null,
       "source": "yahoo",
       "rank": 3,
@@ -959,7 +959,7 @@
       "etf_id": "US-SMRF",
       "holding_symbol": "KAP",
       "holding_name": "National Atomic Co Kazatomprom JSC GDR - Regulation S",
-      "weight": 0.0468039,
+      "weight": 0.0473434,
       "as_of": null,
       "source": "yahoo",
       "rank": 4,
@@ -973,7 +973,7 @@
       "etf_id": "US-SMRF",
       "holding_symbol": "CCO.TO",
       "holding_name": "Cameco Corp",
-      "weight": 0.0454343,
+      "weight": 0.0435891,
       "as_of": null,
       "source": "yahoo",
       "rank": 5,
@@ -987,7 +987,7 @@
       "etf_id": "US-SMRF",
       "holding_symbol": "UEC",
       "holding_name": "Uranium Energy Corp",
-      "weight": 0.0422684,
+      "weight": 0.0380858,
       "as_of": null,
       "source": "yahoo",
       "rank": 6,
@@ -1001,7 +1001,7 @@
       "etf_id": "US-SMRF",
       "holding_symbol": "OKLO",
       "holding_name": "Oklo Inc Class A Shares",
-      "weight": 0.0376007,
+      "weight": 0.0362199,
       "as_of": null,
       "source": "yahoo",
       "rank": 7,
@@ -1013,26 +1013,12 @@
     },
     {
       "etf_id": "US-SMRF",
-      "holding_symbol": "PDN.AX",
-      "holding_name": "Paladin Energy Ltd",
-      "weight": 0.0264374,
+      "holding_symbol": "DUK",
+      "holding_name": "Duke Energy Corp",
+      "weight": 0.029851,
       "as_of": null,
       "source": "yahoo",
       "rank": 8,
-      "holding_name_en": "Paladin Energy Ltd",
-      "holding_name_zh": null,
-      "display_name": "Paladin Energy Ltd",
-      "display_label": "(PDN.AX)Paladin Energy Ltd",
-      "bilingual_name": "Paladin Energy Ltd"
-    },
-    {
-      "etf_id": "US-SMRF",
-      "holding_symbol": "DUK",
-      "holding_name": "Duke Energy Corp",
-      "weight": 0.0259144,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 9,
       "holding_name_en": "Duke Energy Corp",
       "holding_name_zh": null,
       "display_name": "Duke Energy Corp",
@@ -1041,23 +1027,37 @@
     },
     {
       "etf_id": "US-SMRF",
-      "holding_symbol": "SMR",
-      "holding_name": "NuScale Power Corp Class A",
-      "weight": 0.0255518,
+      "holding_symbol": "D",
+      "holding_name": "Dominion Energy Inc",
+      "weight": 0.0291545,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 9,
+      "holding_name_en": "Dominion Energy Inc",
+      "holding_name_zh": null,
+      "display_name": "Dominion Energy Inc",
+      "display_label": "(D)Dominion Energy Inc",
+      "bilingual_name": "Dominion Energy Inc"
+    },
+    {
+      "etf_id": "US-SMRF",
+      "holding_symbol": "PDN.AX",
+      "holding_name": "Paladin Energy Ltd",
+      "weight": 0.0258915,
       "as_of": null,
       "source": "yahoo",
       "rank": 10,
-      "holding_name_en": "NuScale Power Corp Class A",
+      "holding_name_en": "Paladin Energy Ltd",
       "holding_name_zh": null,
-      "display_name": "NuScale Power Corp Class A",
-      "display_label": "(SMR)NuScale Power Corp Class A",
-      "bilingual_name": "NuScale Power Corp Class A"
+      "display_name": "Paladin Energy Ltd",
+      "display_label": "(PDN.AX)Paladin Energy Ltd",
+      "bilingual_name": "Paladin Energy Ltd"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.401636,
-    "top_3_weight": 0.151625
+    "top_10_weight": 0.410713,
+    "top_3_weight": 0.160577
   },
   "research": {
     "tier": "context",

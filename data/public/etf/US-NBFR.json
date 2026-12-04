@@ -51,11 +51,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": -11.123,
+      "value": -11.145,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 18.164,
+      "value": 18.1644,
       "unit": "percent"
     },
     "beta": {
@@ -75,18 +75,18 @@
       "unit": "ratio"
     },
     "total_return_since_inception": {
-      "value": -0.9466,
+      "value": -0.9636,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 7.9395,
+      "value": 7.9404,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 25.0443,
+    "value": 25.04,
     "currency": "USD"
   },
   "trend": [
@@ -876,7 +876,7 @@
     },
     {
       "date": "2026-12-03",
-      "value": 99.05
+      "value": 99.04
     }
   ],
   "price_history": {
@@ -888,10 +888,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 8923.0,
-    "average_volume_20d": 5391.15,
-    "average_dollar_volume_20d": 133513.6644,
-    "relative_volume_20d": 1.6551,
+    "latest_volume": 8900.0,
+    "average_volume_20d": 5390.0,
+    "average_dollar_volume_20d": 133482.9503,
+    "relative_volume_20d": 1.6512,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -901,7 +901,7 @@
       "etf_id": "US-NBFR",
       "holding_symbol": "AAPL",
       "holding_name": "Apple Inc",
-      "weight": 0.0872003,
+      "weight": 0.0916861,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -913,26 +913,12 @@
     },
     {
       "etf_id": "US-NBFR",
-      "holding_symbol": "NVDA",
-      "holding_name": "NVIDIA Corp",
-      "weight": 0.0812568,
+      "holding_symbol": "MSFT",
+      "holding_name": "Microsoft Corp",
+      "weight": 0.0737925,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
-      "holding_name_en": "NVIDIA Corp",
-      "holding_name_zh": "輝達",
-      "display_name": "輝達",
-      "display_label": "(NVDA)輝達",
-      "bilingual_name": "NVIDIA Corp（輝達）"
-    },
-    {
-      "etf_id": "US-NBFR",
-      "holding_symbol": "MSFT",
-      "holding_name": "Microsoft Corp",
-      "weight": 0.0772263,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 3,
       "holding_name_en": "Microsoft Corp",
       "holding_name_zh": "微軟",
       "display_name": "微軟",
@@ -941,9 +927,23 @@
     },
     {
       "etf_id": "US-NBFR",
+      "holding_symbol": "NVDA",
+      "holding_name": "NVIDIA Corp",
+      "weight": 0.0620036,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 3,
+      "holding_name_en": "NVIDIA Corp",
+      "holding_name_zh": "輝達",
+      "display_name": "輝達",
+      "display_label": "(NVDA)輝達",
+      "bilingual_name": "NVIDIA Corp（輝達）"
+    },
+    {
+      "etf_id": "US-NBFR",
       "holding_symbol": "AMZN",
       "holding_name": "Amazon.com Inc",
-      "weight": 0.0478772,
+      "weight": 0.0527573,
       "as_of": null,
       "source": "yahoo",
       "rank": 4,
@@ -957,7 +957,7 @@
       "etf_id": "US-NBFR",
       "holding_symbol": "WMT",
       "holding_name": "Walmart Inc",
-      "weight": 0.0474781,
+      "weight": 0.0511646,
       "as_of": null,
       "source": "yahoo",
       "rank": 5,
@@ -969,12 +969,26 @@
     },
     {
       "etf_id": "US-NBFR",
-      "holding_symbol": "MU",
-      "holding_name": "Micron Technology Inc",
-      "weight": 0.0450317,
+      "holding_symbol": "TSLA",
+      "holding_name": "Tesla Inc",
+      "weight": 0.040729,
       "as_of": null,
       "source": "yahoo",
       "rank": 6,
+      "holding_name_en": "Tesla Inc",
+      "holding_name_zh": "特斯拉",
+      "display_name": "特斯拉",
+      "display_label": "(TSLA)特斯拉",
+      "bilingual_name": "Tesla Inc（特斯拉）"
+    },
+    {
+      "etf_id": "US-NBFR",
+      "holding_symbol": "MU",
+      "holding_name": "Micron Technology Inc",
+      "weight": 0.0359729,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 7,
       "holding_name_en": "Micron Technology Inc",
       "holding_name_zh": "美光科技",
       "display_name": "美光科技",
@@ -985,10 +999,10 @@
       "etf_id": "US-NBFR",
       "holding_symbol": "AMD",
       "holding_name": "Advanced Micro Devices Inc",
-      "weight": 0.04089,
+      "weight": 0.0354693,
       "as_of": null,
       "source": "yahoo",
-      "rank": 7,
+      "rank": 8,
       "holding_name_en": "Advanced Micro Devices Inc",
       "holding_name_zh": "超微半導體",
       "display_name": "超微半導體",
@@ -997,23 +1011,9 @@
     },
     {
       "etf_id": "US-NBFR",
-      "holding_symbol": "TSLA",
-      "holding_name": "Tesla Inc",
-      "weight": 0.0384507,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 8,
-      "holding_name_en": "Tesla Inc",
-      "holding_name_zh": "特斯拉",
-      "display_name": "特斯拉",
-      "display_label": "(TSLA)特斯拉",
-      "bilingual_name": "Tesla Inc（特斯拉）"
-    },
-    {
-      "etf_id": "US-NBFR",
       "holding_symbol": "META",
       "holding_name": "Meta Platforms Inc Class A",
-      "weight": 0.0332492,
+      "weight": 0.0350569,
       "as_of": null,
       "source": "yahoo",
       "rank": 9,
@@ -1025,23 +1025,23 @@
     },
     {
       "etf_id": "US-NBFR",
-      "holding_symbol": "AVGO",
-      "holding_name": "Broadcom Inc",
-      "weight": 0.0295261,
+      "holding_symbol": "GOOGL",
+      "holding_name": "Alphabet Inc Class A",
+      "weight": 0.0316409,
       "as_of": null,
       "source": "yahoo",
       "rank": 10,
-      "holding_name_en": "Broadcom Inc",
-      "holding_name_zh": "博通",
-      "display_name": "博通",
-      "display_label": "(AVGO)博通",
-      "bilingual_name": "Broadcom Inc（博通）"
+      "holding_name_en": "Alphabet Inc Class A",
+      "holding_name_zh": "Alphabet A類股",
+      "display_name": "Alphabet A類股",
+      "display_label": "(GOOGL)Alphabet A類股",
+      "bilingual_name": "Alphabet Inc Class A（Alphabet A類股）"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.528186,
-    "top_3_weight": 0.245683
+    "top_10_weight": 0.510273,
+    "top_3_weight": 0.227482
   },
   "research": {
     "tier": "context",

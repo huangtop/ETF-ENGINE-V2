@@ -51,11 +51,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": 4.8017,
+      "value": 4.8027,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": 17.439,
+      "value": 17.4403,
       "unit": "percent"
     },
     "annualized_volatility": {
@@ -75,22 +75,22 @@
       "unit": "percent"
     },
     "sharpe_ratio": {
-      "value": 0.5255,
+      "value": 0.5256,
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": 17.439,
+      "value": 17.4403,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 20.2411,
+      "value": 20.2412,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 37.7836,
+    "value": 37.784,
     "currency": "USD"
   },
   "trend": [
@@ -2140,10 +2140,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 7055.0,
-    "average_volume_20d": 12047.75,
-    "average_dollar_volume_20d": 443056.3102,
-    "relative_volume_20d": 0.5856,
+    "latest_volume": 7100.0,
+    "average_volume_20d": 12050.0,
+    "average_dollar_volume_20d": 443141.4655,
+    "relative_volume_20d": 0.5892,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -2153,7 +2153,7 @@
       "etf_id": "US-FFEM",
       "holding_symbol": "2330.TW",
       "holding_name": "Taiwan Semiconductor Manufacturing Co Ltd",
-      "weight": 0.18141149,
+      "weight": 0.17640129,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -2167,7 +2167,7 @@
       "etf_id": "US-FFEM",
       "holding_symbol": "005930.KQ",
       "holding_name": "Samsung Electronics Co Ltd",
-      "weight": 0.08138409,
+      "weight": 0.0659383,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
@@ -2181,7 +2181,7 @@
       "etf_id": "US-FFEM",
       "holding_symbol": "000660.KQ",
       "holding_name": "SK hynix Inc",
-      "weight": 0.0576985,
+      "weight": 0.0454726,
       "as_of": null,
       "source": "yahoo",
       "rank": 3,
@@ -2195,7 +2195,7 @@
       "etf_id": "US-FFEM",
       "holding_symbol": "0700.HK",
       "holding_name": "Tencent Holdings Ltd",
-      "weight": 0.0439755,
+      "weight": 0.0419921,
       "as_of": null,
       "source": "yahoo",
       "rank": 4,
@@ -2209,7 +2209,7 @@
       "etf_id": "US-FFEM",
       "holding_symbol": "2454.TW",
       "holding_name": "MediaTek Inc",
-      "weight": 0.0261208,
+      "weight": 0.0294725,
       "as_of": null,
       "source": "yahoo",
       "rank": 5,
@@ -2221,40 +2221,12 @@
     },
     {
       "etf_id": "US-FFEM",
-      "holding_symbol": "00939",
-      "holding_name": "China Construction Bank Corp Class H",
-      "weight": 0.0199008,
+      "holding_symbol": "HDB",
+      "holding_name": "HDFC Bank Ltd ADR",
+      "weight": 0.0216573,
       "as_of": null,
       "source": "yahoo",
       "rank": 6,
-      "holding_name_en": "China Construction Bank Corp Class H",
-      "holding_name_zh": null,
-      "display_name": "China Construction Bank Corp Class H",
-      "display_label": "(00939)China Construction Bank Corp Class H",
-      "bilingual_name": "China Construction Bank Corp Class H"
-    },
-    {
-      "etf_id": "US-FFEM",
-      "holding_symbol": "9988.HK",
-      "holding_name": "Alibaba Group Holding Ltd Ordinary Shares",
-      "weight": 0.0182827,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 7,
-      "holding_name_en": "Alibaba Group Holding Ltd Ordinary Shares",
-      "holding_name_zh": null,
-      "display_name": "Alibaba Group Holding Ltd Ordinary Shares",
-      "display_label": "(9988.HK)Alibaba Group Holding Ltd Ordinary Shares",
-      "bilingual_name": "Alibaba Group Holding Ltd Ordinary Shares"
-    },
-    {
-      "etf_id": "US-FFEM",
-      "holding_symbol": "HDB",
-      "holding_name": "HDFC Bank Ltd ADR",
-      "weight": 0.0177888,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 8,
       "holding_name_en": "HDFC Bank Ltd ADR",
       "holding_name_zh": null,
       "display_name": "HDFC Bank Ltd ADR",
@@ -2263,12 +2235,26 @@
     },
     {
       "etf_id": "US-FFEM",
-      "holding_symbol": "IBN",
-      "holding_name": "ICICI Bank Ltd ADR",
-      "weight": 0.0155882,
+      "holding_symbol": "00939",
+      "holding_name": "China Construction Bank Corp Class H",
+      "weight": 0.020116,
       "as_of": null,
       "source": "yahoo",
-      "rank": 9,
+      "rank": 7,
+      "holding_name_en": "China Construction Bank Corp Class H",
+      "holding_name_zh": null,
+      "display_name": "China Construction Bank Corp Class H",
+      "display_label": "(00939)China Construction Bank Corp Class H",
+      "bilingual_name": "China Construction Bank Corp Class H"
+    },
+    {
+      "etf_id": "US-FFEM",
+      "holding_symbol": "IBN",
+      "holding_name": "ICICI Bank Ltd ADR",
+      "weight": 0.0196608,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 8,
       "holding_name_en": "ICICI Bank Ltd ADR",
       "holding_name_zh": null,
       "display_name": "ICICI Bank Ltd ADR",
@@ -2279,21 +2265,35 @@
       "etf_id": "US-FFEM",
       "holding_symbol": "BAP",
       "holding_name": "Credicorp Ltd",
-      "weight": 0.0149614,
+      "weight": 0.0158759,
       "as_of": null,
       "source": "yahoo",
-      "rank": 10,
+      "rank": 9,
       "holding_name_en": "Credicorp Ltd",
       "holding_name_zh": null,
       "display_name": "Credicorp Ltd",
       "display_label": "(BAP)Credicorp Ltd",
       "bilingual_name": "Credicorp Ltd"
+    },
+    {
+      "etf_id": "US-FFEM",
+      "holding_symbol": "LT.NS",
+      "holding_name": "Larsen & Toubro Ltd",
+      "weight": 0.0155033,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 10,
+      "holding_name_en": "Larsen & Toubro Ltd",
+      "holding_name_zh": null,
+      "display_name": "Larsen & Toubro Ltd",
+      "display_label": "(LT.NS)Larsen & Toubro Ltd",
+      "bilingual_name": "Larsen & Toubro Ltd"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.477112,
-    "top_3_weight": 0.320494
+    "top_10_weight": 0.45209,
+    "top_3_weight": 0.287812
   },
   "research": {
     "tier": "context",

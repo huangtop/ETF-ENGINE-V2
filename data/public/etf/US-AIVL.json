@@ -55,15 +55,15 @@
   ],
   "metrics": {
     "alpha": {
-      "value": 12.5317,
+      "value": 12.5288,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": 19.3532,
+      "value": 19.3497,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 12.6506,
+      "value": 12.6508,
       "unit": "percent"
     },
     "beta": {
@@ -79,22 +79,22 @@
       "unit": "percent"
     },
     "sharpe_ratio": {
-      "value": 1.4113,
+      "value": 1.411,
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": 19.3532,
+      "value": 19.3497,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 10.3323,
+      "value": 10.3324,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 134.204,
+    "value": 134.2,
     "currency": "USD"
   },
   "trend": [
@@ -3120,7 +3120,7 @@
     },
     {
       "date": "2026-12-03",
-      "value": 155.62
+      "value": 155.61
     }
   ],
   "price_history": {
@@ -3132,10 +3132,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 1068.0,
-    "average_volume_20d": 1773.4,
-    "average_dollar_volume_20d": 236553.0428,
-    "relative_volume_20d": 0.6022,
+    "latest_volume": 1100.0,
+    "average_volume_20d": 1775.0,
+    "average_dollar_volume_20d": 236767.5493,
+    "relative_volume_20d": 0.6197,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -3145,7 +3145,7 @@
       "etf_id": "US-AIVL",
       "holding_symbol": "AAPL",
       "holding_name": "Apple Inc",
-      "weight": 0.0421906,
+      "weight": 0.0435579,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -3159,7 +3159,7 @@
       "etf_id": "US-AIVL",
       "holding_symbol": "AMZN",
       "holding_name": "Amazon.com Inc",
-      "weight": 0.0383575,
+      "weight": 0.0415021,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
@@ -3173,7 +3173,7 @@
       "etf_id": "US-AIVL",
       "holding_symbol": "MSFT",
       "holding_name": "Microsoft Corp",
-      "weight": 0.0350705,
+      "weight": 0.0329044,
       "as_of": null,
       "source": "yahoo",
       "rank": 3,
@@ -3187,7 +3187,7 @@
       "etf_id": "US-AIVL",
       "holding_symbol": "BAC",
       "holding_name": "Bank of America Corp",
-      "weight": 0.0252368,
+      "weight": 0.0246701,
       "as_of": null,
       "source": "yahoo",
       "rank": 4,
@@ -3199,40 +3199,12 @@
     },
     {
       "etf_id": "US-AIVL",
-      "holding_symbol": "PG",
-      "holding_name": "Procter & Gamble Co",
-      "weight": 0.0217158,
+      "holding_symbol": "CMCSA",
+      "holding_name": "Comcast Corp Class A",
+      "weight": 0.0238538,
       "as_of": null,
       "source": "yahoo",
       "rank": 5,
-      "holding_name_en": "Procter & Gamble Co",
-      "holding_name_zh": null,
-      "display_name": "Procter & Gamble Co",
-      "display_label": "(PG)Procter & Gamble Co",
-      "bilingual_name": "Procter & Gamble Co"
-    },
-    {
-      "etf_id": "US-AIVL",
-      "holding_symbol": "MO",
-      "holding_name": "Altria Group Inc",
-      "weight": 0.0217008,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 6,
-      "holding_name_en": "Altria Group Inc",
-      "holding_name_zh": null,
-      "display_name": "Altria Group Inc",
-      "display_label": "(MO)Altria Group Inc",
-      "bilingual_name": "Altria Group Inc"
-    },
-    {
-      "etf_id": "US-AIVL",
-      "holding_symbol": "CMCSA",
-      "holding_name": "Comcast Corp Class A",
-      "weight": 0.0215268,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 7,
       "holding_name_en": "Comcast Corp Class A",
       "holding_name_zh": null,
       "display_name": "Comcast Corp Class A",
@@ -3241,12 +3213,26 @@
     },
     {
       "etf_id": "US-AIVL",
-      "holding_symbol": "ICE",
-      "holding_name": "Intercontinental Exchange Inc",
-      "weight": 0.0212633,
+      "holding_symbol": "PG",
+      "holding_name": "Procter & Gamble Co",
+      "weight": 0.0233647,
       "as_of": null,
       "source": "yahoo",
-      "rank": 8,
+      "rank": 6,
+      "holding_name_en": "Procter & Gamble Co",
+      "holding_name_zh": null,
+      "display_name": "Procter & Gamble Co",
+      "display_label": "(PG)Procter & Gamble Co",
+      "bilingual_name": "Procter & Gamble Co"
+    },
+    {
+      "etf_id": "US-AIVL",
+      "holding_symbol": "ICE",
+      "holding_name": "Intercontinental Exchange Inc",
+      "weight": 0.0225497,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 7,
       "holding_name_en": "Intercontinental Exchange Inc",
       "holding_name_zh": null,
       "display_name": "Intercontinental Exchange Inc",
@@ -3255,9 +3241,23 @@
     },
     {
       "etf_id": "US-AIVL",
+      "holding_symbol": "MO",
+      "holding_name": "Altria Group Inc",
+      "weight": 0.0213638,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 8,
+      "holding_name_en": "Altria Group Inc",
+      "holding_name_zh": null,
+      "display_name": "Altria Group Inc",
+      "display_label": "(MO)Altria Group Inc",
+      "bilingual_name": "Altria Group Inc"
+    },
+    {
+      "etf_id": "US-AIVL",
       "holding_symbol": "MDT",
       "holding_name": "Medtronic PLC",
-      "weight": 0.0208227,
+      "weight": 0.0205382,
       "as_of": null,
       "source": "yahoo",
       "rank": 9,
@@ -3271,7 +3271,7 @@
       "etf_id": "US-AIVL",
       "holding_symbol": "GILD",
       "holding_name": "Gilead Sciences Inc",
-      "weight": 0.0195786,
+      "weight": 0.020183,
       "as_of": null,
       "source": "yahoo",
       "rank": 10,
@@ -3284,8 +3284,8 @@
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.267463,
-    "top_3_weight": 0.115619
+    "top_10_weight": 0.274488,
+    "top_3_weight": 0.117964
   },
   "research": {
     "tier": "context",

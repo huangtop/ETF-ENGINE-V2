@@ -63,15 +63,15 @@
   ],
   "metrics": {
     "alpha": {
-      "value": 6.5177,
+      "value": 6.5171,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": 8.5303,
+      "value": 8.5297,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 15.4616,
+      "value": 15.4617,
       "unit": "percent"
     },
     "beta": {
@@ -91,7 +91,7 @@
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": 8.5303,
+      "value": 8.5297,
       "unit": "percent"
     },
     "tracking_error": {
@@ -102,7 +102,7 @@
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 35.5352,
+    "value": 35.535,
     "currency": "USD"
   },
   "trend": [
@@ -3140,10 +3140,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 3756.0,
-    "average_volume_20d": 18867.8,
-    "average_dollar_volume_20d": 673372.247,
-    "relative_volume_20d": 0.1991,
+    "latest_volume": 3800.0,
+    "average_volume_20d": 18870.0,
+    "average_dollar_volume_20d": 673450.3868,
+    "relative_volume_20d": 0.2014,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -3151,12 +3151,40 @@
   "top_holdings": [
     {
       "etf_id": "US-RSPR",
-      "holding_symbol": "CCI",
-      "holding_name": "Crown Castle Inc",
-      "weight": 0.0396642,
+      "holding_symbol": "EXR",
+      "holding_name": "Extra Space Storage Inc",
+      "weight": 0.0390468,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
+      "holding_name_en": "Extra Space Storage Inc",
+      "holding_name_zh": null,
+      "display_name": "Extra Space Storage Inc",
+      "display_label": "(EXR)Extra Space Storage Inc",
+      "bilingual_name": "Extra Space Storage Inc"
+    },
+    {
+      "etf_id": "US-RSPR",
+      "holding_symbol": "SPG",
+      "holding_name": "Simon Property Group Inc",
+      "weight": 0.0378182,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 2,
+      "holding_name_en": "Simon Property Group Inc",
+      "holding_name_zh": null,
+      "display_name": "Simon Property Group Inc",
+      "display_label": "(SPG)Simon Property Group Inc",
+      "bilingual_name": "Simon Property Group Inc"
+    },
+    {
+      "etf_id": "US-RSPR",
+      "holding_symbol": "CCI",
+      "holding_name": "Crown Castle Inc",
+      "weight": 0.0375075,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 3,
       "holding_name_en": "Crown Castle Inc",
       "holding_name_zh": null,
       "display_name": "Crown Castle Inc",
@@ -3167,10 +3195,10 @@
       "etf_id": "US-RSPR",
       "holding_symbol": "HST",
       "holding_name": "Host Hotels & Resorts Inc",
-      "weight": 0.0385975,
+      "weight": 0.0374871,
       "as_of": null,
       "source": "yahoo",
-      "rank": 2,
+      "rank": 4,
       "holding_name_en": "Host Hotels & Resorts Inc",
       "holding_name_zh": null,
       "display_name": "Host Hotels & Resorts Inc",
@@ -3179,26 +3207,12 @@
     },
     {
       "etf_id": "US-RSPR",
-      "holding_symbol": "EXR",
-      "holding_name": "Extra Space Storage Inc",
-      "weight": 0.0375185,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 3,
-      "holding_name_en": "Extra Space Storage Inc",
-      "holding_name_zh": null,
-      "display_name": "Extra Space Storage Inc",
-      "display_label": "(EXR)Extra Space Storage Inc",
-      "bilingual_name": "Extra Space Storage Inc"
-    },
-    {
-      "etf_id": "US-RSPR",
       "holding_symbol": "PSA",
       "holding_name": "Public Storage",
-      "weight": 0.0370739,
+      "weight": 0.037486,
       "as_of": null,
       "source": "yahoo",
-      "rank": 4,
+      "rank": 5,
       "holding_name_en": "Public Storage",
       "holding_name_zh": null,
       "display_name": "Public Storage",
@@ -3207,37 +3221,23 @@
     },
     {
       "etf_id": "US-RSPR",
-      "holding_symbol": "AMT",
-      "holding_name": "American Tower Corp",
-      "weight": 0.0359903,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 5,
-      "holding_name_en": "American Tower Corp",
-      "holding_name_zh": "美國電塔",
-      "display_name": "美國電塔",
-      "display_label": "(AMT)美國電塔",
-      "bilingual_name": "American Tower Corp（美國電塔）"
-    },
-    {
-      "etf_id": "US-RSPR",
-      "holding_symbol": "SPG",
-      "holding_name": "Simon Property Group Inc",
-      "weight": 0.0358027,
+      "holding_symbol": "CSGP",
+      "holding_name": "CoStar Group Inc",
+      "weight": 0.037356,
       "as_of": null,
       "source": "yahoo",
       "rank": 6,
-      "holding_name_en": "Simon Property Group Inc",
+      "holding_name_en": "CoStar Group Inc",
       "holding_name_zh": null,
-      "display_name": "Simon Property Group Inc",
-      "display_label": "(SPG)Simon Property Group Inc",
-      "bilingual_name": "Simon Property Group Inc"
+      "display_name": "CoStar Group Inc",
+      "display_label": "(CSGP)CoStar Group Inc",
+      "bilingual_name": "CoStar Group Inc"
     },
     {
       "etf_id": "US-RSPR",
       "holding_symbol": "KIM",
       "holding_name": "Kimco Realty Corp",
-      "weight": 0.0349798,
+      "weight": 0.0359419,
       "as_of": null,
       "source": "yahoo",
       "rank": 7,
@@ -3249,37 +3249,37 @@
     },
     {
       "etf_id": "US-RSPR",
-      "holding_symbol": "CSGP",
-      "holding_name": "CoStar Group Inc",
-      "weight": 0.0342956,
+      "holding_symbol": "AMT",
+      "holding_name": "American Tower Corp",
+      "weight": 0.034867,
       "as_of": null,
       "source": "yahoo",
       "rank": 8,
-      "holding_name_en": "CoStar Group Inc",
-      "holding_name_zh": null,
-      "display_name": "CoStar Group Inc",
-      "display_label": "(CSGP)CoStar Group Inc",
-      "bilingual_name": "CoStar Group Inc"
+      "holding_name_en": "American Tower Corp",
+      "holding_name_zh": "美國電塔",
+      "display_name": "美國電塔",
+      "display_label": "(AMT)美國電塔",
+      "bilingual_name": "American Tower Corp（美國電塔）"
     },
     {
       "etf_id": "US-RSPR",
-      "holding_symbol": "IRM",
-      "holding_name": "Iron Mountain Inc",
-      "weight": 0.034011,
+      "holding_symbol": "WELL",
+      "holding_name": "Welltower Inc",
+      "weight": 0.0344748,
       "as_of": null,
       "source": "yahoo",
       "rank": 9,
-      "holding_name_en": "Iron Mountain Inc",
+      "holding_name_en": "Welltower Inc",
       "holding_name_zh": null,
-      "display_name": "Iron Mountain Inc",
-      "display_label": "(IRM)Iron Mountain Inc",
-      "bilingual_name": "Iron Mountain Inc"
+      "display_name": "Welltower Inc",
+      "display_label": "(WELL)Welltower Inc",
+      "bilingual_name": "Welltower Inc"
     },
     {
       "etf_id": "US-RSPR",
       "holding_symbol": "UDR",
       "holding_name": "UDR Inc",
-      "weight": 0.0337398,
+      "weight": 0.0339209,
       "as_of": null,
       "source": "yahoo",
       "rank": 10,
@@ -3292,8 +3292,8 @@
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.361673,
-    "top_3_weight": 0.11578
+    "top_10_weight": 0.365906,
+    "top_3_weight": 0.114373
   },
   "research": {
     "tier": "context",

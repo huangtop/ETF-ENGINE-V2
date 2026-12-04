@@ -51,11 +51,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": 51.1263,
+      "value": 51.1677,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 15.2429,
+      "value": 15.2459,
       "unit": "percent"
     },
     "beta": {
@@ -75,18 +75,18 @@
       "unit": "ratio"
     },
     "total_return_since_inception": {
-      "value": 8.4807,
+      "value": 8.4894,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 14.3331,
+      "value": 14.336,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 27.2178,
+    "value": 27.22,
     "currency": "USD"
   },
   "trend": [
@@ -292,7 +292,7 @@
     },
     {
       "date": "2026-12-03",
-      "value": 108.48
+      "value": 108.49
     }
   ],
   "price_history": {
@@ -304,10 +304,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 43045.0,
-    "average_volume_20d": 75862.25,
-    "average_dollar_volume_20d": 1996943.2273,
-    "relative_volume_20d": 0.5674,
+    "latest_volume": 43000.0,
+    "average_volume_20d": 75860.0,
+    "average_dollar_volume_20d": 1996886.7155,
+    "relative_volume_20d": 0.5668,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -317,7 +317,7 @@
       "etf_id": "US-AIBF",
       "holding_symbol": "WMT",
       "holding_name": "Walmart Inc",
-      "weight": 0.0440733,
+      "weight": 0.0453182,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -329,26 +329,12 @@
     },
     {
       "etf_id": "US-AIBF",
-      "holding_symbol": "LLY",
-      "holding_name": "Eli Lilly and Co",
-      "weight": 0.0434514,
+      "holding_symbol": "COST",
+      "holding_name": "Costco Wholesale Corp",
+      "weight": 0.0422614,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
-      "holding_name_en": "Eli Lilly and Co",
-      "holding_name_zh": null,
-      "display_name": "Eli Lilly and Co",
-      "display_label": "(LLY)Eli Lilly and Co",
-      "bilingual_name": "Eli Lilly and Co"
-    },
-    {
-      "etf_id": "US-AIBF",
-      "holding_symbol": "COST",
-      "holding_name": "Costco Wholesale Corp",
-      "weight": 0.0405691,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 3,
       "holding_name_en": "Costco Wholesale Corp",
       "holding_name_zh": null,
       "display_name": "Costco Wholesale Corp",
@@ -357,9 +343,23 @@
     },
     {
       "etf_id": "US-AIBF",
+      "holding_symbol": "LLY",
+      "holding_name": "Eli Lilly and Co",
+      "weight": 0.0418407,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 3,
+      "holding_name_en": "Eli Lilly and Co",
+      "holding_name_zh": null,
+      "display_name": "Eli Lilly and Co",
+      "display_label": "(LLY)Eli Lilly and Co",
+      "bilingual_name": "Eli Lilly and Co"
+    },
+    {
+      "etf_id": "US-AIBF",
       "holding_symbol": "ABBV",
       "holding_name": "AbbVie Inc",
-      "weight": 0.0405239,
+      "weight": 0.0391598,
       "as_of": null,
       "source": "yahoo",
       "rank": 4,
@@ -371,26 +371,12 @@
     },
     {
       "etf_id": "US-AIBF",
-      "holding_symbol": "JNJ",
-      "holding_name": "Johnson & Johnson",
-      "weight": 0.0350237,
+      "holding_symbol": "PG",
+      "holding_name": "Procter & Gamble Co",
+      "weight": 0.0340699,
       "as_of": null,
       "source": "yahoo",
       "rank": 5,
-      "holding_name_en": "Johnson & Johnson",
-      "holding_name_zh": null,
-      "display_name": "Johnson & Johnson",
-      "display_label": "(JNJ)Johnson & Johnson",
-      "bilingual_name": "Johnson & Johnson"
-    },
-    {
-      "etf_id": "US-AIBF",
-      "holding_symbol": "PG",
-      "holding_name": "Procter & Gamble Co",
-      "weight": 0.0325336,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 6,
       "holding_name_en": "Procter & Gamble Co",
       "holding_name_zh": null,
       "display_name": "Procter & Gamble Co",
@@ -399,26 +385,26 @@
     },
     {
       "etf_id": "US-AIBF",
-      "holding_symbol": "KO",
-      "holding_name": "Coca-Cola Co",
-      "weight": 0.0323213,
+      "holding_symbol": "JNJ",
+      "holding_name": "Johnson & Johnson",
+      "weight": 0.0339604,
       "as_of": null,
       "source": "yahoo",
-      "rank": 7,
-      "holding_name_en": "Coca-Cola Co",
+      "rank": 6,
+      "holding_name_en": "Johnson & Johnson",
       "holding_name_zh": null,
-      "display_name": "Coca-Cola Co",
-      "display_label": "(KO)Coca-Cola Co",
-      "bilingual_name": "Coca-Cola Co"
+      "display_name": "Johnson & Johnson",
+      "display_label": "(JNJ)Johnson & Johnson",
+      "bilingual_name": "Johnson & Johnson"
     },
     {
       "etf_id": "US-AIBF",
       "holding_symbol": "PANW",
       "holding_name": "Palo Alto Networks Inc",
-      "weight": 0.0298084,
+      "weight": 0.0322485,
       "as_of": null,
       "source": "yahoo",
-      "rank": 8,
+      "rank": 7,
       "holding_name_en": "Palo Alto Networks Inc",
       "holding_name_zh": "Palo Alto Networks",
       "display_name": "Palo Alto Networks",
@@ -427,9 +413,23 @@
     },
     {
       "etf_id": "US-AIBF",
+      "holding_symbol": "KO",
+      "holding_name": "Coca-Cola Co",
+      "weight": 0.0320997,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 8,
+      "holding_name_en": "Coca-Cola Co",
+      "holding_name_zh": null,
+      "display_name": "Coca-Cola Co",
+      "display_label": "(KO)Coca-Cola Co",
+      "bilingual_name": "Coca-Cola Co"
+    },
+    {
+      "etf_id": "US-AIBF",
       "holding_symbol": "HD",
       "holding_name": "The Home Depot Inc",
-      "weight": 0.0293158,
+      "weight": 0.0309039,
       "as_of": null,
       "source": "yahoo",
       "rank": 9,
@@ -441,23 +441,23 @@
     },
     {
       "etf_id": "US-AIBF",
-      "holding_symbol": "MRK",
-      "holding_name": "Merck & Co Inc",
-      "weight": 0.0283523,
+      "holding_symbol": "GE",
+      "holding_name": "GE Aerospace",
+      "weight": 0.0292428,
       "as_of": null,
       "source": "yahoo",
       "rank": 10,
-      "holding_name_en": "Merck & Co Inc",
+      "holding_name_en": "GE Aerospace",
       "holding_name_zh": null,
-      "display_name": "Merck & Co Inc",
-      "display_label": "(MRK)Merck & Co Inc",
-      "bilingual_name": "Merck & Co Inc"
+      "display_name": "GE Aerospace",
+      "display_label": "(GE)GE Aerospace",
+      "bilingual_name": "GE Aerospace"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.355973,
-    "top_3_weight": 0.128094
+    "top_10_weight": 0.361105,
+    "top_3_weight": 0.12942
   },
   "research": {
     "tier": "context",

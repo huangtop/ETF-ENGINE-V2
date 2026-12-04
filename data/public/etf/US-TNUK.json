@@ -55,11 +55,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": -29.2368,
+      "value": -29.2347,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 34.1702,
+      "value": 34.1704,
       "unit": "percent"
     },
     "beta": {
@@ -79,18 +79,18 @@
       "unit": "ratio"
     },
     "total_return_since_inception": {
-      "value": -15.1588,
+      "value": -15.1572,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 25.9134,
+      "value": 25.9136,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 21.1246,
+    "value": 21.125,
     "currency": "USD"
   },
   "trend": [
@@ -1068,10 +1068,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 141.0,
-    "average_volume_20d": 797.05,
-    "average_dollar_volume_20d": 15856.5284,
-    "relative_volume_20d": 0.1769,
+    "latest_volume": 100.0,
+    "average_volume_20d": 795.0,
+    "average_dollar_volume_20d": 15813.225,
+    "relative_volume_20d": 0.1258,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -1079,40 +1079,12 @@
   "top_holdings": [
     {
       "etf_id": "US-TNUK",
-      "holding_symbol": "MIR",
-      "holding_name": "Mirion Technologies Inc Ordinary Shares Class A",
-      "weight": 0.0951367,
+      "holding_symbol": "CW",
+      "holding_name": "Curtiss-Wright Corp",
+      "weight": 0.0812362,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
-      "holding_name_en": "Mirion Technologies Inc Ordinary Shares Class A",
-      "holding_name_zh": null,
-      "display_name": "Mirion Technologies Inc Ordinary Shares Class A",
-      "display_label": "(MIR)Mirion Technologies Inc Ordinary Shares Class A",
-      "bilingual_name": "Mirion Technologies Inc Ordinary Shares Class A"
-    },
-    {
-      "etf_id": "US-TNUK",
-      "holding_symbol": "BWXT",
-      "holding_name": "BWX Technologies Inc",
-      "weight": 0.0654611,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 2,
-      "holding_name_en": "BWX Technologies Inc",
-      "holding_name_zh": null,
-      "display_name": "BWX Technologies Inc",
-      "display_label": "(BWXT)BWX Technologies Inc",
-      "bilingual_name": "BWX Technologies Inc"
-    },
-    {
-      "etf_id": "US-TNUK",
-      "holding_symbol": "CW",
-      "holding_name": "Curtiss-Wright Corp",
-      "weight": 0.0648842,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 3,
       "holding_name_en": "Curtiss-Wright Corp",
       "holding_name_zh": null,
       "display_name": "Curtiss-Wright Corp",
@@ -1121,26 +1093,40 @@
     },
     {
       "etf_id": "US-TNUK",
-      "holding_symbol": "ATRL.TO",
-      "holding_name": "Atkinsrealis Group Inc",
-      "weight": 0.0635298,
+      "holding_symbol": "034020.KQ",
+      "holding_name": "Doosan Enerbility Co Ltd",
+      "weight": 0.08042321,
       "as_of": null,
       "source": "yahoo",
-      "rank": 4,
-      "holding_name_en": "Atkinsrealis Group Inc",
+      "rank": 2,
+      "holding_name_en": "Doosan Enerbility Co Ltd",
       "holding_name_zh": null,
-      "display_name": "Atkinsrealis Group Inc",
-      "display_label": "(ATRL.TO)Atkinsrealis Group Inc",
-      "bilingual_name": "Atkinsrealis Group Inc"
+      "display_name": "Doosan Enerbility Co Ltd",
+      "display_label": "(034020.KQ)Doosan Enerbility Co Ltd",
+      "bilingual_name": "Doosan Enerbility Co Ltd"
+    },
+    {
+      "etf_id": "US-TNUK",
+      "holding_symbol": "MIR",
+      "holding_name": "Mirion Technologies Inc Ordinary Shares Class A",
+      "weight": 0.0796849,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 3,
+      "holding_name_en": "Mirion Technologies Inc Ordinary Shares Class A",
+      "holding_name_zh": null,
+      "display_name": "Mirion Technologies Inc Ordinary Shares Class A",
+      "display_label": "(MIR)Mirion Technologies Inc Ordinary Shares Class A",
+      "bilingual_name": "Mirion Technologies Inc Ordinary Shares Class A"
     },
     {
       "etf_id": "US-TNUK",
       "holding_symbol": "CCO.TO",
       "holding_name": "Cameco Corp",
-      "weight": 0.06351,
+      "weight": 0.0758299,
       "as_of": null,
       "source": "yahoo",
-      "rank": 5,
+      "rank": 4,
       "holding_name_en": "Cameco Corp",
       "holding_name_zh": null,
       "display_name": "Cameco Corp",
@@ -1149,9 +1135,23 @@
     },
     {
       "etf_id": "US-TNUK",
+      "holding_symbol": "BWXT",
+      "holding_name": "BWX Technologies Inc",
+      "weight": 0.0750917,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 5,
+      "holding_name_en": "BWX Technologies Inc",
+      "holding_name_zh": null,
+      "display_name": "BWX Technologies Inc",
+      "display_label": "(BWXT)BWX Technologies Inc",
+      "bilingual_name": "BWX Technologies Inc"
+    },
+    {
+      "etf_id": "US-TNUK",
       "holding_symbol": "AMTM",
       "holding_name": "Amentum Holdings Inc",
-      "weight": 0.0634688,
+      "weight": 0.0616828,
       "as_of": null,
       "source": "yahoo",
       "rank": 6,
@@ -1163,26 +1163,40 @@
     },
     {
       "etf_id": "US-TNUK",
-      "holding_symbol": "CEG",
-      "holding_name": "Constellation Energy Corp",
-      "weight": 0.0613402,
+      "holding_symbol": "ATRL.TO",
+      "holding_name": "Atkinsrealis Group Inc",
+      "weight": 0.0451563,
       "as_of": null,
       "source": "yahoo",
       "rank": 7,
-      "holding_name_en": "Constellation Energy Corp",
+      "holding_name_en": "Atkinsrealis Group Inc",
       "holding_name_zh": null,
-      "display_name": "Constellation Energy Corp",
-      "display_label": "(CEG)Constellation Energy Corp",
-      "bilingual_name": "Constellation Energy Corp"
+      "display_name": "Atkinsrealis Group Inc",
+      "display_label": "(ATRL.TO)Atkinsrealis Group Inc",
+      "bilingual_name": "Atkinsrealis Group Inc"
+    },
+    {
+      "etf_id": "US-TNUK",
+      "holding_symbol": "TLN",
+      "holding_name": "Talen Energy Corp Ordinary Shares New",
+      "weight": 0.0447745,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 8,
+      "holding_name_en": "Talen Energy Corp Ordinary Shares New",
+      "holding_name_zh": null,
+      "display_name": "Talen Energy Corp Ordinary Shares New",
+      "display_label": "(TLN)Talen Energy Corp Ordinary Shares New",
+      "bilingual_name": "Talen Energy Corp Ordinary Shares New"
     },
     {
       "etf_id": "US-TNUK",
       "holding_symbol": "FORTUM.HE",
       "holding_name": "Fortum Oyj",
-      "weight": 0.0594723,
+      "weight": 0.043452,
       "as_of": null,
       "source": "yahoo",
-      "rank": 8,
+      "rank": 9,
       "holding_name_en": "Fortum Oyj",
       "holding_name_zh": null,
       "display_name": "Fortum Oyj",
@@ -1191,37 +1205,23 @@
     },
     {
       "etf_id": "US-TNUK",
-      "holding_symbol": "034020.KQ",
-      "holding_name": "Doosan Enerbility Co Ltd",
-      "weight": 0.0575442,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 9,
-      "holding_name_en": "Doosan Enerbility Co Ltd",
-      "holding_name_zh": null,
-      "display_name": "Doosan Enerbility Co Ltd",
-      "display_label": "(034020.KQ)Doosan Enerbility Co Ltd",
-      "bilingual_name": "Doosan Enerbility Co Ltd"
-    },
-    {
-      "etf_id": "US-TNUK",
-      "holding_symbol": "PEG",
-      "holding_name": "Public Service Enterprise Group Inc",
-      "weight": 0.0559307,
+      "holding_symbol": "RYCEY",
+      "holding_name": "Rolls-Royce Holdings PLC ADR",
+      "weight": 0.0432838,
       "as_of": null,
       "source": "yahoo",
       "rank": 10,
-      "holding_name_en": "Public Service Enterprise Group Inc",
+      "holding_name_en": "Rolls-Royce Holdings PLC ADR",
       "holding_name_zh": null,
-      "display_name": "Public Service Enterprise Group Inc",
-      "display_label": "(PEG)Public Service Enterprise Group Inc",
-      "bilingual_name": "Public Service Enterprise Group Inc"
+      "display_name": "Rolls-Royce Holdings PLC ADR",
+      "display_label": "(RYCEY)Rolls-Royce Holdings PLC ADR",
+      "bilingual_name": "Rolls-Royce Holdings PLC ADR"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.650278,
-    "top_3_weight": 0.225482
+    "top_10_weight": 0.630615,
+    "top_3_weight": 0.241344
   },
   "research": {
     "tier": "context",

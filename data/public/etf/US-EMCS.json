@@ -51,11 +51,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": 7.3043,
+      "value": 7.3033,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": 20.6929,
+      "value": 20.6917,
       "unit": "percent"
     },
     "annualized_volatility": {
@@ -75,11 +75,11 @@
       "unit": "percent"
     },
     "sharpe_ratio": {
-      "value": 0.6037,
+      "value": 0.6036,
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": 20.6929,
+      "value": 20.6917,
       "unit": "percent"
     },
     "tracking_error": {
@@ -90,7 +90,7 @@
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 41.5584,
+    "value": 41.558,
     "currency": "USD"
   },
   "trend": [
@@ -3128,10 +3128,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 150532.0,
-    "average_volume_20d": 368616.6,
-    "average_dollar_volume_20d": 16033457.4927,
-    "relative_volume_20d": 0.4084,
+    "latest_volume": 150500.0,
+    "average_volume_20d": 368615.0,
+    "average_dollar_volume_20d": 16033387.9852,
+    "relative_volume_20d": 0.4083,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -3141,7 +3141,7 @@
       "etf_id": "US-EMCS",
       "holding_symbol": "2330.TW",
       "holding_name": "Taiwan Semiconductor Manufacturing Co Ltd",
-      "weight": 0.1971253,
+      "weight": 0.20415859,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -3155,7 +3155,7 @@
       "etf_id": "US-EMCS",
       "holding_symbol": "005930.KQ",
       "holding_name": "Samsung Electronics Co Ltd",
-      "weight": 0.0981088,
+      "weight": 0.0910836,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
@@ -3169,7 +3169,7 @@
       "etf_id": "US-EMCS",
       "holding_symbol": "000660.KQ",
       "holding_name": "SK hynix Inc",
-      "weight": 0.0708997,
+      "weight": 0.0640405,
       "as_of": null,
       "source": "yahoo",
       "rank": 3,
@@ -3183,7 +3183,7 @@
       "etf_id": "US-EMCS",
       "holding_symbol": "0700.HK",
       "holding_name": "Tencent Holdings Ltd",
-      "weight": 0.0403745,
+      "weight": 0.0426612,
       "as_of": null,
       "source": "yahoo",
       "rank": 4,
@@ -3197,7 +3197,7 @@
       "etf_id": "US-EMCS",
       "holding_symbol": "9988.HK",
       "holding_name": "Alibaba Group Holding Ltd Ordinary Shares",
-      "weight": 0.0248294,
+      "weight": 0.0269181,
       "as_of": null,
       "source": "yahoo",
       "rank": 5,
@@ -3211,7 +3211,7 @@
       "etf_id": "US-EMCS",
       "holding_symbol": "2454.TW",
       "holding_name": "MediaTek Inc",
-      "weight": 0.0225922,
+      "weight": 0.0234304,
       "as_of": null,
       "source": "yahoo",
       "rank": 6,
@@ -3223,12 +3223,26 @@
     },
     {
       "etf_id": "US-EMCS",
-      "holding_symbol": "00939",
-      "holding_name": "China Construction Bank Corp Class H",
-      "weight": 0.017461,
+      "holding_symbol": "HDFCBANK.NS",
+      "holding_name": "HDFC Bank Ltd",
+      "weight": 0.0189897,
       "as_of": null,
       "source": "yahoo",
       "rank": 7,
+      "holding_name_en": "HDFC Bank Ltd",
+      "holding_name_zh": null,
+      "display_name": "HDFC Bank Ltd",
+      "display_label": "(HDFCBANK.NS)HDFC Bank Ltd",
+      "bilingual_name": "HDFC Bank Ltd"
+    },
+    {
+      "etf_id": "US-EMCS",
+      "holding_symbol": "00939",
+      "holding_name": "China Construction Bank Corp Class H",
+      "weight": 0.0175999,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 8,
       "holding_name_en": "China Construction Bank Corp Class H",
       "holding_name_zh": null,
       "display_name": "China Construction Bank Corp Class H",
@@ -3237,51 +3251,37 @@
     },
     {
       "etf_id": "US-EMCS",
-      "holding_symbol": "2881.TW",
-      "holding_name": "Fubon Financial Holdings Co Ltd",
-      "weight": 0.0172331,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 8,
-      "holding_name_en": "Fubon Financial Holdings Co Ltd",
-      "holding_name_zh": "富邦金",
-      "display_name": "富邦金",
-      "display_label": "(2881.TW)富邦金",
-      "bilingual_name": "Fubon Financial Holdings Co Ltd（富邦金）"
-    },
-    {
-      "etf_id": "US-EMCS",
-      "holding_symbol": "2885.TW",
-      "holding_name": "Yuanta Financial Holdings Co Ltd",
-      "weight": 0.0167928,
+      "holding_symbol": "ITUB4",
+      "holding_name": "Itau Unibanco Holding SA",
+      "weight": 0.0167349,
       "as_of": null,
       "source": "yahoo",
       "rank": 9,
-      "holding_name_en": "Yuanta Financial Holdings Co Ltd",
-      "holding_name_zh": "元大金",
-      "display_name": "元大金",
-      "display_label": "(2885.TW)元大金",
-      "bilingual_name": "Yuanta Financial Holdings Co Ltd（元大金）"
+      "holding_name_en": "Itau Unibanco Holding SA",
+      "holding_name_zh": null,
+      "display_name": "Itau Unibanco Holding SA",
+      "display_label": "(ITUB4)Itau Unibanco Holding SA",
+      "bilingual_name": "Itau Unibanco Holding SA"
     },
     {
       "etf_id": "US-EMCS",
-      "holding_symbol": "2890.TW",
-      "holding_name": "SinoPac Financial Holdings Co Ltd",
-      "weight": 0.0160788,
+      "holding_symbol": "ICICIBANK.NS",
+      "holding_name": "ICICI Bank Ltd",
+      "weight": 0.0165427,
       "as_of": null,
       "source": "yahoo",
       "rank": 10,
-      "holding_name_en": "SinoPac Financial Holdings Co Ltd",
-      "holding_name_zh": "永豐金",
-      "display_name": "永豐金",
-      "display_label": "(2890.TW)永豐金",
-      "bilingual_name": "SinoPac Financial Holdings Co Ltd（永豐金）"
+      "holding_name_en": "ICICI Bank Ltd",
+      "holding_name_zh": null,
+      "display_name": "ICICI Bank Ltd",
+      "display_label": "(ICICIBANK.NS)ICICI Bank Ltd",
+      "bilingual_name": "ICICI Bank Ltd"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.521496,
-    "top_3_weight": 0.366134
+    "top_10_weight": 0.52216,
+    "top_3_weight": 0.359283
   },
   "research": {
     "tier": "context",

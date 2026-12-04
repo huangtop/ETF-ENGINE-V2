@@ -55,11 +55,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": -108.6331,
+      "value": -108.4845,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 109.3121,
+      "value": 109.3214,
       "unit": "percent"
     },
     "beta": {
@@ -79,18 +79,18 @@
       "unit": "ratio"
     },
     "total_return_since_inception": {
-      "value": -36.3631,
+      "value": -36.349,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 89.2224,
+      "value": 89.2335,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 15.8265,
+    "value": 15.83,
     "currency": "USD"
   },
   "trend": [
@@ -256,7 +256,7 @@
     },
     {
       "date": "2026-12-03",
-      "value": 63.64
+      "value": 63.65
     }
   ],
   "price_history": {
@@ -268,10 +268,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 799.0,
-    "average_volume_20d": 379.95,
-    "average_dollar_volume_20d": 5609.5186,
-    "relative_volume_20d": 2.1029,
+    "latest_volume": 800.0,
+    "average_volume_20d": 380.0,
+    "average_dollar_volume_20d": 5610.45,
+    "relative_volume_20d": 2.1053,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -281,7 +281,7 @@
       "etf_id": "US-CPU",
       "holding_symbol": "AGPXX",
       "holding_name": "Invesco Shrt-Trm Inv Gov&Agcy Instl",
-      "weight": 0.2372743,
+      "weight": 0.307951,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -293,12 +293,26 @@
     },
     {
       "etf_id": "US-CPU",
-      "holding_symbol": "2303.TW",
-      "holding_name": "United Microelectronics Corp",
-      "weight": 0.0989264,
+      "holding_symbol": "2454.TW",
+      "holding_name": "MediaTek Inc",
+      "weight": 0.1105685,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
+      "holding_name_en": "MediaTek Inc",
+      "holding_name_zh": "聯發科",
+      "display_name": "聯發科",
+      "display_label": "(2454.TW)聯發科",
+      "bilingual_name": "MediaTek Inc（聯發科）"
+    },
+    {
+      "etf_id": "US-CPU",
+      "holding_symbol": "2303.TW",
+      "holding_name": "United Microelectronics Corp",
+      "weight": 0.1045772,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 3,
       "holding_name_en": "United Microelectronics Corp",
       "holding_name_zh": "聯電",
       "display_name": "聯電",
@@ -307,23 +321,9 @@
     },
     {
       "etf_id": "US-CPU",
-      "holding_symbol": "3189.TW",
-      "holding_name": "Kinsus Interconnect Technology Corp",
-      "weight": 0.08770111,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 3,
-      "holding_name_en": "Kinsus Interconnect Technology Corp",
-      "holding_name_zh": "景碩",
-      "display_name": "景碩",
-      "display_label": "(3189.TW)景碩",
-      "bilingual_name": "Kinsus Interconnect Technology Corp（景碩）"
-    },
-    {
-      "etf_id": "US-CPU",
       "holding_symbol": "6488.TWO",
       "holding_name": "GlobalWafers Co Ltd",
-      "weight": 0.0874005,
+      "weight": 0.0836045,
       "as_of": null,
       "source": "yahoo",
       "rank": 4,
@@ -335,23 +335,23 @@
     },
     {
       "etf_id": "US-CPU",
-      "holding_symbol": "2454.TW",
-      "holding_name": "MediaTek Inc",
-      "weight": 0.0842068,
+      "holding_symbol": "3189.TW",
+      "holding_name": "Kinsus Interconnect Technology Corp",
+      "weight": 0.0701088,
       "as_of": null,
       "source": "yahoo",
       "rank": 5,
-      "holding_name_en": "MediaTek Inc",
-      "holding_name_zh": "聯發科",
-      "display_name": "聯發科",
-      "display_label": "(2454.TW)聯發科",
-      "bilingual_name": "MediaTek Inc（聯發科）"
+      "holding_name_en": "Kinsus Interconnect Technology Corp",
+      "holding_name_zh": "景碩",
+      "display_name": "景碩",
+      "display_label": "(3189.TW)景碩",
+      "bilingual_name": "Kinsus Interconnect Technology Corp（景碩）"
     },
     {
       "etf_id": "US-CPU",
       "holding_symbol": "285A.T",
       "holding_name": "Kioxia Holdings Corp Ordinary Shares",
-      "weight": 0.0674365,
+      "weight": 0.061055,
       "as_of": null,
       "source": "yahoo",
       "rank": 6,
@@ -363,26 +363,12 @@
     },
     {
       "etf_id": "US-CPU",
-      "holding_symbol": "MU",
-      "holding_name": "Micron Technology Inc",
-      "weight": 0.0465241,
+      "holding_symbol": "AMD",
+      "holding_name": "Advanced Micro Devices Inc",
+      "weight": 0.0497484,
       "as_of": null,
       "source": "yahoo",
       "rank": 7,
-      "holding_name_en": "Micron Technology Inc",
-      "holding_name_zh": "美光科技",
-      "display_name": "美光科技",
-      "display_label": "(MU)美光科技",
-      "bilingual_name": "Micron Technology Inc（美光科技）"
-    },
-    {
-      "etf_id": "US-CPU",
-      "holding_symbol": "AMD",
-      "holding_name": "Advanced Micro Devices Inc",
-      "weight": 0.0451271,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 8,
       "holding_name_en": "Advanced Micro Devices Inc",
       "holding_name_zh": "超微半導體",
       "display_name": "超微半導體",
@@ -393,21 +379,35 @@
       "etf_id": "US-CPU",
       "holding_symbol": "ALAB",
       "holding_name": "Astera Labs Inc",
-      "weight": 0.0448931,
+      "weight": 0.0494953,
       "as_of": null,
       "source": "yahoo",
-      "rank": 9,
+      "rank": 8,
       "holding_name_en": "Astera Labs Inc",
       "holding_name_zh": null,
       "display_name": "Astera Labs Inc",
       "display_label": "(ALAB)Astera Labs Inc",
       "bilingual_name": "Astera Labs Inc"
+    },
+    {
+      "etf_id": "US-CPU",
+      "holding_symbol": "MU",
+      "holding_name": "Micron Technology Inc",
+      "weight": 0.0472332,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 9,
+      "holding_name_en": "Micron Technology Inc",
+      "holding_name_zh": "美光科技",
+      "display_name": "美光科技",
+      "display_label": "(MU)美光科技",
+      "bilingual_name": "Micron Technology Inc（美光科技）"
     }
   ],
   "holdings_summary": {
     "holding_count": 9,
-    "top_10_weight": 0.79949,
-    "top_3_weight": 0.423902
+    "top_10_weight": 0.884342,
+    "top_3_weight": 0.523097
   },
   "research": {
     "tier": "context",

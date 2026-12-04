@@ -1,14 +1,20 @@
 {
   "left_etf_id": "US-BAI",
   "right_etf_id": "US-SKYY",
-  "overlap_ratio": 0.02695,
-  "shared_holdings_count": 1,
+  "overlap_ratio": 0.059683,
+  "shared_holdings_count": 2,
   "shared_holdings": [
     {
       "holding_symbol": "MSFT",
-      "left_weight": 0.02695,
-      "right_weight": 0.035501,
-      "overlap_weight": 0.02695
+      "left_weight": 0.030238,
+      "right_weight": 0.036896,
+      "overlap_weight": 0.030238
+    },
+    {
+      "holding_symbol": "AMZN",
+      "left_weight": 0.029445,
+      "right_weight": 0.038264,
+      "overlap_weight": 0.029445
     }
   ]
 }

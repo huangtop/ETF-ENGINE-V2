@@ -55,11 +55,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": -1.3054,
+      "value": -1.3048,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": 8.1342,
+      "value": 8.1349,
       "unit": "percent"
     },
     "annualized_volatility": {
@@ -83,18 +83,18 @@
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": 8.1342,
+      "value": 8.1349,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 2.9425,
+      "value": 2.9426,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 79.9545,
+    "value": 79.955,
     "currency": "USD"
   },
   "trend": [
@@ -3132,10 +3132,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 887.0,
-    "average_volume_20d": 539.35,
-    "average_dollar_volume_20d": 42713.4012,
-    "relative_volume_20d": 1.6446,
+    "latest_volume": 900.0,
+    "average_volume_20d": 540.0,
+    "average_dollar_volume_20d": 42765.3943,
+    "relative_volume_20d": 1.6667,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -3145,7 +3145,7 @@
       "etf_id": "US-SPXV",
       "holding_symbol": "AAPL",
       "holding_name": "Apple Inc",
-      "weight": 0.0856837,
+      "weight": 0.0909904,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -3159,7 +3159,7 @@
       "etf_id": "US-SPXV",
       "holding_symbol": "NVDA",
       "holding_name": "NVIDIA Corp",
-      "weight": 0.0843672,
+      "weight": 0.0650179,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
@@ -3173,7 +3173,7 @@
       "etf_id": "US-SPXV",
       "holding_symbol": "MSFT",
       "holding_name": "Microsoft Corp",
-      "weight": 0.0660324,
+      "weight": 0.0637138,
       "as_of": null,
       "source": "yahoo",
       "rank": 3,
@@ -3187,7 +3187,7 @@
       "etf_id": "US-SPXV",
       "holding_symbol": "AMZN",
       "holding_name": "Amazon.com Inc",
-      "weight": 0.0401898,
+      "weight": 0.044733,
       "as_of": null,
       "source": "yahoo",
       "rank": 4,
@@ -3201,7 +3201,7 @@
       "etf_id": "US-SPXV",
       "holding_symbol": "GOOGL",
       "holding_name": "Alphabet Inc Class A",
-      "weight": 0.0279767,
+      "weight": 0.0305035,
       "as_of": null,
       "source": "yahoo",
       "rank": 5,
@@ -3215,7 +3215,7 @@
       "etf_id": "US-SPXV",
       "holding_symbol": "AVGO",
       "holding_name": "Broadcom Inc",
-      "weight": 0.0264246,
+      "weight": 0.0271718,
       "as_of": null,
       "source": "yahoo",
       "rank": 6,
@@ -3229,7 +3229,7 @@
       "etf_id": "US-SPXV",
       "holding_symbol": "META",
       "holding_name": "Meta Platforms Inc Class A",
-      "weight": 0.0231079,
+      "weight": 0.024601,
       "as_of": null,
       "source": "yahoo",
       "rank": 7,
@@ -3243,7 +3243,7 @@
       "etf_id": "US-SPXV",
       "holding_symbol": "GOOG",
       "holding_name": "Alphabet Inc Class C",
-      "weight": 0.0225253,
+      "weight": 0.0244245,
       "as_of": null,
       "source": "yahoo",
       "rank": 8,
@@ -3257,7 +3257,7 @@
       "etf_id": "US-SPXV",
       "holding_symbol": "TSLA",
       "holding_name": "Tesla Inc",
-      "weight": 0.0191923,
+      "weight": 0.0205405,
       "as_of": null,
       "source": "yahoo",
       "rank": 9,
@@ -3271,7 +3271,7 @@
       "etf_id": "US-SPXV",
       "holding_symbol": "BRK-B",
       "holding_name": "Berkshire Hathaway Inc Class B",
-      "weight": 0.017203,
+      "weight": 0.0188295,
       "as_of": null,
       "source": "yahoo",
       "rank": 10,
@@ -3284,8 +3284,8 @@
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.412703,
-    "top_3_weight": 0.236083
+    "top_10_weight": 0.410526,
+    "top_3_weight": 0.219722
   },
   "research": {
     "tier": "context",

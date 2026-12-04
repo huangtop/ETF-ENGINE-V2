@@ -1,14 +1,20 @@
 {
   "left_etf_id": "US-HACK",
   "right_etf_id": "US-SKYY",
-  "overlap_ratio": 0.029056,
-  "shared_holdings_count": 1,
+  "overlap_ratio": 0.063781,
+  "shared_holdings_count": 2,
   "shared_holdings": [
     {
       "holding_symbol": "NTSK",
-      "left_weight": 0.049919,
-      "right_weight": 0.029056,
-      "overlap_weight": 0.029056
+      "left_weight": 0.057185,
+      "right_weight": 0.035933,
+      "overlap_weight": 0.035933
+    },
+    {
+      "holding_symbol": "NET",
+      "left_weight": 0.050222,
+      "right_weight": 0.027848,
+      "overlap_weight": 0.027848
     }
   ]
 }

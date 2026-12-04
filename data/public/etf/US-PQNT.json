@@ -51,23 +51,23 @@
   ],
   "metrics": {
     "alpha": {
-      "value": 1.8856,
+      "value": 1.5521,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": 9.6521,
+      "value": 8.9891,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 18.1056,
+      "value": 18.0906,
       "unit": "percent"
     },
     "beta": {
-      "value": 0.8941,
+      "value": 0.8934,
       "unit": "ratio"
     },
     "data_years": {
-      "value": 1.127,
+      "value": 1.131,
       "unit": "years"
     },
     "max_drawdown": {
@@ -75,22 +75,22 @@
       "unit": "percent"
     },
     "sharpe_ratio": {
-      "value": 0.4502,
+      "value": 0.414,
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": 9.6521,
+      "value": 8.9891,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 12.2523,
+      "value": 12.2451,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
-    "date": "2026-12-02",
-    "value": 22.291,
+    "date": "2026-12-03",
+    "value": 22.331,
     "currency": "USD"
   },
   "trend": [
@@ -1229,20 +1229,24 @@
     {
       "date": "2026-12-02",
       "value": 110.74
+    },
+    {
+      "date": "2026-12-03",
+      "value": 110.94
     }
   ],
   "price_history": {
     "first_date": "2025-10-16",
-    "last_date": "2026-12-02",
-    "observations": 284,
+    "last_date": "2026-12-03",
+    "observations": 285,
     "one_year_eligible": true,
     "status": "complete_1y"
   },
   "liquidity": {
-    "as_of": "2026-12-02",
+    "as_of": "2026-12-03",
     "latest_volume": 100.0,
     "average_volume_20d": 830.0,
-    "average_dollar_volume_20d": 18439.49,
+    "average_dollar_volume_20d": 18435.7,
     "relative_volume_20d": 0.1205,
     "currency": "USD",
     "volume_unit": "shares",
@@ -1251,40 +1255,12 @@
   "top_holdings": [
     {
       "etf_id": "US-PQNT",
-      "holding_symbol": "EFA",
-      "holding_name": "iShares MSCI EAFE ETF",
-      "weight": 0.0480851,
+      "holding_symbol": "ASML.AS",
+      "holding_name": "ASML Holding NV",
+      "weight": 0.0317983,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
-      "holding_name_en": "iShares MSCI EAFE ETF",
-      "holding_name_zh": null,
-      "display_name": "iShares MSCI EAFE ETF",
-      "display_label": "(EFA)iShares MSCI EAFE ETF",
-      "bilingual_name": "iShares MSCI EAFE ETF"
-    },
-    {
-      "etf_id": "US-PQNT",
-      "holding_symbol": "IEFA",
-      "holding_name": "iShares Core MSCI EAFE ETF",
-      "weight": 0.0479118,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 2,
-      "holding_name_en": "iShares Core MSCI EAFE ETF",
-      "holding_name_zh": null,
-      "display_name": "iShares Core MSCI EAFE ETF",
-      "display_label": "(IEFA)iShares Core MSCI EAFE ETF",
-      "bilingual_name": "iShares Core MSCI EAFE ETF"
-    },
-    {
-      "etf_id": "US-PQNT",
-      "holding_symbol": "ASML.AS",
-      "holding_name": "ASML Holding NV",
-      "weight": 0.0308199,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 3,
       "holding_name_en": "ASML Holding NV",
       "holding_name_zh": null,
       "display_name": "ASML Holding NV",
@@ -1295,10 +1271,10 @@
       "etf_id": "US-PQNT",
       "holding_symbol": "ROP.SW",
       "holding_name": "Roche Holding AG Ordinary Shares new",
-      "weight": 0.01659,
+      "weight": 0.0177933,
       "as_of": null,
       "source": "yahoo",
-      "rank": 4,
+      "rank": 2,
       "holding_name_en": "Roche Holding AG Ordinary Shares new",
       "holding_name_zh": null,
       "display_name": "Roche Holding AG Ordinary Shares new",
@@ -1309,10 +1285,10 @@
       "etf_id": "US-PQNT",
       "holding_symbol": "BATS.L",
       "holding_name": "British American Tobacco PLC",
-      "weight": 0.0151745,
+      "weight": 0.0149194,
       "as_of": null,
       "source": "yahoo",
-      "rank": 5,
+      "rank": 3,
       "holding_name_en": "British American Tobacco PLC",
       "holding_name_zh": null,
       "display_name": "British American Tobacco PLC",
@@ -1323,10 +1299,10 @@
       "etf_id": "US-PQNT",
       "holding_symbol": "NOVN.SW",
       "holding_name": "Novartis AG Registered Shares",
-      "weight": 0.014959,
+      "weight": 0.0145664,
       "as_of": null,
       "source": "yahoo",
-      "rank": 6,
+      "rank": 4,
       "holding_name_en": "Novartis AG Registered Shares",
       "holding_name_zh": null,
       "display_name": "Novartis AG Registered Shares",
@@ -1337,10 +1313,10 @@
       "etf_id": "US-PQNT",
       "holding_symbol": "6758.T",
       "holding_name": "Sony Group Corp",
-      "weight": 0.0132886,
+      "weight": 0.0121908,
       "as_of": null,
       "source": "yahoo",
-      "rank": 7,
+      "rank": 5,
       "holding_name_en": "Sony Group Corp",
       "holding_name_zh": null,
       "display_name": "Sony Group Corp",
@@ -1349,9 +1325,37 @@
     },
     {
       "etf_id": "US-PQNT",
+      "holding_symbol": "RIO.L",
+      "holding_name": "Rio Tinto PLC Ordinary Shares",
+      "weight": 0.0121423,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 6,
+      "holding_name_en": "Rio Tinto PLC Ordinary Shares",
+      "holding_name_zh": null,
+      "display_name": "Rio Tinto PLC Ordinary Shares",
+      "display_label": "(RIO.L)Rio Tinto PLC Ordinary Shares",
+      "bilingual_name": "Rio Tinto PLC Ordinary Shares"
+    },
+    {
+      "etf_id": "US-PQNT",
+      "holding_symbol": "ZURN.SW",
+      "holding_name": "Zurich Insurance Group AG",
+      "weight": 0.0115693,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 7,
+      "holding_name_en": "Zurich Insurance Group AG",
+      "holding_name_zh": null,
+      "display_name": "Zurich Insurance Group AG",
+      "display_label": "(ZURN.SW)Zurich Insurance Group AG",
+      "bilingual_name": "Zurich Insurance Group AG"
+    },
+    {
+      "etf_id": "US-PQNT",
       "holding_symbol": "6098.T",
       "holding_name": "Recruit Holdings Co Ltd",
-      "weight": 0.0131082,
+      "weight": 0.0111858,
       "as_of": null,
       "source": "yahoo",
       "rank": 8,
@@ -1363,37 +1367,37 @@
     },
     {
       "etf_id": "US-PQNT",
-      "holding_symbol": "ZURN.SW",
-      "holding_name": "Zurich Insurance Group AG",
-      "weight": 0.0108742,
+      "holding_symbol": "BNP.PA",
+      "holding_name": "BNP Paribas Act. Cat.A",
+      "weight": 0.0106578,
       "as_of": null,
       "source": "yahoo",
       "rank": 9,
-      "holding_name_en": "Zurich Insurance Group AG",
+      "holding_name_en": "BNP Paribas Act. Cat.A",
       "holding_name_zh": null,
-      "display_name": "Zurich Insurance Group AG",
-      "display_label": "(ZURN.SW)Zurich Insurance Group AG",
-      "bilingual_name": "Zurich Insurance Group AG"
+      "display_name": "BNP Paribas Act. Cat.A",
+      "display_label": "(BNP.PA)BNP Paribas Act. Cat.A",
+      "bilingual_name": "BNP Paribas Act. Cat.A"
     },
     {
       "etf_id": "US-PQNT",
-      "holding_symbol": "GALD.SW",
-      "holding_name": "Galderma Group AG Registered Shares",
-      "weight": 0.0107821,
+      "holding_symbol": "RR.L",
+      "holding_name": "Rolls-Royce Holdings PLC",
+      "weight": 0.0105752,
       "as_of": null,
       "source": "yahoo",
       "rank": 10,
-      "holding_name_en": "Galderma Group AG Registered Shares",
+      "holding_name_en": "Rolls-Royce Holdings PLC",
       "holding_name_zh": null,
-      "display_name": "Galderma Group AG Registered Shares",
-      "display_label": "(GALD.SW)Galderma Group AG Registered Shares",
-      "bilingual_name": "Galderma Group AG Registered Shares"
+      "display_name": "Rolls-Royce Holdings PLC",
+      "display_label": "(RR.L)Rolls-Royce Holdings PLC",
+      "bilingual_name": "Rolls-Royce Holdings PLC"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.221593,
-    "top_3_weight": 0.126817
+    "top_10_weight": 0.147399,
+    "top_3_weight": 0.064511
   },
   "research": {
     "tier": "context",

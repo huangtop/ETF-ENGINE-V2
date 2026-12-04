@@ -55,11 +55,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": -35.2376,
+      "value": -35.1618,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 49.2514,
+      "value": 49.2614,
       "unit": "percent"
     },
     "beta": {
@@ -79,18 +79,18 @@
       "unit": "ratio"
     },
     "total_return_since_inception": {
-      "value": -18.5746,
+      "value": -18.5575,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 36.5559,
+      "value": 36.5692,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 20.0958,
+    "value": 20.1,
     "currency": "USD"
   },
   "trend": [
@@ -392,7 +392,7 @@
     },
     {
       "date": "2026-12-03",
-      "value": 81.43
+      "value": 81.44
     }
   ],
   "price_history": {
@@ -404,10 +404,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 4818.0,
-    "average_volume_20d": 1545.9,
-    "average_dollar_volume_20d": 29266.4281,
-    "relative_volume_20d": 3.1166,
+    "latest_volume": 4800.0,
+    "average_volume_20d": 1545.0,
+    "average_dollar_volume_20d": 29249.3499,
+    "relative_volume_20d": 3.1068,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -417,7 +417,7 @@
       "etf_id": "US-XQBT",
       "holding_symbol": "AGPXX",
       "holding_name": "Invesco Shrt-Trm Inv Gov&Agcy Instl",
-      "weight": 0.1337346,
+      "weight": 0.1489818,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -429,26 +429,12 @@
     },
     {
       "etf_id": "US-XQBT",
-      "holding_symbol": "INFQ",
-      "holding_name": "Infleqtion Inc",
-      "weight": 0.10746279,
+      "holding_symbol": "AMZN",
+      "holding_name": "Amazon.com Inc",
+      "weight": 0.1171266,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
-      "holding_name_en": "Infleqtion Inc",
-      "holding_name_zh": null,
-      "display_name": "Infleqtion Inc",
-      "display_label": "(INFQ)Infleqtion Inc",
-      "bilingual_name": "Infleqtion Inc"
-    },
-    {
-      "etf_id": "US-XQBT",
-      "holding_symbol": "AMZN",
-      "holding_name": "Amazon.com Inc",
-      "weight": 0.0973552,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 3,
       "holding_name_en": "Amazon.com Inc",
       "holding_name_zh": "亞馬遜",
       "display_name": "亞馬遜",
@@ -457,9 +443,23 @@
     },
     {
       "etf_id": "US-XQBT",
+      "holding_symbol": "INFQ",
+      "holding_name": "Infleqtion Inc",
+      "weight": 0.0984584,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 3,
+      "holding_name_en": "Infleqtion Inc",
+      "holding_name_zh": null,
+      "display_name": "Infleqtion Inc",
+      "display_label": "(INFQ)Infleqtion Inc",
+      "bilingual_name": "Infleqtion Inc"
+    },
+    {
+      "etf_id": "US-XQBT",
       "holding_symbol": "QBTS",
       "holding_name": "D-Wave Quantum Inc",
-      "weight": 0.094798,
+      "weight": 0.080776,
       "as_of": null,
       "source": "yahoo",
       "rank": 4,
@@ -471,37 +471,37 @@
     },
     {
       "etf_id": "US-XQBT",
-      "holding_symbol": "MSFT",
-      "holding_name": "Microsoft Corp",
-      "weight": 0.0730775,
+      "holding_symbol": "GOOGL",
+      "holding_name": "Alphabet Inc Class A",
+      "weight": 0.0791777,
       "as_of": null,
       "source": "yahoo",
       "rank": 5,
-      "holding_name_en": "Microsoft Corp",
-      "holding_name_zh": "微軟",
-      "display_name": "微軟",
-      "display_label": "(MSFT)微軟",
-      "bilingual_name": "Microsoft Corp（微軟）"
-    },
-    {
-      "etf_id": "US-XQBT",
-      "holding_symbol": "GOOGL",
-      "holding_name": "Alphabet Inc Class A",
-      "weight": 0.0671711,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 6,
       "holding_name_en": "Alphabet Inc Class A",
       "holding_name_zh": "Alphabet A類股",
       "display_name": "Alphabet A類股",
       "display_label": "(GOOGL)Alphabet A類股",
       "bilingual_name": "Alphabet Inc Class A（Alphabet A類股）"
+    },
+    {
+      "etf_id": "US-XQBT",
+      "holding_symbol": "MSFT",
+      "holding_name": "Microsoft Corp",
+      "weight": 0.076238,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 6,
+      "holding_name_en": "Microsoft Corp",
+      "holding_name_zh": "微軟",
+      "display_name": "微軟",
+      "display_label": "(MSFT)微軟",
+      "bilingual_name": "Microsoft Corp（微軟）"
     }
   ],
   "holdings_summary": {
     "holding_count": 6,
-    "top_10_weight": 0.573599,
-    "top_3_weight": 0.338553
+    "top_10_weight": 0.600758,
+    "top_3_weight": 0.364567
   },
   "research": {
     "tier": "context",

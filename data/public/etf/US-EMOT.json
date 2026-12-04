@@ -55,11 +55,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": 6.9422,
+      "value": 6.9437,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": 13.3729,
+      "value": 13.3746,
       "unit": "percent"
     },
     "annualized_volatility": {
@@ -79,11 +79,11 @@
       "unit": "percent"
     },
     "sharpe_ratio": {
-      "value": 0.9173,
+      "value": 0.9174,
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": 13.3729,
+      "value": 13.3746,
       "unit": "percent"
     },
     "tracking_error": {
@@ -94,7 +94,7 @@
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 27.0316,
+    "value": 27.032,
     "currency": "USD"
   },
   "trend": [
@@ -2500,10 +2500,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 413.0,
-    "average_volume_20d": 420.65,
-    "average_dollar_volume_20d": 11308.5876,
-    "relative_volume_20d": 0.9818,
+    "latest_volume": 400.0,
+    "average_volume_20d": 420.0,
+    "average_dollar_volume_20d": 11291.0251,
+    "relative_volume_20d": 0.9524,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -2513,7 +2513,7 @@
       "etf_id": "US-EMOT",
       "holding_symbol": "MTD",
       "holding_name": "Mettler-Toledo International Inc",
-      "weight": 0.0293399,
+      "weight": 0.0290085,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -2525,26 +2525,40 @@
     },
     {
       "etf_id": "US-EMOT",
-      "holding_symbol": "MSFT",
-      "holding_name": "Microsoft Corp",
-      "weight": 0.0255775,
+      "holding_symbol": "MCK",
+      "holding_name": "McKesson Corp",
+      "weight": 0.0263063,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
-      "holding_name_en": "Microsoft Corp",
-      "holding_name_zh": "微軟",
-      "display_name": "微軟",
-      "display_label": "(MSFT)微軟",
-      "bilingual_name": "Microsoft Corp（微軟）"
+      "holding_name_en": "McKesson Corp",
+      "holding_name_zh": null,
+      "display_name": "McKesson Corp",
+      "display_label": "(MCK)McKesson Corp",
+      "bilingual_name": "McKesson Corp"
+    },
+    {
+      "etf_id": "US-EMOT",
+      "holding_symbol": "ADP",
+      "holding_name": "Automatic Data Processing Inc",
+      "weight": 0.0261353,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 3,
+      "holding_name_en": "Automatic Data Processing Inc",
+      "holding_name_zh": null,
+      "display_name": "Automatic Data Processing Inc",
+      "display_label": "(ADP)Automatic Data Processing Inc",
+      "bilingual_name": "Automatic Data Processing Inc"
     },
     {
       "etf_id": "US-EMOT",
       "holding_symbol": "MA",
       "holding_name": "Mastercard Inc Class A",
-      "weight": 0.0250082,
+      "weight": 0.0260479,
       "as_of": null,
       "source": "yahoo",
-      "rank": 3,
+      "rank": 4,
       "holding_name_en": "Mastercard Inc Class A",
       "holding_name_zh": null,
       "display_name": "Mastercard Inc Class A",
@@ -2553,23 +2567,9 @@
     },
     {
       "etf_id": "US-EMOT",
-      "holding_symbol": "HPQ",
-      "holding_name": "HP Inc",
-      "weight": 0.0247719,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 4,
-      "holding_name_en": "HP Inc",
-      "holding_name_zh": null,
-      "display_name": "HP Inc",
-      "display_label": "(HPQ)HP Inc",
-      "bilingual_name": "HP Inc"
-    },
-    {
-      "etf_id": "US-EMOT",
       "holding_symbol": "V",
       "holding_name": "Visa Inc Class A",
-      "weight": 0.0243781,
+      "weight": 0.0253963,
       "as_of": null,
       "source": "yahoo",
       "rank": 5,
@@ -2581,51 +2581,51 @@
     },
     {
       "etf_id": "US-EMOT",
-      "holding_symbol": "MCK",
-      "holding_name": "McKesson Corp",
-      "weight": 0.0240261,
+      "holding_symbol": "IDXX",
+      "holding_name": "IDEXX Laboratories Inc",
+      "weight": 0.0244186,
       "as_of": null,
       "source": "yahoo",
       "rank": 6,
-      "holding_name_en": "McKesson Corp",
+      "holding_name_en": "IDEXX Laboratories Inc",
       "holding_name_zh": null,
-      "display_name": "McKesson Corp",
-      "display_label": "(MCK)McKesson Corp",
-      "bilingual_name": "McKesson Corp"
+      "display_name": "IDEXX Laboratories Inc",
+      "display_label": "(IDXX)IDEXX Laboratories Inc",
+      "bilingual_name": "IDEXX Laboratories Inc"
     },
     {
       "etf_id": "US-EMOT",
-      "holding_symbol": "ADP",
-      "holding_name": "Automatic Data Processing Inc",
-      "weight": 0.0237826,
+      "holding_symbol": "HPQ",
+      "holding_name": "HP Inc",
+      "weight": 0.0238022,
       "as_of": null,
       "source": "yahoo",
       "rank": 7,
-      "holding_name_en": "Automatic Data Processing Inc",
+      "holding_name_en": "HP Inc",
       "holding_name_zh": null,
-      "display_name": "Automatic Data Processing Inc",
-      "display_label": "(ADP)Automatic Data Processing Inc",
-      "bilingual_name": "Automatic Data Processing Inc"
+      "display_name": "HP Inc",
+      "display_label": "(HPQ)HP Inc",
+      "bilingual_name": "HP Inc"
     },
     {
       "etf_id": "US-EMOT",
-      "holding_symbol": "LMT",
-      "holding_name": "Lockheed Martin Corp",
-      "weight": 0.0236466,
+      "holding_symbol": "COR",
+      "holding_name": "Cencora Inc",
+      "weight": 0.023763,
       "as_of": null,
       "source": "yahoo",
       "rank": 8,
-      "holding_name_en": "Lockheed Martin Corp",
+      "holding_name_en": "Cencora Inc",
       "holding_name_zh": null,
-      "display_name": "Lockheed Martin Corp",
-      "display_label": "(LMT)Lockheed Martin Corp",
-      "bilingual_name": "Lockheed Martin Corp"
+      "display_name": "Cencora Inc",
+      "display_label": "(COR)Cencora Inc",
+      "bilingual_name": "Cencora Inc"
     },
     {
       "etf_id": "US-EMOT",
       "holding_symbol": "LLY",
       "holding_name": "Eli Lilly and Co",
-      "weight": 0.0234517,
+      "weight": 0.0237448,
       "as_of": null,
       "source": "yahoo",
       "rank": 9,
@@ -2637,23 +2637,23 @@
     },
     {
       "etf_id": "US-EMOT",
-      "holding_symbol": "AAPL",
-      "holding_name": "Apple Inc",
-      "weight": 0.0230493,
+      "holding_symbol": "MSFT",
+      "holding_name": "Microsoft Corp",
+      "weight": 0.0234476,
       "as_of": null,
       "source": "yahoo",
       "rank": 10,
-      "holding_name_en": "Apple Inc",
-      "holding_name_zh": "蘋果",
-      "display_name": "蘋果",
-      "display_label": "(AAPL)蘋果",
-      "bilingual_name": "Apple Inc（蘋果）"
+      "holding_name_en": "Microsoft Corp",
+      "holding_name_zh": "微軟",
+      "display_name": "微軟",
+      "display_label": "(MSFT)微軟",
+      "bilingual_name": "Microsoft Corp（微軟）"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.247032,
-    "top_3_weight": 0.079926
+    "top_10_weight": 0.25207,
+    "top_3_weight": 0.08145
   },
   "research": {
     "tier": "context",

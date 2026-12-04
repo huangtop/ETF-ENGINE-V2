@@ -55,11 +55,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": -36.6338,
+      "value": -36.648,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 47.0579,
+      "value": 47.0575,
       "unit": "percent"
     },
     "beta": {
@@ -79,18 +79,18 @@
       "unit": "ratio"
     },
     "total_return_since_inception": {
-      "value": -12.344,
+      "value": -12.3457,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 24.3772,
+      "value": 24.3766,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 21.3004,
+    "value": 21.3,
     "currency": "USD"
   },
   "trend": [
@@ -232,7 +232,7 @@
     },
     {
       "date": "2026-12-03",
-      "value": 87.66
+      "value": 87.65
     }
   ],
   "price_history": {
@@ -244,10 +244,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 866.0,
-    "average_volume_20d": 1488.3,
-    "average_dollar_volume_20d": 31037.5574,
-    "relative_volume_20d": 0.5819,
+    "latest_volume": 900.0,
+    "average_volume_20d": 1490.0,
+    "average_dollar_volume_20d": 31073.75,
+    "relative_volume_20d": 0.604,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -257,7 +257,7 @@
       "etf_id": "US-XLKM",
       "holding_symbol": "XLK",
       "holding_name": "State Street®TechSelSectSPDR®ETF",
-      "weight": 0.65863574,
+      "weight": 0.658275,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -271,7 +271,7 @@
       "etf_id": "US-XLKM",
       "holding_symbol": "AAPL",
       "holding_name": "Apple Inc",
-      "weight": 0.10401069,
+      "weight": 0.1184311,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
@@ -285,7 +285,7 @@
       "etf_id": "US-XLKM",
       "holding_symbol": "NVDA",
       "holding_name": "NVIDIA Corp",
-      "weight": 0.1032294,
+      "weight": 0.0853034,
       "as_of": null,
       "source": "yahoo",
       "rank": 3,
@@ -299,7 +299,7 @@
       "etf_id": "US-XLKM",
       "holding_symbol": "MSFT",
       "holding_name": "Microsoft Corp",
-      "weight": 0.0810075,
+      "weight": 0.0838242,
       "as_of": null,
       "source": "yahoo",
       "rank": 4,
@@ -313,7 +313,7 @@
       "etf_id": "US-XLKM",
       "holding_symbol": "AVGO",
       "holding_name": "Broadcom Inc",
-      "weight": 0.0323355,
+      "weight": 0.0356488,
       "as_of": null,
       "source": "yahoo",
       "rank": 5,
@@ -327,7 +327,7 @@
       "etf_id": "US-XLKM",
       "holding_symbol": "MU",
       "holding_name": "Micron Technology Inc",
-      "weight": 0.0152582,
+      "weight": 0.0132004,
       "as_of": null,
       "source": "yahoo",
       "rank": 6,
@@ -341,7 +341,7 @@
       "etf_id": "US-XLKM",
       "holding_symbol": "AMD",
       "holding_name": "Advanced Micro Devices Inc",
-      "weight": 0.0043529,
+      "weight": 0.0040887,
       "as_of": null,
       "source": "yahoo",
       "rank": 7,
@@ -355,7 +355,7 @@
       "etf_id": "US-XLKM",
       "holding_symbol": "TWLO",
       "holding_name": "Twilio Inc Class A",
-      "weight": 0.000884,
+      "weight": 0.0008961,
       "as_of": null,
       "source": "yahoo",
       "rank": 8,
@@ -369,7 +369,7 @@
       "etf_id": "US-XLKM",
       "holding_symbol": "INTC",
       "holding_name": "Intel Corp",
-      "weight": 0.0002835,
+      "weight": 0.000282,
       "as_of": null,
       "source": "yahoo",
       "rank": 9,
@@ -382,8 +382,8 @@
   ],
   "holdings_summary": {
     "holding_count": 9,
-    "top_10_weight": 0.999997,
-    "top_3_weight": 0.865876
+    "top_10_weight": 0.99995,
+    "top_3_weight": 0.86201
   },
   "research": {
     "tier": "context",

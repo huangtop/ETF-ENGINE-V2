@@ -1,14 +1,20 @@
 {
   "left_etf_id": "US-ARTY",
   "right_etf_id": "US-DRIV",
-  "overlap_ratio": 0.034812,
-  "shared_holdings_count": 1,
+  "overlap_ratio": 0.061257,
+  "shared_holdings_count": 2,
   "shared_holdings": [
     {
+      "holding_symbol": "MSFT",
+      "left_weight": 0.033841,
+      "right_weight": 0.047029,
+      "overlap_weight": 0.033841
+    },
+    {
       "holding_symbol": "NVDA",
-      "left_weight": 0.045567,
-      "right_weight": 0.034812,
-      "overlap_weight": 0.034812
+      "left_weight": 0.039123,
+      "right_weight": 0.027416,
+      "overlap_weight": 0.027416
     }
   ]
 }

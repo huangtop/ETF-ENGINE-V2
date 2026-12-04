@@ -55,7 +55,7 @@
   ],
   "metrics": {
     "alpha": {
-      "value": -7.1859,
+      "value": -7.2004,
       "unit": "percent"
     },
     "annualized_return": {
@@ -63,11 +63,11 @@
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 33.1311,
+      "value": 33.1499,
       "unit": "percent"
     },
     "beta": {
-      "value": 1.8572,
+      "value": 1.8592,
       "unit": "ratio"
     },
     "data_years": {
@@ -79,7 +79,7 @@
       "unit": "percent"
     },
     "sharpe_ratio": {
-      "value": 0.1232,
+      "value": 0.1231,
       "unit": "ratio"
     },
     "total_return_1y": {
@@ -87,7 +87,7 @@
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 22.0439,
+      "value": 22.0509,
       "unit": "percent"
     }
   },
@@ -1916,7 +1916,7 @@
     },
     {
       "date": "2026-11-12",
-      "value": 131.99
+      "value": 131.11
     },
     {
       "date": "2026-11-13",
@@ -1928,7 +1928,7 @@
     },
     {
       "date": "2026-11-17",
-      "value": 123.91
+      "value": 123.08
     },
     {
       "date": "2026-11-18",
@@ -1984,10 +1984,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 32589.0,
-    "average_volume_20d": 63969.45,
-    "average_dollar_volume_20d": 2083072.2439,
-    "relative_volume_20d": 0.5094,
+    "latest_volume": 32600.0,
+    "average_volume_20d": 63970.0,
+    "average_dollar_volume_20d": 2082443.7125,
+    "relative_volume_20d": 0.5096,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -1995,26 +1995,40 @@
   "top_holdings": [
     {
       "etf_id": "US-GPTY",
-      "holding_symbol": "FGXXX",
-      "holding_name": "First American Government Obligs X",
-      "weight": 0.1166878,
+      "holding_symbol": "GOOGL",
+      "holding_name": "Alphabet Inc Class A",
+      "weight": 0.0737301,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
-      "holding_name_en": "First American Government Obligs X",
-      "holding_name_zh": null,
-      "display_name": "First American Government Obligs X",
-      "display_label": "(FGXXX)First American Government Obligs X",
-      "bilingual_name": "First American Government Obligs X"
+      "holding_name_en": "Alphabet Inc Class A",
+      "holding_name_zh": "Alphabet A類股",
+      "display_name": "Alphabet A類股",
+      "display_label": "(GOOGL)Alphabet A類股",
+      "bilingual_name": "Alphabet Inc Class A（Alphabet A類股）"
+    },
+    {
+      "etf_id": "US-GPTY",
+      "holding_symbol": "NVDA",
+      "holding_name": "NVIDIA Corp",
+      "weight": 0.071619,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 2,
+      "holding_name_en": "NVIDIA Corp",
+      "holding_name_zh": "輝達",
+      "display_name": "輝達",
+      "display_label": "(NVDA)輝達",
+      "bilingual_name": "NVIDIA Corp（輝達）"
     },
     {
       "etf_id": "US-GPTY",
       "holding_symbol": "AAPL",
       "holding_name": "Apple Inc",
-      "weight": 0.0760024,
+      "weight": 0.0711779,
       "as_of": null,
       "source": "yahoo",
-      "rank": 2,
+      "rank": 3,
       "holding_name_en": "Apple Inc",
       "holding_name_zh": "蘋果",
       "display_name": "蘋果",
@@ -2025,10 +2039,10 @@
       "etf_id": "US-GPTY",
       "holding_symbol": "MSFT",
       "holding_name": "Microsoft Corp",
-      "weight": 0.0735487,
+      "weight": 0.0679766,
       "as_of": null,
       "source": "yahoo",
-      "rank": 3,
+      "rank": 4,
       "holding_name_en": "Microsoft Corp",
       "holding_name_zh": "微軟",
       "display_name": "微軟",
@@ -2037,54 +2051,12 @@
     },
     {
       "etf_id": "US-GPTY",
-      "holding_symbol": "NVDA",
-      "holding_name": "NVIDIA Corp",
-      "weight": 0.0707311,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 4,
-      "holding_name_en": "NVIDIA Corp",
-      "holding_name_zh": "輝達",
-      "display_name": "輝達",
-      "display_label": "(NVDA)輝達",
-      "bilingual_name": "NVIDIA Corp（輝達）"
-    },
-    {
-      "etf_id": "US-GPTY",
-      "holding_symbol": "GOOGL",
-      "holding_name": "Alphabet Inc Class A",
-      "weight": 0.0616896,
+      "holding_symbol": "TSM",
+      "holding_name": "Taiwan Semiconductor Manufacturing Co Ltd ADR",
+      "weight": 0.0590602,
       "as_of": null,
       "source": "yahoo",
       "rank": 5,
-      "holding_name_en": "Alphabet Inc Class A",
-      "holding_name_zh": "Alphabet A類股",
-      "display_name": "Alphabet A類股",
-      "display_label": "(GOOGL)Alphabet A類股",
-      "bilingual_name": "Alphabet Inc Class A（Alphabet A類股）"
-    },
-    {
-      "etf_id": "US-GPTY",
-      "holding_symbol": "AMZN",
-      "holding_name": "Amazon.com Inc",
-      "weight": 0.0606609,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 6,
-      "holding_name_en": "Amazon.com Inc",
-      "holding_name_zh": "亞馬遜",
-      "display_name": "亞馬遜",
-      "display_label": "(AMZN)亞馬遜",
-      "bilingual_name": "Amazon.com Inc（亞馬遜）"
-    },
-    {
-      "etf_id": "US-GPTY",
-      "holding_symbol": "TSM",
-      "holding_name": "Taiwan Semiconductor Manufacturing Co Ltd ADR",
-      "weight": 0.0582566,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 7,
       "holding_name_en": "Taiwan Semiconductor Manufacturing Co Ltd ADR",
       "holding_name_zh": "台積電ADR",
       "display_name": "台積電ADR",
@@ -2093,12 +2065,26 @@
     },
     {
       "etf_id": "US-GPTY",
-      "holding_symbol": "AVGO",
-      "holding_name": "Broadcom Inc",
-      "weight": 0.0522901,
+      "holding_symbol": "SPCX",
+      "holding_name": "Space Exploration Technologies Corp Class A",
+      "weight": 0.0533838,
       "as_of": null,
       "source": "yahoo",
-      "rank": 8,
+      "rank": 6,
+      "holding_name_en": "Space Exploration Technologies Corp Class A",
+      "holding_name_zh": null,
+      "display_name": "Space Exploration Technologies Corp Class A",
+      "display_label": "(SPCX)Space Exploration Technologies Corp Class A",
+      "bilingual_name": "Space Exploration Technologies Corp Class A"
+    },
+    {
+      "etf_id": "US-GPTY",
+      "holding_symbol": "AVGO",
+      "holding_name": "Broadcom Inc",
+      "weight": 0.0506585,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 7,
       "holding_name_en": "Broadcom Inc",
       "holding_name_zh": "博通",
       "display_name": "博通",
@@ -2107,9 +2093,23 @@
     },
     {
       "etf_id": "US-GPTY",
+      "holding_symbol": "META",
+      "holding_name": "Meta Platforms Inc Class A",
+      "weight": 0.0495658,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 8,
+      "holding_name_en": "Meta Platforms Inc Class A",
+      "holding_name_zh": "Meta Platforms",
+      "display_name": "Meta Platforms",
+      "display_label": "(META)Meta Platforms",
+      "bilingual_name": "Meta Platforms Inc Class A（Meta Platforms）"
+    },
+    {
+      "etf_id": "US-GPTY",
       "holding_symbol": "MU",
       "holding_name": "Micron Technology Inc",
-      "weight": 0.0474892,
+      "weight": 0.0425638,
       "as_of": null,
       "source": "yahoo",
       "rank": 9,
@@ -2123,7 +2123,7 @@
       "etf_id": "US-GPTY",
       "holding_symbol": "AMD",
       "holding_name": "Advanced Micro Devices Inc",
-      "weight": 0.0382687,
+      "weight": 0.0331589,
       "as_of": null,
       "source": "yahoo",
       "rank": 10,
@@ -2136,8 +2136,8 @@
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.655625,
-    "top_3_weight": 0.266239
+    "top_10_weight": 0.572895,
+    "top_3_weight": 0.216527
   },
   "research": {
     "tier": "context",

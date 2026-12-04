@@ -59,15 +59,15 @@
   ],
   "metrics": {
     "alpha": {
-      "value": 18.7591,
+      "value": 18.7599,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": 23.3404,
+      "value": 23.3413,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 12.6045,
+      "value": 12.6044,
       "unit": "percent"
     },
     "beta": {
@@ -87,7 +87,7 @@
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": 23.3404,
+      "value": 23.3413,
       "unit": "percent"
     },
     "tracking_error": {
@@ -98,7 +98,7 @@
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 41.3067,
+    "value": 41.307,
     "currency": "USD"
   },
   "trend": [
@@ -3136,10 +3136,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 4483.0,
-    "average_volume_20d": 10924.15,
-    "average_dollar_volume_20d": 448571.3004,
-    "relative_volume_20d": 0.4104,
+    "latest_volume": 4500.0,
+    "average_volume_20d": 10925.0,
+    "average_dollar_volume_20d": 448606.4781,
+    "relative_volume_20d": 0.4119,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -3149,7 +3149,7 @@
       "etf_id": "US-SPDV",
       "holding_symbol": "ACN",
       "holding_name": "Accenture PLC Class A",
-      "weight": 0.0324554,
+      "weight": 0.0302159,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -3163,7 +3163,7 @@
       "etf_id": "US-SPDV",
       "holding_symbol": "CTSH",
       "holding_name": "Cognizant Technology Solutions Corp Class A",
-      "weight": 0.0265486,
+      "weight": 0.0260719,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
@@ -3175,26 +3175,12 @@
     },
     {
       "etf_id": "US-SPDV",
-      "holding_symbol": "APA",
-      "holding_name": "APA Corp",
-      "weight": 0.0257049,
+      "holding_symbol": "SWKS",
+      "holding_name": "Skyworks Solutions Inc",
+      "weight": 0.0239352,
       "as_of": null,
       "source": "yahoo",
       "rank": 3,
-      "holding_name_en": "APA Corp",
-      "holding_name_zh": null,
-      "display_name": "APA Corp",
-      "display_label": "(APA)APA Corp",
-      "bilingual_name": "APA Corp"
-    },
-    {
-      "etf_id": "US-SPDV",
-      "holding_symbol": "SWKS",
-      "holding_name": "Skyworks Solutions Inc",
-      "weight": 0.0244148,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 4,
       "holding_name_en": "Skyworks Solutions Inc",
       "holding_name_zh": null,
       "display_name": "Skyworks Solutions Inc",
@@ -3203,23 +3189,37 @@
     },
     {
       "etf_id": "US-SPDV",
-      "holding_symbol": "HAS",
-      "holding_name": "Hasbro Inc",
-      "weight": 0.023549,
+      "holding_symbol": "ADP",
+      "holding_name": "Automatic Data Processing Inc",
+      "weight": 0.0230225,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 4,
+      "holding_name_en": "Automatic Data Processing Inc",
+      "holding_name_zh": null,
+      "display_name": "Automatic Data Processing Inc",
+      "display_label": "(ADP)Automatic Data Processing Inc",
+      "bilingual_name": "Automatic Data Processing Inc"
+    },
+    {
+      "etf_id": "US-SPDV",
+      "holding_symbol": "APA",
+      "holding_name": "APA Corp",
+      "weight": 0.0229584,
       "as_of": null,
       "source": "yahoo",
       "rank": 5,
-      "holding_name_en": "Hasbro Inc",
+      "holding_name_en": "APA Corp",
       "holding_name_zh": null,
-      "display_name": "Hasbro Inc",
-      "display_label": "(HAS)Hasbro Inc",
-      "bilingual_name": "Hasbro Inc"
+      "display_name": "APA Corp",
+      "display_label": "(APA)APA Corp",
+      "bilingual_name": "APA Corp"
     },
     {
       "etf_id": "US-SPDV",
       "holding_symbol": "BR",
       "holding_name": "Broadridge Financial Solutions Inc",
-      "weight": 0.0218443,
+      "weight": 0.0227587,
       "as_of": null,
       "source": "yahoo",
       "rank": 6,
@@ -3231,65 +3231,65 @@
     },
     {
       "etf_id": "US-SPDV",
-      "holding_symbol": "PFE",
-      "holding_name": "Pfizer Inc",
-      "weight": 0.0216506,
+      "holding_symbol": "HAS",
+      "holding_name": "Hasbro Inc",
+      "weight": 0.0223514,
       "as_of": null,
       "source": "yahoo",
       "rank": 7,
-      "holding_name_en": "Pfizer Inc",
+      "holding_name_en": "Hasbro Inc",
       "holding_name_zh": null,
-      "display_name": "Pfizer Inc",
-      "display_label": "(PFE)Pfizer Inc",
-      "bilingual_name": "Pfizer Inc"
-    },
-    {
-      "etf_id": "US-SPDV",
-      "holding_symbol": "ADP",
-      "holding_name": "Automatic Data Processing Inc",
-      "weight": 0.0212802,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 8,
-      "holding_name_en": "Automatic Data Processing Inc",
-      "holding_name_zh": null,
-      "display_name": "Automatic Data Processing Inc",
-      "display_label": "(ADP)Automatic Data Processing Inc",
-      "bilingual_name": "Automatic Data Processing Inc"
-    },
-    {
-      "etf_id": "US-SPDV",
-      "holding_symbol": "DVN",
-      "holding_name": "Devon Energy Corp",
-      "weight": 0.020459,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 9,
-      "holding_name_en": "Devon Energy Corp",
-      "holding_name_zh": null,
-      "display_name": "Devon Energy Corp",
-      "display_label": "(DVN)Devon Energy Corp",
-      "bilingual_name": "Devon Energy Corp"
+      "display_name": "Hasbro Inc",
+      "display_label": "(HAS)Hasbro Inc",
+      "bilingual_name": "Hasbro Inc"
     },
     {
       "etf_id": "US-SPDV",
       "holding_symbol": "SWK",
       "holding_name": "Stanley Black & Decker Inc",
-      "weight": 0.0204066,
+      "weight": 0.0219152,
       "as_of": null,
       "source": "yahoo",
-      "rank": 10,
+      "rank": 8,
       "holding_name_en": "Stanley Black & Decker Inc",
       "holding_name_zh": null,
       "display_name": "Stanley Black & Decker Inc",
       "display_label": "(SWK)Stanley Black & Decker Inc",
       "bilingual_name": "Stanley Black & Decker Inc"
+    },
+    {
+      "etf_id": "US-SPDV",
+      "holding_symbol": "HPQ",
+      "holding_name": "HP Inc",
+      "weight": 0.0216943,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 9,
+      "holding_name_en": "HP Inc",
+      "holding_name_zh": null,
+      "display_name": "HP Inc",
+      "display_label": "(HPQ)HP Inc",
+      "bilingual_name": "HP Inc"
+    },
+    {
+      "etf_id": "US-SPDV",
+      "holding_symbol": "AVY",
+      "holding_name": "Avery Dennison Corp",
+      "weight": 0.0213337,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 10,
+      "holding_name_en": "Avery Dennison Corp",
+      "holding_name_zh": null,
+      "display_name": "Avery Dennison Corp",
+      "display_label": "(AVY)Avery Dennison Corp",
+      "bilingual_name": "Avery Dennison Corp"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.238313,
-    "top_3_weight": 0.084709
+    "top_10_weight": 0.236257,
+    "top_3_weight": 0.080223
   },
   "research": {
     "tier": "context",

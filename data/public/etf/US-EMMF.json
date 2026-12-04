@@ -51,15 +51,15 @@
   ],
   "metrics": {
     "alpha": {
-      "value": -0.4592,
+      "value": -0.4545,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": 10.3898,
+      "value": 10.395,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 25.5429,
+      "value": 25.5431,
       "unit": "percent"
     },
     "beta": {
@@ -75,22 +75,22 @@
       "unit": "percent"
     },
     "sharpe_ratio": {
-      "value": 0.348,
+      "value": 0.3482,
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": 10.3898,
+      "value": 10.395,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 15.741,
+      "value": 15.7413,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 33.9884,
+    "value": 33.99,
     "currency": "USD"
   },
   "trend": [
@@ -3116,7 +3116,7 @@
     },
     {
       "date": "2026-12-03",
-      "value": 152.09
+      "value": 152.1
     }
   ],
   "price_history": {
@@ -3128,10 +3128,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 11128.0,
-    "average_volume_20d": 28416.4,
-    "average_dollar_volume_20d": 936925.8429,
-    "relative_volume_20d": 0.3916,
+    "latest_volume": 11100.0,
+    "average_volume_20d": 28415.0,
+    "average_dollar_volume_20d": 936879.1484,
+    "relative_volume_20d": 0.3906,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -3141,7 +3141,7 @@
       "etf_id": "US-EMMF",
       "holding_symbol": "2330.TW",
       "holding_name": "Taiwan Semiconductor Manufacturing Co Ltd",
-      "weight": 0.0836541,
+      "weight": 0.0877959,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -3155,7 +3155,7 @@
       "etf_id": "US-EMMF",
       "holding_symbol": "000660.KQ",
       "holding_name": "SK hynix Inc",
-      "weight": 0.0527185,
+      "weight": 0.0503034,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
@@ -3169,7 +3169,7 @@
       "etf_id": "US-EMMF",
       "holding_symbol": "005930.KQ",
       "holding_name": "Samsung Electronics Co Ltd",
-      "weight": 0.0469626,
+      "weight": 0.0448635,
       "as_of": null,
       "source": "yahoo",
       "rank": 3,
@@ -3183,7 +3183,7 @@
       "etf_id": "US-EMMF",
       "holding_symbol": "0700.HK",
       "holding_name": "Tencent Holdings Ltd",
-      "weight": 0.0301508,
+      "weight": 0.025346,
       "as_of": null,
       "source": "yahoo",
       "rank": 4,
@@ -3197,7 +3197,7 @@
       "etf_id": "US-EMMF",
       "holding_symbol": "9988.HK",
       "holding_name": "Alibaba Group Holding Ltd Ordinary Shares",
-      "weight": 0.022754,
+      "weight": 0.0235502,
       "as_of": null,
       "source": "yahoo",
       "rank": 5,
@@ -3209,12 +3209,26 @@
     },
     {
       "etf_id": "US-EMMF",
-      "holding_symbol": "MELI",
-      "holding_name": "MercadoLibre Inc",
-      "weight": 0.0150798,
+      "holding_symbol": "2454.TW",
+      "holding_name": "MediaTek Inc",
+      "weight": 0.014651,
       "as_of": null,
       "source": "yahoo",
       "rank": 6,
+      "holding_name_en": "MediaTek Inc",
+      "holding_name_zh": "聯發科",
+      "display_name": "聯發科",
+      "display_label": "(2454.TW)聯發科",
+      "bilingual_name": "MediaTek Inc（聯發科）"
+    },
+    {
+      "etf_id": "US-EMMF",
+      "holding_symbol": "MELI",
+      "holding_name": "MercadoLibre Inc",
+      "weight": 0.0134005,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 7,
       "holding_name_en": "MercadoLibre Inc",
       "holding_name_zh": null,
       "display_name": "MercadoLibre Inc",
@@ -3223,65 +3237,51 @@
     },
     {
       "etf_id": "US-EMMF",
-      "holding_symbol": "2059.TW",
-      "holding_name": "King Slide Works Co Ltd",
-      "weight": 0.0114907,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 7,
-      "holding_name_en": "King Slide Works Co Ltd",
-      "holding_name_zh": "川湖",
-      "display_name": "川湖",
-      "display_label": "(2059.TW)川湖",
-      "bilingual_name": "King Slide Works Co Ltd（川湖）"
-    },
-    {
-      "etf_id": "US-EMMF",
-      "holding_symbol": "CPNG",
-      "holding_name": "Coupang Inc Ordinary Shares - Class A",
-      "weight": 0.0106909,
+      "holding_symbol": "005380.KQ",
+      "holding_name": "Hyundai Motor Co",
+      "weight": 0.0092175,
       "as_of": null,
       "source": "yahoo",
       "rank": 8,
-      "holding_name_en": "Coupang Inc Ordinary Shares - Class A",
+      "holding_name_en": "Hyundai Motor Co",
       "holding_name_zh": null,
-      "display_name": "Coupang Inc Ordinary Shares - Class A",
-      "display_label": "(CPNG)Coupang Inc Ordinary Shares - Class A",
-      "bilingual_name": "Coupang Inc Ordinary Shares - Class A"
+      "display_name": "Hyundai Motor Co",
+      "display_label": "(005380.KQ)Hyundai Motor Co",
+      "bilingual_name": "Hyundai Motor Co"
     },
     {
       "etf_id": "US-EMMF",
-      "holding_symbol": "3711.TW",
-      "holding_name": "ASE Technology Holding Co Ltd",
-      "weight": 0.0101132,
+      "holding_symbol": "3017.TW",
+      "holding_name": "Asia Vital Components Co Ltd",
+      "weight": 0.0089657,
       "as_of": null,
       "source": "yahoo",
       "rank": 9,
-      "holding_name_en": "ASE Technology Holding Co Ltd",
-      "holding_name_zh": "日月光投控",
-      "display_name": "日月光投控",
-      "display_label": "(3711.TW)日月光投控",
-      "bilingual_name": "ASE Technology Holding Co Ltd（日月光投控）"
+      "holding_name_en": "Asia Vital Components Co Ltd",
+      "holding_name_zh": "奇鋐",
+      "display_name": "奇鋐",
+      "display_label": "(3017.TW)奇鋐",
+      "bilingual_name": "Asia Vital Components Co Ltd（奇鋐）"
     },
     {
       "etf_id": "US-EMMF",
-      "holding_symbol": "2454.TW",
-      "holding_name": "MediaTek Inc",
-      "weight": 0.0099895,
+      "holding_symbol": "9888.HK",
+      "holding_name": "Baidu Inc",
+      "weight": 0.0085539,
       "as_of": null,
       "source": "yahoo",
       "rank": 10,
-      "holding_name_en": "MediaTek Inc",
-      "holding_name_zh": "聯發科",
-      "display_name": "聯發科",
-      "display_label": "(2454.TW)聯發科",
-      "bilingual_name": "MediaTek Inc（聯發科）"
+      "holding_name_en": "Baidu Inc",
+      "holding_name_zh": null,
+      "display_name": "Baidu Inc",
+      "display_label": "(9888.HK)Baidu Inc",
+      "bilingual_name": "Baidu Inc"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.293604,
-    "top_3_weight": 0.183335
+    "top_10_weight": 0.286648,
+    "top_3_weight": 0.182963
   },
   "research": {
     "tier": "context",

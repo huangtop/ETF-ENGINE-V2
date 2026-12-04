@@ -51,19 +51,19 @@
   ],
   "metrics": {
     "alpha": {
-      "value": 6.7309,
+      "value": 7.2784,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 15.5453,
+      "value": 15.4943,
       "unit": "percent"
     },
     "beta": {
-      "value": 0.4055,
+      "value": 0.4056,
       "unit": "ratio"
     },
     "data_years": {
-      "value": 0.5476,
+      "value": 0.5516,
       "unit": "years"
     },
     "max_drawdown": {
@@ -75,18 +75,18 @@
       "unit": "ratio"
     },
     "total_return_since_inception": {
-      "value": 3.4824,
+      "value": 3.8385,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 17.1245,
+      "value": 17.066,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
-    "date": "2026-12-02",
-    "value": 26.15,
+    "date": "2026-12-03",
+    "value": 26.24,
     "currency": "USD"
   },
   "trend": [
@@ -641,20 +641,24 @@
     {
       "date": "2026-12-02",
       "value": 103.48
+    },
+    {
+      "date": "2026-12-03",
+      "value": 103.84
     }
   ],
   "price_history": {
     "first_date": "2026-05-18",
-    "last_date": "2026-12-02",
-    "observations": 138,
+    "last_date": "2026-12-03",
+    "observations": 139,
     "one_year_eligible": false,
     "status": "insufficient_history"
   },
   "liquidity": {
-    "as_of": "2026-12-02",
+    "as_of": "2026-12-03",
     "latest_volume": 100.0,
     "average_volume_20d": 2405.0,
-    "average_dollar_volume_20d": 62873.0497,
+    "average_dollar_volume_20d": 62870.1497,
     "relative_volume_20d": 0.0416,
     "currency": "USD",
     "volume_unit": "shares",
@@ -665,7 +669,7 @@
       "etf_id": "US-CVSM",
       "holding_symbol": "MVRXX",
       "holding_name": "Morgan Stanley Instl Lqudty Govt Instl",
-      "weight": 0.0870442,
+      "weight": 0.0895038,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -677,40 +681,12 @@
     },
     {
       "etf_id": "US-CVSM",
-      "holding_symbol": "DT",
-      "holding_name": "Dynatrace Inc Ordinary Shares",
-      "weight": 0.0307232,
+      "holding_symbol": "VTRS",
+      "holding_name": "Viatris Inc",
+      "weight": 0.0309301,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
-      "holding_name_en": "Dynatrace Inc Ordinary Shares",
-      "holding_name_zh": null,
-      "display_name": "Dynatrace Inc Ordinary Shares",
-      "display_label": "(DT)Dynatrace Inc Ordinary Shares",
-      "bilingual_name": "Dynatrace Inc Ordinary Shares"
-    },
-    {
-      "etf_id": "US-CVSM",
-      "holding_symbol": "RRC",
-      "holding_name": "Range Resources Corp",
-      "weight": 0.0297792,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 3,
-      "holding_name_en": "Range Resources Corp",
-      "holding_name_zh": null,
-      "display_name": "Range Resources Corp",
-      "display_label": "(RRC)Range Resources Corp",
-      "bilingual_name": "Range Resources Corp"
-    },
-    {
-      "etf_id": "US-CVSM",
-      "holding_symbol": "VTRS",
-      "holding_name": "Viatris Inc",
-      "weight": 0.0291224,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 4,
       "holding_name_en": "Viatris Inc",
       "holding_name_zh": null,
       "display_name": "Viatris Inc",
@@ -721,10 +697,10 @@
       "etf_id": "US-CVSM",
       "holding_symbol": "TYL",
       "holding_name": "Tyler Technologies Inc",
-      "weight": 0.0271439,
+      "weight": 0.0285491,
       "as_of": null,
       "source": "yahoo",
-      "rank": 5,
+      "rank": 3,
       "holding_name_en": "Tyler Technologies Inc",
       "holding_name_zh": null,
       "display_name": "Tyler Technologies Inc",
@@ -733,9 +709,37 @@
     },
     {
       "etf_id": "US-CVSM",
+      "holding_symbol": "WEN",
+      "holding_name": "The Wendy's Co Class A",
+      "weight": 0.0260162,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 4,
+      "holding_name_en": "The Wendy's Co Class A",
+      "holding_name_zh": null,
+      "display_name": "The Wendy's Co Class A",
+      "display_label": "(WEN)The Wendy's Co Class A",
+      "bilingual_name": "The Wendy's Co Class A"
+    },
+    {
+      "etf_id": "US-CVSM",
+      "holding_symbol": "SJM",
+      "holding_name": "JM Smucker Co",
+      "weight": 0.0253364,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 5,
+      "holding_name_en": "JM Smucker Co",
+      "holding_name_zh": null,
+      "display_name": "JM Smucker Co",
+      "display_label": "(SJM)JM Smucker Co",
+      "bilingual_name": "JM Smucker Co"
+    },
+    {
+      "etf_id": "US-CVSM",
       "holding_symbol": "HII",
       "holding_name": "Huntington Ingalls Industries Inc",
-      "weight": 0.0261798,
+      "weight": 0.0251203,
       "as_of": null,
       "source": "yahoo",
       "rank": 6,
@@ -747,40 +751,12 @@
     },
     {
       "etf_id": "US-CVSM",
-      "holding_symbol": "SJM",
-      "holding_name": "JM Smucker Co",
-      "weight": 0.0252565,
+      "holding_symbol": "SAFT",
+      "holding_name": "Safety Insurance Group Inc",
+      "weight": 0.024955,
       "as_of": null,
       "source": "yahoo",
       "rank": 7,
-      "holding_name_en": "JM Smucker Co",
-      "holding_name_zh": null,
-      "display_name": "JM Smucker Co",
-      "display_label": "(SJM)JM Smucker Co",
-      "bilingual_name": "JM Smucker Co"
-    },
-    {
-      "etf_id": "US-CVSM",
-      "holding_symbol": "HZN",
-      "holding_name": "Black Hills Corp",
-      "weight": 0.024892,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 8,
-      "holding_name_en": "Black Hills Corp",
-      "holding_name_zh": null,
-      "display_name": "Black Hills Corp",
-      "display_label": "(HZN)Black Hills Corp",
-      "bilingual_name": "Black Hills Corp"
-    },
-    {
-      "etf_id": "US-CVSM",
-      "holding_symbol": "SAFT",
-      "holding_name": "Safety Insurance Group Inc",
-      "weight": 0.024829,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 9,
       "holding_name_en": "Safety Insurance Group Inc",
       "holding_name_zh": null,
       "display_name": "Safety Insurance Group Inc",
@@ -789,9 +765,37 @@
     },
     {
       "etf_id": "US-CVSM",
+      "holding_symbol": "HZN",
+      "holding_name": "Bright Horizon Energy Corp",
+      "weight": 0.0242052,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 8,
+      "holding_name_en": "Bright Horizon Energy Corp",
+      "holding_name_zh": null,
+      "display_name": "Bright Horizon Energy Corp",
+      "display_label": "(HZN)Bright Horizon Energy Corp",
+      "bilingual_name": "Bright Horizon Energy Corp"
+    },
+    {
+      "etf_id": "US-CVSM",
+      "holding_symbol": "KTB",
+      "holding_name": "Kontoor Brands Inc",
+      "weight": 0.0231922,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 9,
+      "holding_name_en": "Kontoor Brands Inc",
+      "holding_name_zh": null,
+      "display_name": "Kontoor Brands Inc",
+      "display_label": "(KTB)Kontoor Brands Inc",
+      "bilingual_name": "Kontoor Brands Inc"
+    },
+    {
+      "etf_id": "US-CVSM",
       "holding_symbol": "MSM",
       "holding_name": "MSC Industrial Direct Co Inc Class A",
-      "weight": 0.0248165,
+      "weight": 0.0231539,
       "as_of": null,
       "source": "yahoo",
       "rank": 10,
@@ -804,8 +808,8 @@
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.329787,
-    "top_3_weight": 0.147547
+    "top_10_weight": 0.320962,
+    "top_3_weight": 0.148983
   },
   "research": {
     "tier": "context",

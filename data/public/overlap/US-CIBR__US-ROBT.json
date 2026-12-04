@@ -1,7 +1,20 @@
 {
   "left_etf_id": "US-CIBR",
   "right_etf_id": "US-ROBT",
-  "overlap_ratio": 0,
-  "shared_holdings_count": 0,
-  "shared_holdings": []
+  "overlap_ratio": 0.038031,
+  "shared_holdings_count": 2,
+  "shared_holdings": [
+    {
+      "holding_symbol": "NET",
+      "left_weight": 0.042962,
+      "right_weight": 0.019284,
+      "overlap_weight": 0.019284
+    },
+    {
+      "holding_symbol": "PANW",
+      "left_weight": 0.083539,
+      "right_weight": 0.018747,
+      "overlap_weight": 0.018747
+    }
+  ]
 }

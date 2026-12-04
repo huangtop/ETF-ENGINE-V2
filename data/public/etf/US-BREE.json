@@ -51,11 +51,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": -5.8794,
+      "value": -5.8945,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 29.6528,
+      "value": 29.6524,
       "unit": "percent"
     },
     "beta": {
@@ -75,18 +75,18 @@
       "unit": "ratio"
     },
     "total_return_since_inception": {
-      "value": 7.229,
+      "value": 7.2169,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 18.6122,
+      "value": 18.6116,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 24.8128,
+    "value": 24.81,
     "currency": "USD"
   },
   "trend": [
@@ -848,7 +848,7 @@
     },
     {
       "date": "2026-12-03",
-      "value": 107.23
+      "value": 107.22
     }
   ],
   "price_history": {
@@ -860,10 +860,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 95598.0,
-    "average_volume_20d": 7044.9,
-    "average_dollar_volume_20d": 173320.35,
-    "relative_volume_20d": 13.5698,
+    "latest_volume": 95600.0,
+    "average_volume_20d": 7045.0,
+    "average_dollar_volume_20d": 173309.4473,
+    "relative_volume_20d": 13.5699,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -873,7 +873,7 @@
       "etf_id": "US-BREE",
       "holding_symbol": "TSM",
       "holding_name": "Taiwan Semiconductor Manufacturing Co Ltd ADR",
-      "weight": 0.1434814,
+      "weight": 0.1393774,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -887,7 +887,7 @@
       "etf_id": "US-BREE",
       "holding_symbol": "000660.KQ",
       "holding_name": "SK hynix Inc",
-      "weight": 0.0555214,
+      "weight": 0.0502994,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
@@ -901,7 +901,7 @@
       "etf_id": "US-BREE",
       "holding_symbol": "005930.KQ",
       "holding_name": "Samsung Electronics Co Ltd",
-      "weight": 0.0543146,
+      "weight": 0.0480553,
       "as_of": null,
       "source": "yahoo",
       "rank": 3,
@@ -913,26 +913,12 @@
     },
     {
       "etf_id": "US-BREE",
-      "holding_symbol": "005935",
-      "holding_name": "Samsung Electronics Co Ltd Pfd Registered Shs Non-Voting",
-      "weight": 0.0275277,
+      "holding_symbol": "00939",
+      "holding_name": "China Construction Bank Corp Class H",
+      "weight": 0.0266965,
       "as_of": null,
       "source": "yahoo",
       "rank": 4,
-      "holding_name_en": "Samsung Electronics Co Ltd Pfd Registered Shs Non-Voting",
-      "holding_name_zh": null,
-      "display_name": "Samsung Electronics Co Ltd Pfd Registered Shs Non-Voting",
-      "display_label": "(005935)Samsung Electronics Co Ltd Pfd Registered Shs Non-Voting",
-      "bilingual_name": "Samsung Electronics Co Ltd Pfd Registered Shs Non-Voting"
-    },
-    {
-      "etf_id": "US-BREE",
-      "holding_symbol": "00939",
-      "holding_name": "China Construction Bank Corp Class H",
-      "weight": 0.0260792,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 5,
       "holding_name_en": "China Construction Bank Corp Class H",
       "holding_name_zh": null,
       "display_name": "China Construction Bank Corp Class H",
@@ -941,9 +927,23 @@
     },
     {
       "etf_id": "US-BREE",
+      "holding_symbol": "005935",
+      "holding_name": "Samsung Electronics Co Ltd Pfd Registered Shs Non-Voting",
+      "weight": 0.0255979,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 5,
+      "holding_name_en": "Samsung Electronics Co Ltd Pfd Registered Shs Non-Voting",
+      "holding_name_zh": null,
+      "display_name": "Samsung Electronics Co Ltd Pfd Registered Shs Non-Voting",
+      "display_label": "(005935)Samsung Electronics Co Ltd Pfd Registered Shs Non-Voting",
+      "bilingual_name": "Samsung Electronics Co Ltd Pfd Registered Shs Non-Voting"
+    },
+    {
+      "etf_id": "US-BREE",
       "holding_symbol": "TCEHY",
       "holding_name": "Tencent Holdings Ltd ADR",
-      "weight": 0.0229586,
+      "weight": 0.0217287,
       "as_of": null,
       "source": "yahoo",
       "rank": 6,
@@ -957,7 +957,7 @@
       "etf_id": "US-BREE",
       "holding_symbol": "2317.TW",
       "holding_name": "Hon Hai Precision Industry Co Ltd",
-      "weight": 0.0210547,
+      "weight": 0.0199004,
       "as_of": null,
       "source": "yahoo",
       "rank": 7,
@@ -971,7 +971,7 @@
       "etf_id": "US-BREE",
       "holding_symbol": "2454.TW",
       "holding_name": "MediaTek Inc",
-      "weight": 0.0163929,
+      "weight": 0.017062,
       "as_of": null,
       "source": "yahoo",
       "rank": 8,
@@ -983,37 +983,37 @@
     },
     {
       "etf_id": "US-BREE",
-      "holding_symbol": "BABA",
-      "holding_name": "Alibaba Group Holding Ltd ADR",
-      "weight": 0.0157333,
+      "holding_symbol": "KB",
+      "holding_name": "KB Financial Group Inc ADR",
+      "weight": 0.0154159,
       "as_of": null,
       "source": "yahoo",
       "rank": 9,
+      "holding_name_en": "KB Financial Group Inc ADR",
+      "holding_name_zh": null,
+      "display_name": "KB Financial Group Inc ADR",
+      "display_label": "(KB)KB Financial Group Inc ADR",
+      "bilingual_name": "KB Financial Group Inc ADR"
+    },
+    {
+      "etf_id": "US-BREE",
+      "holding_symbol": "BABA",
+      "holding_name": "Alibaba Group Holding Ltd ADR",
+      "weight": 0.0145668,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 10,
       "holding_name_en": "Alibaba Group Holding Ltd ADR",
       "holding_name_zh": null,
       "display_name": "Alibaba Group Holding Ltd ADR",
       "display_label": "(BABA)Alibaba Group Holding Ltd ADR",
       "bilingual_name": "Alibaba Group Holding Ltd ADR"
-    },
-    {
-      "etf_id": "US-BREE",
-      "holding_symbol": "00857",
-      "holding_name": "PetroChina Co Ltd Class H",
-      "weight": 0.015497,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 10,
-      "holding_name_en": "PetroChina Co Ltd Class H",
-      "holding_name_zh": null,
-      "display_name": "PetroChina Co Ltd Class H",
-      "display_label": "(00857)PetroChina Co Ltd Class H",
-      "bilingual_name": "PetroChina Co Ltd Class H"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.398561,
-    "top_3_weight": 0.253317
+    "top_10_weight": 0.3787,
+    "top_3_weight": 0.237732
   },
   "research": {
     "tier": "context",

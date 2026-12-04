@@ -51,11 +51,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": 1.6384,
+      "value": 1.638,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": 13.2778,
+      "value": 13.2773,
       "unit": "percent"
     },
     "annualized_volatility": {
@@ -79,18 +79,18 @@
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": 13.2778,
+      "value": 13.2773,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 17.6638,
+      "value": 17.6637,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 71.4863,
+    "value": 71.486,
     "currency": "USD"
   },
   "trend": [
@@ -3128,10 +3128,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 13484.0,
-    "average_volume_20d": 24119.2,
-    "average_dollar_volume_20d": 1652529.1842,
-    "relative_volume_20d": 0.5591,
+    "latest_volume": 13500.0,
+    "average_volume_20d": 24120.0,
+    "average_dollar_volume_20d": 1652586.1724,
+    "relative_volume_20d": 0.5597,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -3167,12 +3167,26 @@
     },
     {
       "etf_id": "US-AVSE",
+      "holding_symbol": "SMSN",
+      "holding_name": "Samsung Electronics Co Ltd DR",
+      "weight": 0.0499089,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 3,
+      "holding_name_en": "Samsung Electronics Co Ltd DR",
+      "holding_name_zh": null,
+      "display_name": "Samsung Electronics Co Ltd DR",
+      "display_label": "(SMSN)Samsung Electronics Co Ltd DR",
+      "bilingual_name": "Samsung Electronics Co Ltd DR"
+    },
+    {
+      "etf_id": "US-AVSE",
       "holding_symbol": "2330.TW",
       "holding_name": "Taiwan Semiconductor Manufacturing Co Ltd",
       "weight": 0.0301787,
       "as_of": null,
       "source": "yahoo",
-      "rank": 3,
+      "rank": 4,
       "holding_name_en": "Taiwan Semiconductor Manufacturing Co Ltd",
       "holding_name_zh": "台積電",
       "display_name": "台積電",
@@ -3186,7 +3200,7 @@
       "weight": 0.0181897,
       "as_of": null,
       "source": "yahoo",
-      "rank": 4,
+      "rank": 5,
       "holding_name_en": "MediaTek Inc",
       "holding_name_zh": "聯發科",
       "display_name": "聯發科",
@@ -3200,7 +3214,7 @@
       "weight": 0.0150057,
       "as_of": null,
       "source": "yahoo",
-      "rank": 5,
+      "rank": 6,
       "holding_name_en": "Tencent Holdings Ltd",
       "holding_name_zh": null,
       "display_name": "Tencent Holdings Ltd",
@@ -3214,7 +3228,7 @@
       "weight": 0.0118941,
       "as_of": null,
       "source": "yahoo",
-      "rank": 6,
+      "rank": 7,
       "holding_name_en": "China Construction Bank Corp Class H",
       "holding_name_zh": null,
       "display_name": "China Construction Bank Corp Class H",
@@ -3228,7 +3242,7 @@
       "weight": 0.0083245,
       "as_of": null,
       "source": "yahoo",
-      "rank": 7,
+      "rank": 8,
       "holding_name_en": "Alibaba Group Holding Ltd ADR",
       "holding_name_zh": null,
       "display_name": "Alibaba Group Holding Ltd ADR",
@@ -3242,7 +3256,7 @@
       "weight": 0.0078783,
       "as_of": null,
       "source": "yahoo",
-      "rank": 8,
+      "rank": 9,
       "holding_name_en": "Hon Hai Precision Industry Co Ltd",
       "holding_name_zh": "鴻海",
       "display_name": "鴻海",
@@ -3256,7 +3270,7 @@
       "weight": 0.0070518,
       "as_of": null,
       "source": "yahoo",
-      "rank": 9,
+      "rank": 10,
       "holding_name_en": "Industrial And Commercial Bank Of China Ltd Class H",
       "holding_name_zh": null,
       "display_name": "Industrial And Commercial Bank Of China Ltd Class H",
@@ -3265,9 +3279,9 @@
     }
   ],
   "holdings_summary": {
-    "holding_count": 9,
-    "top_10_weight": 0.238213,
-    "top_3_weight": 0.169869
+    "holding_count": 10,
+    "top_10_weight": 0.288122,
+    "top_3_weight": 0.189599
   },
   "research": {
     "tier": "context",

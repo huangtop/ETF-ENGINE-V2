@@ -51,11 +51,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": -18.7143,
+      "value": -20.0357,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 18.7495,
+      "value": 18.7168,
       "unit": "percent"
     },
     "beta": {
@@ -63,7 +63,7 @@
       "unit": "ratio"
     },
     "data_years": {
-      "value": 0.6151,
+      "value": 0.619,
       "unit": "years"
     },
     "max_drawdown": {
@@ -75,18 +75,18 @@
       "unit": "ratio"
     },
     "total_return_since_inception": {
-      "value": -8.4845,
+      "value": -9.269,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 15.8708,
+      "value": 15.8533,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
-    "date": "2026-12-02",
-    "value": 17.5,
+    "date": "2026-12-03",
+    "value": 17.35,
     "currency": "USD"
   },
   "trend": [
@@ -709,20 +709,24 @@
     {
       "date": "2026-12-02",
       "value": 91.52
+    },
+    {
+      "date": "2026-12-03",
+      "value": 90.73
     }
   ],
   "price_history": {
     "first_date": "2026-04-23",
-    "last_date": "2026-12-02",
-    "observations": 155,
+    "last_date": "2026-12-03",
+    "observations": 156,
     "one_year_eligible": false,
     "status": "insufficient_history"
   },
   "liquidity": {
-    "as_of": "2026-12-02",
+    "as_of": "2026-12-03",
     "latest_volume": 100.0,
     "average_volume_20d": 2310.0,
-    "average_dollar_volume_20d": 39393.6991,
+    "average_dollar_volume_20d": 39391.8491,
     "relative_volume_20d": 0.0433,
     "currency": "USD",
     "volume_unit": "shares",
@@ -733,7 +737,7 @@
       "etf_id": "US-RISE",
       "holding_symbol": "HCLTECH.NS",
       "holding_name": "HCL Technologies Ltd",
-      "weight": 0.0351408,
+      "weight": 0.0355428,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -745,26 +749,12 @@
     },
     {
       "etf_id": "US-RISE",
-      "holding_symbol": "GFNORTEO.MX",
-      "holding_name": "Grupo Financiero Banorte SAB de CV Class O",
-      "weight": 0.0325906,
+      "holding_symbol": "INFY",
+      "holding_name": "Infosys Ltd ADR",
+      "weight": 0.0322675,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
-      "holding_name_en": "Grupo Financiero Banorte SAB de CV Class O",
-      "holding_name_zh": null,
-      "display_name": "Grupo Financiero Banorte SAB de CV Class O",
-      "display_label": "(GFNORTEO.MX)Grupo Financiero Banorte SAB de CV Class O",
-      "bilingual_name": "Grupo Financiero Banorte SAB de CV Class O"
-    },
-    {
-      "etf_id": "US-RISE",
-      "holding_symbol": "INFY",
-      "holding_name": "Infosys Ltd ADR",
-      "weight": 0.0319452,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 3,
       "holding_name_en": "Infosys Ltd ADR",
       "holding_name_zh": null,
       "display_name": "Infosys Ltd ADR",
@@ -773,26 +763,12 @@
     },
     {
       "etf_id": "US-RISE",
-      "holding_symbol": "PETR4",
-      "holding_name": "Petroleo Brasileiro SA Petrobras",
-      "weight": 0.031022,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 4,
-      "holding_name_en": "Petroleo Brasileiro SA Petrobras",
-      "holding_name_zh": null,
-      "display_name": "Petroleo Brasileiro SA Petrobras",
-      "display_label": "(PETR4)Petroleo Brasileiro SA Petrobras",
-      "bilingual_name": "Petroleo Brasileiro SA Petrobras"
-    },
-    {
-      "etf_id": "US-RISE",
       "holding_symbol": "BAP",
       "holding_name": "Credicorp Ltd",
-      "weight": 0.030254,
+      "weight": 0.0308562,
       "as_of": null,
       "source": "yahoo",
-      "rank": 5,
+      "rank": 3,
       "holding_name_en": "Credicorp Ltd",
       "holding_name_zh": null,
       "display_name": "Credicorp Ltd",
@@ -801,12 +777,26 @@
     },
     {
       "etf_id": "US-RISE",
-      "holding_symbol": "COFORGE.BO",
-      "holding_name": "Coforge Ltd",
-      "weight": 0.0295252,
+      "holding_symbol": "GFNORTEO.MX",
+      "holding_name": "Grupo Financiero Banorte SAB de CV Class O",
+      "weight": 0.0308041,
       "as_of": null,
       "source": "yahoo",
-      "rank": 6,
+      "rank": 4,
+      "holding_name_en": "Grupo Financiero Banorte SAB de CV Class O",
+      "holding_name_zh": null,
+      "display_name": "Grupo Financiero Banorte SAB de CV Class O",
+      "display_label": "(GFNORTEO.MX)Grupo Financiero Banorte SAB de CV Class O",
+      "bilingual_name": "Grupo Financiero Banorte SAB de CV Class O"
+    },
+    {
+      "etf_id": "US-RISE",
+      "holding_symbol": "COFORGE.BO",
+      "holding_name": "Coforge Ltd",
+      "weight": 0.0305215,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 5,
       "holding_name_en": "Coforge Ltd",
       "holding_name_zh": null,
       "display_name": "Coforge Ltd",
@@ -815,26 +805,12 @@
     },
     {
       "etf_id": "US-RISE",
-      "holding_symbol": "NPN.JO",
-      "holding_name": "Naspers Ltd Class N",
-      "weight": 0.0285305,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 7,
-      "holding_name_en": "Naspers Ltd Class N",
-      "holding_name_zh": null,
-      "display_name": "Naspers Ltd Class N",
-      "display_label": "(NPN.JO)Naspers Ltd Class N",
-      "bilingual_name": "Naspers Ltd Class N"
-    },
-    {
-      "etf_id": "US-RISE",
       "holding_symbol": "ITUB4",
       "holding_name": "Itau Unibanco Holding SA",
-      "weight": 0.0263713,
+      "weight": 0.0284949,
       "as_of": null,
       "source": "yahoo",
-      "rank": 8,
+      "rank": 6,
       "holding_name_en": "Itau Unibanco Holding SA",
       "holding_name_zh": null,
       "display_name": "Itau Unibanco Holding SA",
@@ -843,9 +819,37 @@
     },
     {
       "etf_id": "US-RISE",
+      "holding_symbol": "FAB.AB",
+      "holding_name": "First Abu Dhabi Bank PJSC",
+      "weight": 0.0274725,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 7,
+      "holding_name_en": "First Abu Dhabi Bank PJSC",
+      "holding_name_zh": null,
+      "display_name": "First Abu Dhabi Bank PJSC",
+      "display_label": "(FAB.AB)First Abu Dhabi Bank PJSC",
+      "bilingual_name": "First Abu Dhabi Bank PJSC"
+    },
+    {
+      "etf_id": "US-RISE",
+      "holding_symbol": "NPN.JO",
+      "holding_name": "Naspers Ltd Class N",
+      "weight": 0.0255854,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 8,
+      "holding_name_en": "Naspers Ltd Class N",
+      "holding_name_zh": null,
+      "display_name": "Naspers Ltd Class N",
+      "display_label": "(NPN.JO)Naspers Ltd Class N",
+      "bilingual_name": "Naspers Ltd Class N"
+    },
+    {
+      "etf_id": "US-RISE",
       "holding_symbol": "GFI.JO",
       "holding_name": "Gold Fields Ltd",
-      "weight": 0.0237604,
+      "weight": 0.0253722,
       "as_of": null,
       "source": "yahoo",
       "rank": 9,
@@ -857,23 +861,23 @@
     },
     {
       "etf_id": "US-RISE",
-      "holding_symbol": "FAB.AB",
-      "holding_name": "First Abu Dhabi Bank PJSC",
-      "weight": 0.022618,
+      "holding_symbol": "PETR4",
+      "holding_name": "Petroleo Brasileiro SA Petrobras",
+      "weight": 0.0234867,
       "as_of": null,
       "source": "yahoo",
       "rank": 10,
-      "holding_name_en": "First Abu Dhabi Bank PJSC",
+      "holding_name_en": "Petroleo Brasileiro SA Petrobras",
       "holding_name_zh": null,
-      "display_name": "First Abu Dhabi Bank PJSC",
-      "display_label": "(FAB.AB)First Abu Dhabi Bank PJSC",
-      "bilingual_name": "First Abu Dhabi Bank PJSC"
+      "display_name": "Petroleo Brasileiro SA Petrobras",
+      "display_label": "(PETR4)Petroleo Brasileiro SA Petrobras",
+      "bilingual_name": "Petroleo Brasileiro SA Petrobras"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.291758,
-    "top_3_weight": 0.099677
+    "top_10_weight": 0.290404,
+    "top_3_weight": 0.098666
   },
   "research": {
     "tier": "context",

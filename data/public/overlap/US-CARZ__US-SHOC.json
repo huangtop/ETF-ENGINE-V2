@@ -1,26 +1,32 @@
 {
   "left_etf_id": "US-CARZ",
   "right_etf_id": "US-SHOC",
-  "overlap_ratio": 0.132501,
-  "shared_holdings_count": 3,
+  "overlap_ratio": 0.141747,
+  "shared_holdings_count": 4,
   "shared_holdings": [
     {
-      "holding_symbol": "NVDA",
-      "left_weight": 0.0448,
-      "right_weight": 0.228663,
-      "overlap_weight": 0.0448
-    },
-    {
       "holding_symbol": "AMD",
-      "left_weight": 0.044106,
-      "right_weight": 0.052637,
-      "overlap_weight": 0.044106
+      "left_weight": 0.037846,
+      "right_weight": 0.05251,
+      "overlap_weight": 0.037846
     },
     {
       "holding_symbol": "MU",
-      "left_weight": 0.043595,
-      "right_weight": 0.119477,
-      "overlap_weight": 0.043595
+      "left_weight": 0.036606,
+      "right_weight": 0.109761,
+      "overlap_weight": 0.036606
+    },
+    {
+      "holding_symbol": "NVDA",
+      "left_weight": 0.036343,
+      "right_weight": 0.200673,
+      "overlap_weight": 0.036343
+    },
+    {
+      "holding_symbol": "TXN",
+      "left_weight": 0.030952,
+      "right_weight": 0.05696,
+      "overlap_weight": 0.030952
     }
   ]
 }

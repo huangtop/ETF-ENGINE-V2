@@ -55,19 +55,19 @@
   ],
   "metrics": {
     "alpha": {
-      "value": 0.3473,
+      "value": 0.8769,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 14.7322,
+      "value": 14.694,
       "unit": "percent"
     },
     "beta": {
-      "value": 0.7472,
+      "value": 0.7471,
       "unit": "ratio"
     },
     "data_years": {
-      "value": 0.6746,
+      "value": 0.6786,
       "unit": "years"
     },
     "max_drawdown": {
@@ -79,18 +79,18 @@
       "unit": "ratio"
     },
     "total_return_since_inception": {
-      "value": 9.7497,
+      "value": 10.1778,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 9.635,
+      "value": 9.6168,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
-    "date": "2026-12-02",
-    "value": 28.2,
+    "date": "2026-12-03",
+    "value": 28.31,
     "currency": "USD"
   },
   "trend": [
@@ -773,21 +773,25 @@
     {
       "date": "2026-12-02",
       "value": 109.75
+    },
+    {
+      "date": "2026-12-03",
+      "value": 110.18
     }
   ],
   "price_history": {
     "first_date": "2026-04-01",
-    "last_date": "2026-12-02",
-    "observations": 170,
+    "last_date": "2026-12-03",
+    "observations": 171,
     "one_year_eligible": false,
     "status": "insufficient_history"
   },
   "liquidity": {
-    "as_of": "2026-12-02",
-    "latest_volume": 6400.0,
+    "as_of": "2026-12-03",
+    "latest_volume": 100.0,
     "average_volume_20d": 455.0,
-    "average_dollar_volume_20d": 12774.6502,
-    "relative_volume_20d": 14.0659,
+    "average_dollar_volume_20d": 12772.5002,
+    "relative_volume_20d": 0.2198,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -797,7 +801,7 @@
       "etf_id": "US-SQLT",
       "holding_symbol": "NFG",
       "holding_name": "National Fuel Gas Co",
-      "weight": 0.0116707,
+      "weight": 0.0115107,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
@@ -811,7 +815,7 @@
       "etf_id": "US-SQLT",
       "holding_symbol": "MANH",
       "holding_name": "Manhattan Associates Inc",
-      "weight": 0.0109508,
+      "weight": 0.0086736,
       "as_of": null,
       "source": "yahoo",
       "rank": 2,
@@ -823,40 +827,12 @@
     },
     {
       "etf_id": "US-SQLT",
-      "holding_symbol": "EXEL",
-      "holding_name": "Exelixis Inc",
-      "weight": 0.0088092,
+      "holding_symbol": "RGLD",
+      "holding_name": "Royal Gold Inc",
+      "weight": 0.0082733,
       "as_of": null,
       "source": "yahoo",
       "rank": 3,
-      "holding_name_en": "Exelixis Inc",
-      "holding_name_zh": null,
-      "display_name": "Exelixis Inc",
-      "display_label": "(EXEL)Exelixis Inc",
-      "bilingual_name": "Exelixis Inc"
-    },
-    {
-      "etf_id": "US-SQLT",
-      "holding_symbol": "MEDP",
-      "holding_name": "Medpace Holdings Inc",
-      "weight": 0.0086523,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 4,
-      "holding_name_en": "Medpace Holdings Inc",
-      "holding_name_zh": null,
-      "display_name": "Medpace Holdings Inc",
-      "display_label": "(MEDP)Medpace Holdings Inc",
-      "bilingual_name": "Medpace Holdings Inc"
-    },
-    {
-      "etf_id": "US-SQLT",
-      "holding_symbol": "RGLD",
-      "holding_name": "Royal Gold Inc",
-      "weight": 0.0084328,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 5,
       "holding_name_en": "Royal Gold Inc",
       "holding_name_zh": null,
       "display_name": "Royal Gold Inc",
@@ -865,12 +841,68 @@
     },
     {
       "etf_id": "US-SQLT",
-      "holding_symbol": "EWBC",
-      "holding_name": "East West Bancorp Inc",
-      "weight": 0.0083387,
+      "holding_symbol": "MKC",
+      "holding_name": "McCormick & Co Inc Ordinary Shares (Non Voting)",
+      "weight": 0.0080307,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 4,
+      "holding_name_en": "McCormick & Co Inc Ordinary Shares (Non Voting)",
+      "holding_name_zh": null,
+      "display_name": "McCormick & Co Inc Ordinary Shares (Non Voting)",
+      "display_label": "(MKC)McCormick & Co Inc Ordinary Shares (Non Voting)",
+      "bilingual_name": "McCormick & Co Inc Ordinary Shares (Non Voting)"
+    },
+    {
+      "etf_id": "US-SQLT",
+      "holding_symbol": "WWD",
+      "holding_name": "Woodward Inc",
+      "weight": 0.0079141,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 5,
+      "holding_name_en": "Woodward Inc",
+      "holding_name_zh": null,
+      "display_name": "Woodward Inc",
+      "display_label": "(WWD)Woodward Inc",
+      "bilingual_name": "Woodward Inc"
+    },
+    {
+      "etf_id": "US-SQLT",
+      "holding_symbol": "XTSLA",
+      "holding_name": "BlackRock Cash Funds Treasury SL Agency",
+      "weight": 0.0077873,
       "as_of": null,
       "source": "yahoo",
       "rank": 6,
+      "holding_name_en": "BlackRock Cash Funds Treasury SL Agency",
+      "holding_name_zh": null,
+      "display_name": "BlackRock Cash Funds Treasury SL Agency",
+      "display_label": "(XTSLA)BlackRock Cash Funds Treasury SL Agency",
+      "bilingual_name": "BlackRock Cash Funds Treasury SL Agency"
+    },
+    {
+      "etf_id": "US-SQLT",
+      "holding_symbol": "EXEL",
+      "holding_name": "Exelixis Inc",
+      "weight": 0.0077377,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 7,
+      "holding_name_en": "Exelixis Inc",
+      "holding_name_zh": null,
+      "display_name": "Exelixis Inc",
+      "display_label": "(EXEL)Exelixis Inc",
+      "bilingual_name": "Exelixis Inc"
+    },
+    {
+      "etf_id": "US-SQLT",
+      "holding_symbol": "EWBC",
+      "holding_name": "East West Bancorp Inc",
+      "weight": 0.0076759,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 8,
       "holding_name_en": "East West Bancorp Inc",
       "holding_name_zh": null,
       "display_name": "East West Bancorp Inc",
@@ -879,65 +911,37 @@
     },
     {
       "etf_id": "US-SQLT",
-      "holding_symbol": "SNX",
-      "holding_name": "TD Synnex Corp",
-      "weight": 0.0083384,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 7,
-      "holding_name_en": "TD Synnex Corp",
-      "holding_name_zh": null,
-      "display_name": "TD Synnex Corp",
-      "display_label": "(SNX)TD Synnex Corp",
-      "bilingual_name": "TD Synnex Corp"
-    },
-    {
-      "etf_id": "US-SQLT",
-      "holding_symbol": "ZBRA",
-      "holding_name": "Zebra Technologies Corp Ordinary Shares - Class A",
-      "weight": 0.0082563,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 8,
-      "holding_name_en": "Zebra Technologies Corp Ordinary Shares - Class A",
-      "holding_name_zh": null,
-      "display_name": "Zebra Technologies Corp Ordinary Shares - Class A",
-      "display_label": "(ZBRA)Zebra Technologies Corp Ordinary Shares - Class A",
-      "bilingual_name": "Zebra Technologies Corp Ordinary Shares - Class A"
-    },
-    {
-      "etf_id": "US-SQLT",
-      "holding_symbol": "THC",
-      "holding_name": "Tenet Healthcare Corp",
-      "weight": 0.0079775,
+      "holding_symbol": "BJ",
+      "holding_name": "BJ's Wholesale Club Holdings Inc",
+      "weight": 0.0074217,
       "as_of": null,
       "source": "yahoo",
       "rank": 9,
-      "holding_name_en": "Tenet Healthcare Corp",
-      "holding_name_zh": null,
-      "display_name": "Tenet Healthcare Corp",
-      "display_label": "(THC)Tenet Healthcare Corp",
-      "bilingual_name": "Tenet Healthcare Corp"
-    },
-    {
-      "etf_id": "US-SQLT",
-      "holding_symbol": "BJ",
-      "holding_name": "BJ's Wholesale Club Holdings Inc",
-      "weight": 0.0077854,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 10,
       "holding_name_en": "BJ's Wholesale Club Holdings Inc",
       "holding_name_zh": null,
       "display_name": "BJ's Wholesale Club Holdings Inc",
       "display_label": "(BJ)BJ's Wholesale Club Holdings Inc",
       "bilingual_name": "BJ's Wholesale Club Holdings Inc"
+    },
+    {
+      "etf_id": "US-SQLT",
+      "holding_symbol": "NYT",
+      "holding_name": "New York Times Co Class A",
+      "weight": 0.0070755,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 10,
+      "holding_name_en": "New York Times Co Class A",
+      "holding_name_zh": null,
+      "display_name": "New York Times Co Class A",
+      "display_label": "(NYT)New York Times Co Class A",
+      "bilingual_name": "New York Times Co Class A"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.089212,
-    "top_3_weight": 0.031431
+    "top_10_weight": 0.082101,
+    "top_3_weight": 0.028458
   },
   "research": {
     "tier": "context",

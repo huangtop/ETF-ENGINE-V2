@@ -51,11 +51,11 @@
   ],
   "metrics": {
     "alpha": {
-      "value": -11.792,
+      "value": -11.7912,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": -2.9008,
+      "value": -2.9,
       "unit": "percent"
     },
     "annualized_volatility": {
@@ -79,18 +79,18 @@
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": -2.9008,
+      "value": -2.9,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 10.1079,
+      "value": 10.1078,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 36.5967,
+    "value": 36.597,
     "currency": "USD"
   },
   "trend": [
@@ -3116,7 +3116,7 @@
     },
     {
       "date": "2026-12-03",
-      "value": 135.63
+      "value": 135.64
     }
   ],
   "price_history": {
@@ -3128,10 +3128,10 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 22562.0,
-    "average_volume_20d": 36053.1,
-    "average_dollar_volume_20d": 1314523.5584,
-    "relative_volume_20d": 0.6258,
+    "latest_volume": 22600.0,
+    "average_volume_20d": 36055.0,
+    "average_dollar_volume_20d": 1314593.4326,
+    "relative_volume_20d": 0.6268,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -3139,54 +3139,12 @@
   "top_holdings": [
     {
       "etf_id": "US-BCHP",
-      "holding_symbol": "NVDA",
-      "holding_name": "NVIDIA Corp",
-      "weight": 0.1073726,
+      "holding_symbol": "GOOG",
+      "holding_name": "Alphabet Inc Class C",
+      "weight": 0.1180265,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
-      "holding_name_en": "NVIDIA Corp",
-      "holding_name_zh": "輝達",
-      "display_name": "輝達",
-      "display_label": "(NVDA)輝達",
-      "bilingual_name": "NVIDIA Corp（輝達）"
-    },
-    {
-      "etf_id": "US-BCHP",
-      "holding_symbol": "MSFT",
-      "holding_name": "Microsoft Corp",
-      "weight": 0.1070426,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 2,
-      "holding_name_en": "Microsoft Corp",
-      "holding_name_zh": "微軟",
-      "display_name": "微軟",
-      "display_label": "(MSFT)微軟",
-      "bilingual_name": "Microsoft Corp（微軟）"
-    },
-    {
-      "etf_id": "US-BCHP",
-      "holding_symbol": "AMZN",
-      "holding_name": "Amazon.com Inc",
-      "weight": 0.1012208,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 3,
-      "holding_name_en": "Amazon.com Inc",
-      "holding_name_zh": "亞馬遜",
-      "display_name": "亞馬遜",
-      "display_label": "(AMZN)亞馬遜",
-      "bilingual_name": "Amazon.com Inc（亞馬遜）"
-    },
-    {
-      "etf_id": "US-BCHP",
-      "holding_symbol": "GOOG",
-      "holding_name": "Alphabet Inc Class C",
-      "weight": 0.0838199,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 4,
       "holding_name_en": "Alphabet Inc Class C",
       "holding_name_zh": "Alphabet C類股",
       "display_name": "Alphabet C類股",
@@ -3195,12 +3153,40 @@
     },
     {
       "etf_id": "US-BCHP",
-      "holding_symbol": "BN.TO",
-      "holding_name": "Brookfield Corp Registered Shs -A- Limited Vtg",
-      "weight": 0.0797087,
+      "holding_symbol": "AMZN",
+      "holding_name": "Amazon.com Inc",
+      "weight": 0.1101025,
       "as_of": null,
       "source": "yahoo",
-      "rank": 5,
+      "rank": 2,
+      "holding_name_en": "Amazon.com Inc",
+      "holding_name_zh": "亞馬遜",
+      "display_name": "亞馬遜",
+      "display_label": "(AMZN)亞馬遜",
+      "bilingual_name": "Amazon.com Inc（亞馬遜）"
+    },
+    {
+      "etf_id": "US-BCHP",
+      "holding_symbol": "MSFT",
+      "holding_name": "Microsoft Corp",
+      "weight": 0.1039945,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 3,
+      "holding_name_en": "Microsoft Corp",
+      "holding_name_zh": "微軟",
+      "display_name": "微軟",
+      "display_label": "(MSFT)微軟",
+      "bilingual_name": "Microsoft Corp（微軟）"
+    },
+    {
+      "etf_id": "US-BCHP",
+      "holding_symbol": "BN.TO",
+      "holding_name": "Brookfield Corp Registered Shs -A- Limited Vtg",
+      "weight": 0.08845411,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 4,
       "holding_name_en": "Brookfield Corp Registered Shs -A- Limited Vtg",
       "holding_name_zh": null,
       "display_name": "Brookfield Corp Registered Shs -A- Limited Vtg",
@@ -3209,12 +3195,40 @@
     },
     {
       "etf_id": "US-BCHP",
-      "holding_symbol": "MA",
-      "holding_name": "Mastercard Inc Class A",
-      "weight": 0.0523487,
+      "holding_symbol": "AVGO",
+      "holding_name": "Broadcom Inc",
+      "weight": 0.0522494,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 5,
+      "holding_name_en": "Broadcom Inc",
+      "holding_name_zh": "博通",
+      "display_name": "博通",
+      "display_label": "(AVGO)博通",
+      "bilingual_name": "Broadcom Inc（博通）"
+    },
+    {
+      "etf_id": "US-BCHP",
+      "holding_symbol": "META",
+      "holding_name": "Meta Platforms Inc Class A",
+      "weight": 0.0510362,
       "as_of": null,
       "source": "yahoo",
       "rank": 6,
+      "holding_name_en": "Meta Platforms Inc Class A",
+      "holding_name_zh": "Meta Platforms",
+      "display_name": "Meta Platforms",
+      "display_label": "(META)Meta Platforms",
+      "bilingual_name": "Meta Platforms Inc Class A（Meta Platforms）"
+    },
+    {
+      "etf_id": "US-BCHP",
+      "holding_symbol": "MA",
+      "holding_name": "Mastercard Inc Class A",
+      "weight": 0.0502903,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 7,
       "holding_name_en": "Mastercard Inc Class A",
       "holding_name_zh": null,
       "display_name": "Mastercard Inc Class A",
@@ -3223,23 +3237,9 @@
     },
     {
       "etf_id": "US-BCHP",
-      "holding_symbol": "TDG",
-      "holding_name": "TransDigm Group Inc",
-      "weight": 0.0515146,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 7,
-      "holding_name_en": "TransDigm Group Inc",
-      "holding_name_zh": null,
-      "display_name": "TransDigm Group Inc",
-      "display_label": "(TDG)TransDigm Group Inc",
-      "bilingual_name": "TransDigm Group Inc"
-    },
-    {
-      "etf_id": "US-BCHP",
       "holding_symbol": "V",
       "holding_name": "Visa Inc Class A",
-      "weight": 0.0465139,
+      "weight": 0.0502128,
       "as_of": null,
       "source": "yahoo",
       "rank": 8,
@@ -3251,37 +3251,37 @@
     },
     {
       "etf_id": "US-BCHP",
-      "holding_symbol": "AVGO",
-      "holding_name": "Broadcom Inc",
-      "weight": 0.045359,
+      "holding_symbol": "TDG",
+      "holding_name": "TransDigm Group Inc",
+      "weight": 0.0491105,
       "as_of": null,
       "source": "yahoo",
       "rank": 9,
-      "holding_name_en": "Broadcom Inc",
-      "holding_name_zh": "博通",
-      "display_name": "博通",
-      "display_label": "(AVGO)博通",
-      "bilingual_name": "Broadcom Inc（博通）"
+      "holding_name_en": "TransDigm Group Inc",
+      "holding_name_zh": null,
+      "display_name": "TransDigm Group Inc",
+      "display_label": "(TDG)TransDigm Group Inc",
+      "bilingual_name": "TransDigm Group Inc"
     },
     {
       "etf_id": "US-BCHP",
-      "holding_symbol": "META",
-      "holding_name": "Meta Platforms Inc Class A",
-      "weight": 0.0420609,
+      "holding_symbol": "CDNS",
+      "holding_name": "Cadence Design Systems Inc",
+      "weight": 0.0334603,
       "as_of": null,
       "source": "yahoo",
       "rank": 10,
-      "holding_name_en": "Meta Platforms Inc Class A",
-      "holding_name_zh": "Meta Platforms",
-      "display_name": "Meta Platforms",
-      "display_label": "(META)Meta Platforms",
-      "bilingual_name": "Meta Platforms Inc Class A（Meta Platforms）"
+      "holding_name_en": "Cadence Design Systems Inc",
+      "holding_name_zh": null,
+      "display_name": "Cadence Design Systems Inc",
+      "display_label": "(CDNS)Cadence Design Systems Inc",
+      "bilingual_name": "Cadence Design Systems Inc"
     }
   ],
   "holdings_summary": {
     "holding_count": 10,
-    "top_10_weight": 0.716962,
-    "top_3_weight": 0.315636
+    "top_10_weight": 0.706937,
+    "top_3_weight": 0.332124
   },
   "research": {
     "tier": "context",

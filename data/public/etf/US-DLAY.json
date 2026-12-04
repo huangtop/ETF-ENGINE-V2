@@ -55,7 +55,7 @@
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 72.6402,
+      "value": 72.6424,
       "unit": "percent"
     },
     "beta": {
@@ -75,7 +75,7 @@
       "unit": "ratio"
     },
     "total_return_since_inception": {
-      "value": 15.7757,
+      "value": 15.7824,
       "unit": "percent"
     },
     "tracking_error": {
@@ -86,7 +86,7 @@
   "bootstrap_status": "ready",
   "latest_price": {
     "date": "2026-12-03",
-    "value": 25.9685,
+    "value": 25.97,
     "currency": "USD"
   },
   "trend": [
@@ -180,19 +180,146 @@
   },
   "liquidity": {
     "as_of": "2026-12-03",
-    "latest_volume": 2653.0,
-    "average_volume_20d": 13237.65,
-    "average_dollar_volume_20d": 308603.37,
-    "relative_volume_20d": 0.2004,
+    "latest_volume": 2700.0,
+    "average_volume_20d": 13240.0,
+    "average_dollar_volume_20d": 308664.5984,
+    "relative_volume_20d": 0.2039,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
   },
-  "top_holdings": [],
+  "top_holdings": [
+    {
+      "etf_id": "US-DLAY",
+      "holding_symbol": "COHR",
+      "holding_name": "Coherent Corp",
+      "weight": 0.0434443,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 1,
+      "holding_name_en": "Coherent Corp",
+      "holding_name_zh": null,
+      "display_name": "Coherent Corp",
+      "display_label": "(COHR)Coherent Corp",
+      "bilingual_name": "Coherent Corp"
+    },
+    {
+      "etf_id": "US-DLAY",
+      "holding_symbol": "LIN",
+      "holding_name": "Linde PLC",
+      "weight": 0.0400728,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 2,
+      "holding_name_en": "Linde PLC",
+      "holding_name_zh": null,
+      "display_name": "Linde PLC",
+      "display_label": "(LIN)Linde PLC",
+      "bilingual_name": "Linde PLC"
+    },
+    {
+      "etf_id": "US-DLAY",
+      "holding_symbol": "PWR",
+      "holding_name": "Quanta Services Inc",
+      "weight": 0.0377074,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 3,
+      "holding_name_en": "Quanta Services Inc",
+      "holding_name_zh": null,
+      "display_name": "Quanta Services Inc",
+      "display_label": "(PWR)Quanta Services Inc",
+      "bilingual_name": "Quanta Services Inc"
+    },
+    {
+      "etf_id": "US-DLAY",
+      "holding_symbol": "TSM",
+      "holding_name": "Taiwan Semiconductor Manufacturing Co Ltd ADR",
+      "weight": 0.0366101,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 4,
+      "holding_name_en": "Taiwan Semiconductor Manufacturing Co Ltd ADR",
+      "holding_name_zh": "台積電ADR",
+      "display_name": "台積電ADR",
+      "display_label": "(TSM)台積電ADR",
+      "bilingual_name": "Taiwan Semiconductor Manufacturing Co Ltd ADR（台積電ADR）"
+    },
+    {
+      "etf_id": "US-DLAY",
+      "holding_symbol": "MU",
+      "holding_name": "Micron Technology Inc",
+      "weight": 0.0351597,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 5,
+      "holding_name_en": "Micron Technology Inc",
+      "holding_name_zh": "美光科技",
+      "display_name": "美光科技",
+      "display_label": "(MU)美光科技",
+      "bilingual_name": "Micron Technology Inc（美光科技）"
+    },
+    {
+      "etf_id": "US-DLAY",
+      "holding_symbol": "ETN",
+      "holding_name": "Eaton Corp PLC",
+      "weight": 0.0317553,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 6,
+      "holding_name_en": "Eaton Corp PLC",
+      "holding_name_zh": null,
+      "display_name": "Eaton Corp PLC",
+      "display_label": "(ETN)Eaton Corp PLC",
+      "bilingual_name": "Eaton Corp PLC"
+    },
+    {
+      "etf_id": "US-DLAY",
+      "holding_symbol": "ENTG",
+      "holding_name": "Entegris Inc",
+      "weight": 0.0308872,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 7,
+      "holding_name_en": "Entegris Inc",
+      "holding_name_zh": null,
+      "display_name": "Entegris Inc",
+      "display_label": "(ENTG)Entegris Inc",
+      "bilingual_name": "Entegris Inc"
+    },
+    {
+      "etf_id": "US-DLAY",
+      "holding_symbol": "ASML",
+      "holding_name": "ASML Holding NV ADR",
+      "weight": 0.0291863,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 8,
+      "holding_name_en": "ASML Holding NV ADR",
+      "holding_name_zh": "艾司摩爾ADR",
+      "display_name": "艾司摩爾ADR",
+      "display_label": "(ASML)艾司摩爾ADR",
+      "bilingual_name": "ASML Holding NV ADR（艾司摩爾ADR）"
+    },
+    {
+      "etf_id": "US-DLAY",
+      "holding_symbol": "SNDK",
+      "holding_name": "SanDisk Corp Ordinary Shares",
+      "weight": 0.0288479,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 9,
+      "holding_name_en": "SanDisk Corp Ordinary Shares",
+      "holding_name_zh": null,
+      "display_name": "SanDisk Corp Ordinary Shares",
+      "display_label": "(SNDK)SanDisk Corp Ordinary Shares",
+      "bilingual_name": "SanDisk Corp Ordinary Shares"
+    }
+  ],
   "holdings_summary": {
-    "holding_count": 0,
-    "top_10_weight": 0,
-    "top_3_weight": 0
+    "holding_count": 9,
+    "top_10_weight": 0.313671,
+    "top_3_weight": 0.121224
   },
   "research": {
     "tier": "context",
