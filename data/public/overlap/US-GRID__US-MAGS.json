@@ -1,7 +1,14 @@
 {
   "left_etf_id": "US-GRID",
   "right_etf_id": "US-MAGS",
-  "overlap_ratio": 0,
-  "shared_holdings_count": 0,
-  "shared_holdings": []
+  "overlap_ratio": 0.025531,
+  "shared_holdings_count": 1,
+  "shared_holdings": [
+    {
+      "holding_symbol": "TSLA",
+      "left_weight": 0.025531,
+      "right_weight": 0.057715,
+      "overlap_weight": 0.025531
+    }
+  ]
 }

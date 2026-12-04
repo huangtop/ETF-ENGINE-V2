@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-04T10:53:31.975860Z",
+  "updated_at": "2026-12-04T22:58:26.528742Z",
   "etfs": {
     "TW-00400A": {
       "current": "20261019-123ff3889e38",
@@ -2805,8 +2805,8 @@
       ]
     },
     "TW-00981A": {
-      "current": "20261203-c474b19c8fc9",
-      "previous": "20261202-c91751ffe6fb",
+      "current": "20261204-88f52d30524e",
+      "previous": "20261203-c474b19c8fc9",
       "snapshots": [
         {
           "snapshot_id": "20260729-be7c2b135414",
@@ -3275,6 +3275,12 @@
           "observed_at": "2026-12-03T22:59:33.163934Z",
           "content_sha256": "c474b19c8fc9fb455f163e85a2d1c35e0313ba53f6ae9c20a1dde24dad0390e6",
           "path": "snapshots/20261203-c474b19c8fc9.json"
+        },
+        {
+          "snapshot_id": "20261204-88f52d30524e",
+          "observed_at": "2026-12-04T22:54:10.352286Z",
+          "content_sha256": "88f52d30524e2cec4c776ea1f13ef20cf54c65f619889651864e7acf0f45f5f5",
+          "path": "snapshots/20261204-88f52d30524e.json"
         }
       ]
     },
@@ -6117,8 +6123,8 @@
       ]
     },
     "US-GRID": {
-      "current": "20261105-584c365a63ab",
-      "previous": "20261006-d208564041b0",
+      "current": "20261204-6b695a963dfd",
+      "previous": "20261105-584c365a63ab",
       "snapshots": [
         {
           "snapshot_id": "20260729-65b22acbdb95",
@@ -6149,6 +6155,12 @@
           "observed_at": "2026-11-05T10:56:38.696291Z",
           "content_sha256": "584c365a63abde530e15580964e66d0ff386ea9a5591b36ffbf03d8bc6a6624d",
           "path": "snapshots/20261105-584c365a63ab.json"
+        },
+        {
+          "snapshot_id": "20261204-6b695a963dfd",
+          "observed_at": "2026-12-04T22:54:36.852164Z",
+          "content_sha256": "6b695a963dfd4e7c62ccd277ef87bbe59d432d03aaad1c6fe9521afedb539b94",
+          "path": "snapshots/20261204-6b695a963dfd.json"
         }
       ]
     },
@@ -8673,8 +8685,8 @@
       ]
     },
     "TW-00753L": {
-      "current": "20261124-e0a20374a8fa",
-      "previous": "20261112-1366a2a06a45",
+      "current": "20261112-1366a2a06a45",
+      "previous": "20261124-e0a20374a8fa",
       "snapshots": [
         {
           "snapshot_id": "20260809-1b04c498004c",
@@ -12693,8 +12705,8 @@
       ]
     },
     "US-ALAI": {
-      "current": "20261105-0a62593a5566",
-      "previous": "20261102-a863607b4c3d",
+      "current": "20261204-240ca7dd202f",
+      "previous": "20261105-0a62593a5566",
       "snapshots": [
         {
           "snapshot_id": "20261102-a863607b4c3d",
@@ -12707,6 +12719,12 @@
           "observed_at": "2026-11-05T10:57:26.012143Z",
           "content_sha256": "0a62593a5566fa4c7374d51382e469244ce9fad3b79ee05211094a79c4a3591c",
           "path": "snapshots/20261105-0a62593a5566.json"
+        },
+        {
+          "snapshot_id": "20261204-240ca7dd202f",
+          "observed_at": "2026-12-04T22:55:34.923134Z",
+          "content_sha256": "240ca7dd202fc9e95dddbf76966a21d363e4b10feaad13e1a3a941135e8c2433",
+          "path": "snapshots/20261204-240ca7dd202f.json"
         }
       ]
     },
@@ -12753,8 +12771,8 @@
       ]
     },
     "US-AVEM": {
-      "current": "20261204-c434479230dc",
-      "previous": "20261105-f2e3d5e8592a",
+      "current": "20261204-d35b9df2aed8",
+      "previous": "20261204-c434479230dc",
       "snapshots": [
         {
           "snapshot_id": "20261102-907d19f3a1eb",
@@ -12773,12 +12791,18 @@
           "observed_at": "2026-12-04T10:51:28.499508Z",
           "content_sha256": "c434479230dc01668c361fd148d1fc16dd52c893c64e047e66ad35867cc51059",
           "path": "snapshots/20261204-c434479230dc.json"
+        },
+        {
+          "snapshot_id": "20261204-d35b9df2aed8",
+          "observed_at": "2026-12-04T22:55:36.468446Z",
+          "content_sha256": "d35b9df2aed85f9ad03800ad93f2eebb140e79a64eaa809b1f621c33eff43f4f",
+          "path": "snapshots/20261204-d35b9df2aed8.json"
         }
       ]
     },
     "US-AVES": {
-      "current": "20261105-022b41d0eba8",
-      "previous": "20261102-560b6fcc9616",
+      "current": "20261204-abd1c7936502",
+      "previous": "20261105-022b41d0eba8",
       "snapshots": [
         {
           "snapshot_id": "20261102-560b6fcc9616",
@@ -12791,12 +12815,18 @@
           "observed_at": "2026-11-05T22:53:29.941789Z",
           "content_sha256": "022b41d0eba87c2404099714be7faaea72bade329885a850d2f5859fc3bda94d",
           "path": "snapshots/20261105-022b41d0eba8.json"
+        },
+        {
+          "snapshot_id": "20261204-abd1c7936502",
+          "observed_at": "2026-12-04T22:55:36.931633Z",
+          "content_sha256": "abd1c7936502f28959f351bca6aaa7f29cd7a463d1d403c432d73b69531b3fda",
+          "path": "snapshots/20261204-abd1c7936502.json"
         }
       ]
     },
     "US-AVSE": {
-      "current": "20261204-568c6ef39c7d",
-      "previous": "20261105-47b06334ac70",
+      "current": "20261204-e9407d7fe47f",
+      "previous": "20261204-568c6ef39c7d",
       "snapshots": [
         {
           "snapshot_id": "20261102-d160fb68e63b",
@@ -12821,6 +12851,12 @@
           "observed_at": "2026-12-04T10:51:29.193700Z",
           "content_sha256": "568c6ef39c7d0a7506b79ee94c563a11c88ff5e35a5928fbbcdae76c0d5aa625",
           "path": "snapshots/20261204-568c6ef39c7d.json"
+        },
+        {
+          "snapshot_id": "20261204-e9407d7fe47f",
+          "observed_at": "2026-12-04T22:55:37.378017Z",
+          "content_sha256": "e9407d7fe47fcbd83a0064b7190ba0b44ba4b32a0769968acd5e781b758e3272",
+          "path": "snapshots/20261204-e9407d7fe47f.json"
         }
       ]
     },
@@ -13467,8 +13503,8 @@
       ]
     },
     "US-DBEM": {
-      "current": "20261204-fa2c482d4dc0",
-      "previous": "20261124-a929f82ebfed",
+      "current": "20261204-9d367a90c05a",
+      "previous": "20261204-fa2c482d4dc0",
       "snapshots": [
         {
           "snapshot_id": "20261102-7a3a90c11ac4",
@@ -13493,6 +13529,12 @@
           "observed_at": "2026-12-04T10:51:38.985339Z",
           "content_sha256": "fa2c482d4dc0af4301c30968697397675da63b497cfad8b683d8a0c01bd703a2",
           "path": "snapshots/20261204-fa2c482d4dc0.json"
+        },
+        {
+          "snapshot_id": "20261204-9d367a90c05a",
+          "observed_at": "2026-12-04T22:55:50.645239Z",
+          "content_sha256": "9d367a90c05a67ac12f1b6e0f4ff9d4bead05dbad2911ec25a2691e39d296dec",
+          "path": "snapshots/20261204-9d367a90c05a.json"
         }
       ]
     },
@@ -14223,8 +14265,8 @@
       ]
     },
     "US-EMCR": {
-      "current": "20261105-a02901cfe959",
-      "previous": "20261102-963ab0eb46e2",
+      "current": "20261204-8b544f9f83cf",
+      "previous": "20261105-a02901cfe959",
       "snapshots": [
         {
           "snapshot_id": "20261102-963ab0eb46e2",
@@ -14237,6 +14279,12 @@
           "observed_at": "2026-11-05T10:57:52.452248Z",
           "content_sha256": "a02901cfe95948358326ccaab7d4bfff7222c959373ca47ddede584641a63d19",
           "path": "snapshots/20261105-a02901cfe959.json"
+        },
+        {
+          "snapshot_id": "20261204-8b544f9f83cf",
+          "observed_at": "2026-12-04T22:56:05.215946Z",
+          "content_sha256": "8b544f9f83cfb8d4820c56e3a05867c6b2aaa965df280b3416a373943244017f",
+          "path": "snapshots/20261204-8b544f9f83cf.json"
         }
       ]
     },
@@ -15513,8 +15561,8 @@
       ]
     },
     "US-HSCZ": {
-      "current": "20261105-231215468607",
-      "previous": "20261102-d8bc2661a1ba",
+      "current": "20261204-3f0d3881faef",
+      "previous": "20261105-231215468607",
       "snapshots": [
         {
           "snapshot_id": "20261102-d8bc2661a1ba",
@@ -15527,6 +15575,12 @@
           "observed_at": "2026-11-05T10:58:12.131553Z",
           "content_sha256": "23121546860748c58afff62db0542a93fcc09abab9e9659ac1163812e4f1bc71",
           "path": "snapshots/20261105-231215468607.json"
+        },
+        {
+          "snapshot_id": "20261204-3f0d3881faef",
+          "observed_at": "2026-12-04T22:56:29.514041Z",
+          "content_sha256": "3f0d3881faef3a52200ba262688f15ed400d775ae28efb42fcbacbb6f0514c92",
+          "path": "snapshots/20261204-3f0d3881faef.json"
         }
       ]
     },
@@ -15921,8 +15975,8 @@
       ]
     },
     "US-ITWO": {
-      "current": "20261105-1b061490aae5",
-      "previous": "20261102-1e1aee47ecaf",
+      "current": "20261204-9de29fda9c2b",
+      "previous": "20261105-1b061490aae5",
       "snapshots": [
         {
           "snapshot_id": "20261102-1e1aee47ecaf",
@@ -15935,6 +15989,12 @@
           "observed_at": "2026-11-05T10:58:18.256731Z",
           "content_sha256": "1b061490aae59c46dec966c5f9ff8e1c231ca556ba2e8a72481fe36c64cde95f",
           "path": "snapshots/20261105-1b061490aae5.json"
+        },
+        {
+          "snapshot_id": "20261204-9de29fda9c2b",
+          "observed_at": "2026-12-04T22:56:37.860354Z",
+          "content_sha256": "9de29fda9c2b546f9e2075430bdd9411bf2fe68946a8eb902df37ab81b816746",
+          "path": "snapshots/20261204-9de29fda9c2b.json"
         }
       ]
     },
@@ -16161,8 +16221,8 @@
       ]
     },
     "US-IWR": {
-      "current": "20261106-dd96f40a6637",
-      "previous": "20261105-779be1caccea",
+      "current": "20261204-4dc179e84f63",
+      "previous": "20261106-dd96f40a6637",
       "snapshots": [
         {
           "snapshot_id": "20261102-07ffe6e3319d",
@@ -16181,6 +16241,12 @@
           "observed_at": "2026-11-06T22:52:25.498496Z",
           "content_sha256": "dd96f40a6637b36c2c185d9592fa3da6bf3faaddf046c9274f330982b09e4ad0",
           "path": "snapshots/20261106-dd96f40a6637.json"
+        },
+        {
+          "snapshot_id": "20261204-4dc179e84f63",
+          "observed_at": "2026-12-04T22:56:43.085142Z",
+          "content_sha256": "4dc179e84f631dc740277e38832ceeb4690a66137d04d2f030673b28e84f8703",
+          "path": "snapshots/20261204-4dc179e84f63.json"
         }
       ]
     },
@@ -16713,8 +16779,8 @@
       ]
     },
     "US-MFEM": {
-      "current": "20261204-e3b0fee01105",
-      "previous": "20261124-931889c00a21",
+      "current": "20261204-9b957c28cf54",
+      "previous": "20261204-e3b0fee01105",
       "snapshots": [
         {
           "snapshot_id": "20261102-3439c2a3c761",
@@ -16739,6 +16805,12 @@
           "observed_at": "2026-12-04T10:52:24.900525Z",
           "content_sha256": "e3b0fee0110596f8c7fcd68be19bc1de0a04afa800832b0e4883579cd7e3d3d2",
           "path": "snapshots/20261204-e3b0fee01105.json"
+        },
+        {
+          "snapshot_id": "20261204-9b957c28cf54",
+          "observed_at": "2026-12-04T22:56:54.205985Z",
+          "content_sha256": "9b957c28cf544c709ee3e956e4a82a4f0e2ca6e1965dca59be4f52e2a7399dc3",
+          "path": "snapshots/20261204-9b957c28cf54.json"
         }
       ]
     },
@@ -17373,8 +17445,8 @@
       ]
     },
     "US-PDN": {
-      "current": "20261204-d129a0862b3b",
-      "previous": "20261105-38139f552fc8",
+      "current": "20261204-a3345a778dcb",
+      "previous": "20261204-d129a0862b3b",
       "snapshots": [
         {
           "snapshot_id": "20261102-f1f627b47d30",
@@ -17393,6 +17465,12 @@
           "observed_at": "2026-12-04T10:52:35.400819Z",
           "content_sha256": "d129a0862b3b7cb5abefecfedaa72d095ed34c9ea696cdd0620fe8063992caf1",
           "path": "snapshots/20261204-d129a0862b3b.json"
+        },
+        {
+          "snapshot_id": "20261204-a3345a778dcb",
+          "observed_at": "2026-12-04T22:57:08.603835Z",
+          "content_sha256": "a3345a778dcb7ef19f79cc33e2ce07248569be1b9a3e8295485fa9699314d6ce",
+          "path": "snapshots/20261204-a3345a778dcb.json"
         }
       ]
     },
@@ -17565,8 +17643,8 @@
       ]
     },
     "US-PXF": {
-      "current": "20261105-3d156079bbf1",
-      "previous": "20261102-f85ac78a4240",
+      "current": "20261204-b1d548d4493f",
+      "previous": "20261105-3d156079bbf1",
       "snapshots": [
         {
           "snapshot_id": "20261102-f85ac78a4240",
@@ -17579,6 +17657,12 @@
           "observed_at": "2026-11-05T10:58:48.872780Z",
           "content_sha256": "3d156079bbf17afba80aad24f5d011f70b6fa1ce50e99e25c256ecf876ea8cec",
           "path": "snapshots/20261105-3d156079bbf1.json"
+        },
+        {
+          "snapshot_id": "20261204-b1d548d4493f",
+          "observed_at": "2026-12-04T22:57:13.549949Z",
+          "content_sha256": "b1d548d4493fa50f120ee5f2e4593dd668b0fa81a0c1bb73789c87c5c4c1f30b",
+          "path": "snapshots/20261204-b1d548d4493f.json"
         }
       ]
     },
@@ -17817,8 +17901,8 @@
       ]
     },
     "US-QLVD": {
-      "current": "20261105-709cde4bb4b8",
-      "previous": "20261102-f875ef9a95d5",
+      "current": "20261204-9320688da628",
+      "previous": "20261105-709cde4bb4b8",
       "snapshots": [
         {
           "snapshot_id": "20261102-f875ef9a95d5",
@@ -17831,6 +17915,12 @@
           "observed_at": "2026-11-05T10:58:53.692008Z",
           "content_sha256": "709cde4bb4b899494df9e352840dcb9db3336020ceceef7724e212aec37f5eaa",
           "path": "snapshots/20261105-709cde4bb4b8.json"
+        },
+        {
+          "snapshot_id": "20261204-9320688da628",
+          "observed_at": "2026-12-04T22:57:18.468797Z",
+          "content_sha256": "9320688da628381dab8af172f63989cb1f3903f2f4fe800776710ba79076a4a1",
+          "path": "snapshots/20261204-9320688da628.json"
         }
       ]
     },
@@ -18249,8 +18339,8 @@
       ]
     },
     "US-RSPA": {
-      "current": "20261105-f7043ec38c10",
-      "previous": "20261102-afdc3e6484ad",
+      "current": "20261204-0cb53a27601a",
+      "previous": "20261105-f7043ec38c10",
       "snapshots": [
         {
           "snapshot_id": "20261102-afdc3e6484ad",
@@ -18263,6 +18353,12 @@
           "observed_at": "2026-11-05T10:59:00.923282Z",
           "content_sha256": "f7043ec38c105fb7ce72b820f6e5d4b8377106cf09195e98d8bc870cfa63cfda",
           "path": "snapshots/20261105-f7043ec38c10.json"
+        },
+        {
+          "snapshot_id": "20261204-0cb53a27601a",
+          "observed_at": "2026-12-04T22:57:26.474390Z",
+          "content_sha256": "0cb53a27601a610d90cd4bcf177ce3eee542d6ad30a23369e9bf1f656680d16f",
+          "path": "snapshots/20261204-0cb53a27601a.json"
         }
       ]
     },
@@ -18741,8 +18837,8 @@
       ]
     },
     "US-SCHC": {
-      "current": "20261105-10549d60376c",
-      "previous": "20261102-1364247fbfed",
+      "current": "20261204-34c027c343f9",
+      "previous": "20261105-10549d60376c",
       "snapshots": [
         {
           "snapshot_id": "20261102-1364247fbfed",
@@ -18755,12 +18851,18 @@
           "observed_at": "2026-11-05T22:54:46.858214Z",
           "content_sha256": "10549d60376c088be68749c4b469a7bcb8bf32cdb99de86909667e2df7cc9833",
           "path": "snapshots/20261105-10549d60376c.json"
+        },
+        {
+          "snapshot_id": "20261204-34c027c343f9",
+          "observed_at": "2026-12-04T22:57:36.102183Z",
+          "content_sha256": "34c027c343f9dd963b17a25ae86116c1ba2a7937ae0c7bcb8524ddfe8b1a11f1",
+          "path": "snapshots/20261204-34c027c343f9.json"
         }
       ]
     },
     "US-SCHE": {
-      "current": "20261105-b6346aa3dd5d",
-      "previous": "20261105-d57a2fac4593",
+      "current": "20261204-3044d5b73f86",
+      "previous": "20261105-b6346aa3dd5d",
       "snapshots": [
         {
           "snapshot_id": "20261102-b7daa5fdb6f6",
@@ -18779,6 +18881,12 @@
           "observed_at": "2026-11-05T22:54:47.146671Z",
           "content_sha256": "b6346aa3dd5db0231d2ddb771a43e326c4b15e8f0dea98588cf5cb3e6cd8e70a",
           "path": "snapshots/20261105-b6346aa3dd5d.json"
+        },
+        {
+          "snapshot_id": "20261204-3044d5b73f86",
+          "observed_at": "2026-12-04T22:57:36.646320Z",
+          "content_sha256": "3044d5b73f8677348c249137c25ffe776a49f872c5bdc9b15f0575608b6870ab",
+          "path": "snapshots/20261204-3044d5b73f86.json"
         }
       ]
     },
@@ -19119,8 +19227,8 @@
       ]
     },
     "US-SPEM": {
-      "current": "20261204-7f5e1b0b7394",
-      "previous": "20261105-3d1825cf08cd",
+      "current": "20261204-d9d8f02bf04b",
+      "previous": "20261204-7f5e1b0b7394",
       "snapshots": [
         {
           "snapshot_id": "20261102-7a9234dd7e14",
@@ -19139,6 +19247,12 @@
           "observed_at": "2026-12-04T10:53:00.313528Z",
           "content_sha256": "7f5e1b0b73941b4b614ca979cd39001ba4d0c429f7d8adc83196962c2ffc9ca7",
           "path": "snapshots/20261204-7f5e1b0b7394.json"
+        },
+        {
+          "snapshot_id": "20261204-d9d8f02bf04b",
+          "observed_at": "2026-12-04T22:57:43.066038Z",
+          "content_sha256": "d9d8f02bf04b82412f5a0a5ce4347f6d3a88dbfc047bdbfde486593ab8cfac33",
+          "path": "snapshots/20261204-d9d8f02bf04b.json"
         }
       ]
     },
@@ -19839,8 +19953,8 @@
       ]
     },
     "US-TEK": {
-      "current": "20261105-fcb69b237801",
-      "previous": "20261102-b7cff2fa811c",
+      "current": "20261204-69da5c3bdb4f",
+      "previous": "20261105-fcb69b237801",
       "snapshots": [
         {
           "snapshot_id": "20261102-b7cff2fa811c",
@@ -19853,6 +19967,12 @@
           "observed_at": "2026-11-05T10:59:25.157320Z",
           "content_sha256": "fcb69b23780107aab8448f30b5241f4d166f9b511e569c072c8184f019be1d19",
           "path": "snapshots/20261105-fcb69b237801.json"
+        },
+        {
+          "snapshot_id": "20261204-69da5c3bdb4f",
+          "observed_at": "2026-12-04T22:57:57.611280Z",
+          "content_sha256": "69da5c3bdb4f8739bbc4e286fb3c917965f4277abfd2e3bd7a8874607fa11b26",
+          "path": "snapshots/20261204-69da5c3bdb4f.json"
         }
       ]
     },
@@ -19965,8 +20085,8 @@
       ]
     },
     "US-TLTD": {
-      "current": "20261105-46668053277b",
-      "previous": "20261102-596a690ceac4",
+      "current": "20261204-40f5a0dadafe",
+      "previous": "20261105-46668053277b",
       "snapshots": [
         {
           "snapshot_id": "20261102-596a690ceac4",
@@ -19979,12 +20099,18 @@
           "observed_at": "2026-11-05T10:59:27.221323Z",
           "content_sha256": "46668053277b5ddb4d312ea32ff6ccab40a9c720046ee8d2d37e1706179c9afa",
           "path": "snapshots/20261105-46668053277b.json"
+        },
+        {
+          "snapshot_id": "20261204-40f5a0dadafe",
+          "observed_at": "2026-12-04T22:58:00.142979Z",
+          "content_sha256": "40f5a0dadafee2efdc8ee54035de4281a5cdf22351b5139be52da612b850549b",
+          "path": "snapshots/20261204-40f5a0dadafe.json"
         }
       ]
     },
     "US-TLTE": {
-      "current": "20261124-ef4d06c2384d",
-      "previous": "20261105-74fcc46ac050",
+      "current": "20261204-6bb1b2dad32e",
+      "previous": "20261124-ef4d06c2384d",
       "snapshots": [
         {
           "snapshot_id": "20261102-5520070507dd",
@@ -20009,6 +20135,12 @@
           "observed_at": "2026-11-24T22:55:27.512581Z",
           "content_sha256": "ef4d06c2384d40fde7b137989081e47b759e81fd066b9c4070b8c0c35a0660d4",
           "path": "snapshots/20261124-ef4d06c2384d.json"
+        },
+        {
+          "snapshot_id": "20261204-6bb1b2dad32e",
+          "observed_at": "2026-12-04T22:58:00.590562Z",
+          "content_sha256": "6bb1b2dad32e51a7d29382314564ff68e4a6149bdc610e574e8c74e3ff6e4e68",
+          "path": "snapshots/20261204-6bb1b2dad32e.json"
         }
       ]
     },

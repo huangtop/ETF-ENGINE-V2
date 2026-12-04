@@ -1,14 +1,20 @@
 {
   "left_etf_id": "US-BOTZ",
   "right_etf_id": "US-GRID",
-  "overlap_ratio": 0.075321,
-  "shared_holdings_count": 1,
+  "overlap_ratio": 0.100171,
+  "shared_holdings_count": 2,
   "shared_holdings": [
     {
       "holding_symbol": "ABBN.SW",
       "left_weight": 0.075637,
-      "right_weight": 0.075321,
-      "overlap_weight": 0.075321
+      "right_weight": 0.07464,
+      "overlap_weight": 0.07464
+    },
+    {
+      "holding_symbol": "TSLA",
+      "left_weight": 0.026055,
+      "right_weight": 0.025531,
+      "overlap_weight": 0.025531
     }
   ]
 }

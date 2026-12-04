@@ -55,19 +55,19 @@
   ],
   "metrics": {
     "alpha": {
-      "value": -29.9768,
+      "value": -31.8896,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 39.0896,
+      "value": 39.3001,
       "unit": "percent"
     },
     "beta": {
-      "value": 1.8605,
+      "value": 1.8702,
       "unit": "ratio"
     },
     "data_years": {
-      "value": 0.3929,
+      "value": 0.3968,
       "unit": "years"
     },
     "max_drawdown": {
@@ -79,18 +79,18 @@
       "unit": "ratio"
     },
     "total_return_since_inception": {
-      "value": -15.1455,
+      "value": -18.275,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 26.5699,
+      "value": 26.6373,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
-    "date": "2026-12-03",
-    "value": 21.29,
+    "date": "2026-12-04",
+    "value": 20.5048,
     "currency": "USD"
   },
   "trend": [
@@ -489,21 +489,25 @@
     {
       "date": "2026-12-03",
       "value": 84.85
+    },
+    {
+      "date": "2026-12-04",
+      "value": 81.72
     }
   ],
   "price_history": {
     "first_date": "2026-07-16",
-    "last_date": "2026-12-03",
-    "observations": 99,
+    "last_date": "2026-12-04",
+    "observations": 100,
     "one_year_eligible": false,
     "status": "insufficient_history"
   },
   "liquidity": {
-    "as_of": "2026-12-03",
-    "latest_volume": 2500.0,
-    "average_volume_20d": 6845.0,
-    "average_dollar_volume_20d": 135232.9519,
-    "relative_volume_20d": 0.3652,
+    "as_of": "2026-12-04",
+    "latest_volume": 1220.0,
+    "average_volume_20d": 6411.0,
+    "average_dollar_volume_20d": 126554.045,
+    "relative_volume_20d": 0.1903,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -623,31 +627,31 @@
     },
     {
       "etf_id": "US-RTOO",
-      "holding_symbol": "688017.SS",
-      "holding_name": "Leader Harmonious Drive Systems Co Ltd Class A",
-      "weight": 0.0269629,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 9,
-      "holding_name_en": "Leader Harmonious Drive Systems Co Ltd Class A",
-      "holding_name_zh": null,
-      "display_name": "Leader Harmonious Drive Systems Co Ltd Class A",
-      "display_label": "(688017.SS)Leader Harmonious Drive Systems Co Ltd Class A",
-      "bilingual_name": "Leader Harmonious Drive Systems Co Ltd Class A"
-    },
-    {
-      "etf_id": "US-RTOO",
       "holding_symbol": "6324.T",
       "holding_name": "Harmonic Drive Systems Inc",
       "weight": 0.0269629,
       "as_of": null,
       "source": "yahoo",
-      "rank": 10,
+      "rank": 9,
       "holding_name_en": "Harmonic Drive Systems Inc",
       "holding_name_zh": null,
       "display_name": "Harmonic Drive Systems Inc",
       "display_label": "(6324.T)Harmonic Drive Systems Inc",
       "bilingual_name": "Harmonic Drive Systems Inc"
+    },
+    {
+      "etf_id": "US-RTOO",
+      "holding_symbol": "688017.SS",
+      "holding_name": "Leader Harmonious Drive Systems Co Ltd Class A",
+      "weight": 0.0269629,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 10,
+      "holding_name_en": "Leader Harmonious Drive Systems Co Ltd Class A",
+      "holding_name_zh": null,
+      "display_name": "Leader Harmonious Drive Systems Co Ltd Class A",
+      "display_label": "(688017.SS)Leader Harmonious Drive Systems Co Ltd Class A",
+      "bilingual_name": "Leader Harmonious Drive Systems Co Ltd Class A"
     }
   ],
   "holdings_summary": {

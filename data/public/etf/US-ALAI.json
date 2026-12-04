@@ -51,23 +51,23 @@
   ],
   "metrics": {
     "alpha": {
-      "value": -3.3451,
+      "value": -4.3313,
       "unit": "percent"
     },
     "annualized_return": {
-      "value": 9.9348,
+      "value": 5.7204,
       "unit": "percent"
     },
     "annualized_volatility": {
-      "value": 31.9428,
+      "value": 32.0765,
       "unit": "percent"
     },
     "beta": {
-      "value": 1.8387,
+      "value": 1.84,
       "unit": "ratio"
     },
     "data_years": {
-      "value": 2.6508,
+      "value": 2.6548,
       "unit": "years"
     },
     "max_drawdown": {
@@ -75,22 +75,22 @@
       "unit": "percent"
     },
     "sharpe_ratio": {
-      "value": 0.2641,
+      "value": 0.1316,
       "unit": "ratio"
     },
     "total_return_1y": {
-      "value": 9.9348,
+      "value": 5.7204,
       "unit": "percent"
     },
     "tracking_error": {
-      "value": 20.419,
+      "value": 20.4584,
       "unit": "percent"
     }
   },
   "bootstrap_status": "ready",
   "latest_price": {
-    "date": "2026-12-03",
-    "value": 39.83,
+    "date": "2026-12-04",
+    "value": 38.6425,
     "currency": "USD"
   },
   "trend": [
@@ -2765,21 +2765,25 @@
     {
       "date": "2026-12-03",
       "value": 203.01
+    },
+    {
+      "date": "2026-12-04",
+      "value": 196.95
     }
   ],
   "price_history": {
     "first_date": "2024-04-08",
-    "last_date": "2026-12-03",
-    "observations": 668,
+    "last_date": "2026-12-04",
+    "observations": 669,
     "one_year_eligible": true,
     "status": "complete_1y"
   },
   "liquidity": {
-    "as_of": "2026-12-03",
-    "latest_volume": 58700.0,
-    "average_volume_20d": 369335.0,
-    "average_dollar_volume_20d": 13714149.1187,
-    "relative_volume_20d": 0.1589,
+    "as_of": "2026-12-04",
+    "latest_volume": 68457.0,
+    "average_volume_20d": 365272.85,
+    "average_dollar_volume_20d": 13562809.9607,
+    "relative_volume_20d": 0.1874,
     "currency": "USD",
     "volume_unit": "shares",
     "observation_count": 20
@@ -2787,26 +2791,12 @@
   "top_holdings": [
     {
       "etf_id": "US-ALAI",
-      "holding_symbol": "NVDA",
-      "holding_name": "NVIDIA Corp",
-      "weight": 0.1274204,
+      "holding_symbol": "MSFT",
+      "holding_name": "Microsoft Corp",
+      "weight": 0.08809301,
       "as_of": null,
       "source": "yahoo",
       "rank": 1,
-      "holding_name_en": "NVIDIA Corp",
-      "holding_name_zh": "輝達",
-      "display_name": "輝達",
-      "display_label": "(NVDA)輝達",
-      "bilingual_name": "NVIDIA Corp（輝達）"
-    },
-    {
-      "etf_id": "US-ALAI",
-      "holding_symbol": "MSFT",
-      "holding_name": "Microsoft Corp",
-      "weight": 0.0976408,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 2,
       "holding_name_en": "Microsoft Corp",
       "holding_name_zh": "微軟",
       "display_name": "微軟",
@@ -2815,9 +2805,23 @@
     },
     {
       "etf_id": "US-ALAI",
+      "holding_symbol": "NVDA",
+      "holding_name": "NVIDIA Corp",
+      "weight": 0.065855,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 2,
+      "holding_name_en": "NVIDIA Corp",
+      "holding_name_zh": "輝達",
+      "display_name": "輝達",
+      "display_label": "(NVDA)輝達",
+      "bilingual_name": "NVIDIA Corp（輝達）"
+    },
+    {
+      "etf_id": "US-ALAI",
       "holding_symbol": "TSM",
       "holding_name": "Taiwan Semiconductor Manufacturing Co Ltd ADR",
-      "weight": 0.0596364,
+      "weight": 0.0482472,
       "as_of": null,
       "source": "yahoo",
       "rank": 3,
@@ -2829,54 +2833,12 @@
     },
     {
       "etf_id": "US-ALAI",
-      "holding_symbol": "AMZN",
-      "holding_name": "Amazon.com Inc",
-      "weight": 0.0515329,
+      "holding_symbol": "GOOG",
+      "holding_name": "Alphabet Inc Class C",
+      "weight": 0.0469001,
       "as_of": null,
       "source": "yahoo",
       "rank": 4,
-      "holding_name_en": "Amazon.com Inc",
-      "holding_name_zh": "亞馬遜",
-      "display_name": "亞馬遜",
-      "display_label": "(AMZN)亞馬遜",
-      "bilingual_name": "Amazon.com Inc（亞馬遜）"
-    },
-    {
-      "etf_id": "US-ALAI",
-      "holding_symbol": "META",
-      "holding_name": "Meta Platforms Inc Class A",
-      "weight": 0.0359381,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 5,
-      "holding_name_en": "Meta Platforms Inc Class A",
-      "holding_name_zh": "Meta Platforms",
-      "display_name": "Meta Platforms",
-      "display_label": "(META)Meta Platforms",
-      "bilingual_name": "Meta Platforms Inc Class A（Meta Platforms）"
-    },
-    {
-      "etf_id": "US-ALAI",
-      "holding_symbol": "AVGO",
-      "holding_name": "Broadcom Inc",
-      "weight": 0.0351723,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 6,
-      "holding_name_en": "Broadcom Inc",
-      "holding_name_zh": "博通",
-      "display_name": "博通",
-      "display_label": "(AVGO)博通",
-      "bilingual_name": "Broadcom Inc（博通）"
-    },
-    {
-      "etf_id": "US-ALAI",
-      "holding_symbol": "GOOG",
-      "holding_name": "Alphabet Inc Class C",
-      "weight": 0.0345484,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 7,
       "holding_name_en": "Alphabet Inc Class C",
       "holding_name_zh": "Alphabet C類股",
       "display_name": "Alphabet C類股",
@@ -2885,9 +2847,51 @@
     },
     {
       "etf_id": "US-ALAI",
+      "holding_symbol": "AMZN",
+      "holding_name": "Amazon.com Inc",
+      "weight": 0.0462586,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 5,
+      "holding_name_en": "Amazon.com Inc",
+      "holding_name_zh": "亞馬遜",
+      "display_name": "亞馬遜",
+      "display_label": "(AMZN)亞馬遜",
+      "bilingual_name": "Amazon.com Inc（亞馬遜）"
+    },
+    {
+      "etf_id": "US-ALAI",
+      "holding_symbol": "TLN",
+      "holding_name": "Talen Energy Corp Ordinary Shares New",
+      "weight": 0.043486,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 6,
+      "holding_name_en": "Talen Energy Corp Ordinary Shares New",
+      "holding_name_zh": null,
+      "display_name": "Talen Energy Corp Ordinary Shares New",
+      "display_label": "(TLN)Talen Energy Corp Ordinary Shares New",
+      "bilingual_name": "Talen Energy Corp Ordinary Shares New"
+    },
+    {
+      "etf_id": "US-ALAI",
+      "holding_symbol": "SPCX",
+      "holding_name": "Space Exploration Technologies Corp Class A",
+      "weight": 0.0341506,
+      "as_of": null,
+      "source": "yahoo",
+      "rank": 7,
+      "holding_name_en": "Space Exploration Technologies Corp Class A",
+      "holding_name_zh": null,
+      "display_name": "Space Exploration Technologies Corp Class A",
+      "display_label": "(SPCX)Space Exploration Technologies Corp Class A",
+      "bilingual_name": "Space Exploration Technologies Corp Class A"
+    },
+    {
+      "etf_id": "US-ALAI",
       "holding_symbol": "TSLA",
       "holding_name": "Tesla Inc",
-      "weight": 0.0319129,
+      "weight": 0.0325444,
       "as_of": null,
       "source": "yahoo",
       "rank": 8,
@@ -2896,40 +2900,12 @@
       "display_name": "特斯拉",
       "display_label": "(TSLA)特斯拉",
       "bilingual_name": "Tesla Inc（特斯拉）"
-    },
-    {
-      "etf_id": "US-ALAI",
-      "holding_symbol": "NBIS",
-      "holding_name": "Nebius Group NV Shs Class-A-",
-      "weight": 0.0312956,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 9,
-      "holding_name_en": "Nebius Group NV Shs Class-A-",
-      "holding_name_zh": null,
-      "display_name": "Nebius Group NV Shs Class-A-",
-      "display_label": "(NBIS)Nebius Group NV Shs Class-A-",
-      "bilingual_name": "Nebius Group NV Shs Class-A-"
-    },
-    {
-      "etf_id": "US-ALAI",
-      "holding_symbol": "MU",
-      "holding_name": "Micron Technology Inc",
-      "weight": 0.0279688,
-      "as_of": null,
-      "source": "yahoo",
-      "rank": 10,
-      "holding_name_en": "Micron Technology Inc",
-      "holding_name_zh": "美光科技",
-      "display_name": "美光科技",
-      "display_label": "(MU)美光科技",
-      "bilingual_name": "Micron Technology Inc（美光科技）"
     }
   ],
   "holdings_summary": {
-    "holding_count": 10,
-    "top_10_weight": 0.533067,
-    "top_3_weight": 0.284698
+    "holding_count": 8,
+    "top_10_weight": 0.405535,
+    "top_3_weight": 0.202195
   },
   "research": {
     "tier": "context",
