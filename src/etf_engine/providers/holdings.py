@@ -111,6 +111,23 @@ def normalize(etf_id: str, raw: Any, source: str) -> list[dict[str, Any]]:
         provider_generated_at = optional_provider_value(normalized.get("provider_generated_at"))
         if provider_generated_at is not None:
             item["provider_generated_at"] = provider_generated_at
+        for field in ("shares", "shares_held", "holding_shares"):
+            raw_shares = optional_provider_value(normalized.get(field))
+            if raw_shares is None:
+                continue
+            try:
+                from decimal import Decimal, InvalidOperation
+
+                shares = Decimal(raw_shares.replace(",", ""))
+                if shares.is_finite() and shares >= 0:
+                    item["shares"] = (
+                        int(shares)
+                        if shares == shares.to_integral_value()
+                        else float(shares)
+                    )
+                    break
+            except (InvalidOperation, ValueError, OverflowError):
+                continue
         result.append(item)
 
     deduplicated = {row["holding_symbol"]: row for row in result}

@@ -161,6 +161,11 @@ class HoldingsHistoryService:
                 "holding_symbol": str(row["holding_symbol"]).strip().upper(),
                 "weight": round(float(row["weight"]), 8),
                 "source": str(row.get("source") or "unknown"),
+                **(
+                    {"shares": row["shares"]}
+                    if row.get("shares") is not None
+                    else {}
+                ),
             }
             for row in holdings
         ]

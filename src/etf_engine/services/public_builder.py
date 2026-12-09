@@ -382,6 +382,18 @@ def _render_public(
                     "name": display_name,
                     "name_en": entity.get("name"),
                     "weight": row["weight"],
+                    "source": row.get("source"),
+                    "as_of": (
+                        None
+                        if row.get("as_of_carried_forward")
+                        else row.get("as_of")
+                    ),
+                    "provider_generated_at": (
+                        None
+                        if row.get("provider_generated_at_carried_forward")
+                        else row.get("provider_generated_at")
+                    ),
+                    "shares": row.get("shares"),
                 }
             )
 

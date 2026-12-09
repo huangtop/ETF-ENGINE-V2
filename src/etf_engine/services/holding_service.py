@@ -69,10 +69,18 @@ class HoldingService:
 
             rows = self._preserve_unchanged_metadata(self.load(entity.etf_id), rows)
 
-            provider_dates = {row.get("as_of") for row in rows if row.get("as_of")}
+            provider_dates = {
+                row.get("as_of")
+                if not row.get("as_of_carried_forward")
+                else None
+                for row in rows
+            }
             provider_as_of = provider_dates.pop() if len(provider_dates) == 1 else None
             generated_dates = {
-                row.get("provider_generated_at") for row in rows if row.get("provider_generated_at")
+                row.get("provider_generated_at")
+                if not row.get("provider_generated_at_carried_forward")
+                else None
+                for row in rows
             }
             provider_generated_at = generated_dates.pop() if len(generated_dates) == 1 else None
             self._write_cache_atomic(entity.etf_id, rows)
@@ -113,6 +121,8 @@ class HoldingService:
                 for field in ("holding_name", "as_of", "provider_generated_at"):
                     if not item.get(field) and old.get(field):
                         item[field] = old[field]
+                        if field in ("as_of", "provider_generated_at"):
+                            item[f"{field}_carried_forward"] = True
             merged.append(item)
         return merged
 
