@@ -34,9 +34,11 @@ jobs:
           key: etf-normalized-${{ runner.os }}-${{ github.run_id }}
           restore-keys: |
             etf-normalized-${{ runner.os }}-
-      - name: Discover and enroll newly listed US ETFs
+      - name: Synchronize TW and US ETF listings
         run: |
+          python -m etf_engine.cli sync-tw-entities
           python -m etf_engine.cli sync-us-entities --apply-new
+          python -c "from etf_engine.services.universe_manager import UniverseManager; from etf_engine.settings import settings; UniverseManager.enroll_new(settings.seed_dir)"
           python -m etf_engine.cli build-classifications
       - run: python -m etf_engine.cli validate
       - name: Run bounded ETF pipeline

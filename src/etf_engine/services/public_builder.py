@@ -2,7 +2,6 @@ import json
 import hashlib
 import shutil
 from datetime import datetime, timezone
-from itertools import combinations
 from pathlib import Path
 from uuid import uuid4
 
@@ -13,7 +12,7 @@ from etf_engine.services.display_translations import (
     load_holding_translations,
     localize_holding,
 )
-from etf_engine.services.holding_service import HoldingService, overlap
+from etf_engine.services.holding_service import HoldingService
 from etf_engine.services.holdings_change_export import HoldingsChangeExporter
 from etf_engine.services.release_guard import (
     ReleaseRejectedError,
@@ -21,14 +20,25 @@ from etf_engine.services.release_guard import (
     validate_candidate,
 )
 from etf_engine.settings import settings
+from etf_engine.services.research_policy import research_entities
 
 
 def write_json(path: Path, data):
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(
-        json.dumps(data, ensure_ascii=False, indent=2, allow_nan=False) + "\n",
-        encoding="utf-8",
-    )
+
+    content = json.dumps(
+        data,
+        ensure_ascii=False,
+        separators=(",", ":"),
+        allow_nan=False,
+    ) + chr(10)
+
+    if path.exists() and path.read_text(
+        encoding="utf-8"
+    ) == content:
+        return
+
+    path.write_text(content, encoding="utf-8")
 
 
 def _market_summary(item: dict) -> dict:
@@ -214,8 +224,23 @@ def _render_public(
     preserve_existing_prices: bool = False,
 ) -> None:
     repo = SeedRepository()
-    entities = [x.model_dump(mode="json") for x in repo.entities()]
-    classifications = [x.model_dump(mode="json") for x in repo.classifications()]
+    selected_entities = research_entities(
+        repo.entities(),
+        settings.seed_dir,
+    )
+    entities = [
+        x.model_dump(mode="json")
+        for x in selected_entities
+    ]
+    selected_ids = {
+        entity["etf_id"] for entity in entities
+    }
+
+    classifications = [
+        x.model_dump(mode="json")
+        for x in repo.classifications()
+        if x.etf_id in selected_ids
+    ]
     translations = load_translations()
     holding_translations = load_holding_translations()
     research_profiles = load_research_profiles()
@@ -455,36 +480,6 @@ def _render_public(
 
     write_json(target_dir / "holdings_index.json", reverse_holdings)
 
-    ai_ids = {
-        row["etf_id"]
-        for row in classifications
-        if row["dimension"] == "theme" and row["code"] == "artificial_intelligence"
-    }
-
-    overlap_index = []
-
-    for left_id, right_id in combinations(sorted(ai_ids), 2):
-        left = holdings_map.get(left_id, [])
-        right = holdings_map.get(right_id, [])
-
-        if not left or not right:
-            continue
-
-        result = overlap(left, right)
-        row = {
-            "left_etf_id": left_id,
-            "right_etf_id": right_id,
-            **result,
-        }
-
-        overlap_index.append({key: value for key, value in row.items() if key != "shared_holdings"})
-
-        write_json(
-            target_dir / "overlap" / f"{left_id}__{right_id}.json",
-            row,
-        )
-
-    write_json(target_dir / "overlap_index.json", overlap_index)
 
     generated = datetime.now(timezone.utc).isoformat()
     bootstrap_counts = {
@@ -536,7 +531,7 @@ def _render_public(
             "generated_at": generated,
             "etf_count": len(payload),
             "holding_symbols": len(reverse_holdings),
-            "overlap_pairs": len(overlap_index),
+            "overlap_pairs": 0,
             "bootstrap": bootstrap_counts,
             "translations": {
                 "locale": "zh-TW",
@@ -583,7 +578,45 @@ def build_public(
             if hasattr(settings, "root")
             else None
         )
-        validation = validate_candidate(public_dir, candidate_dir, history_dir)
+        from etf_engine.services.research_policy import (
+            load_policy,
+            validate_policy,
+        )
+
+        release_manager = load_policy(
+            settings.seed_dir
+        )
+
+        release_entities = SeedRepository().entities()
+
+        validate_policy(
+            release_manager,
+            release_entities,
+        )
+
+        release_expected = None
+        release_removals = set()
+
+        if release_manager.enforce:
+            release_expected = {
+                entity.etf_id
+                for entity in release_manager.select(
+                    release_entities,
+                )
+            }
+
+            release_removals = {
+                entity.etf_id
+                for entity in release_entities
+            } - release_expected
+
+        validation = validate_candidate(
+            public_dir,
+            candidate_dir,
+            history_dir,
+            approved_research_removals=release_removals,
+            expected_research_ids=release_expected,
+        )
         if not validation.passed:
             raise ReleaseRejectedError(validation)
         promote_candidate(public_dir, candidate_dir)

@@ -182,12 +182,26 @@ def build(
     )
     output_path = output_path or settings.seed_dir / "classifications.json"
 
-    entities = read_json(entities_path, [])
+    entities = [
+        row for row in read_json(entities_path, [])
+        if row.get("active", True)
+    ]
     curated = read_json(curated_path, [])
     # Preserve current-main curated classifications even when the new optional
     # curated file has not been created yet.
     if not curated and output_path.exists():
         curated = read_json(output_path, [])
+
+    active_ids = {
+        row["etf_id"] for row in entities
+        if row.get("active", True)
+    }
+
+    curated = [
+        row for row in curated
+        if row["etf_id"] in active_ids
+    ]
+
 
     rows: list[dict] = []
     seen: set[tuple[str, str, str]] = set()

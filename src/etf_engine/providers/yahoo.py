@@ -39,6 +39,7 @@ class YahooPriceProvider(PriceProvider):
                 start=start.isoformat(),
                 end=(end + timedelta(days=1)).isoformat(),
                 auto_adjust=False,
+                actions=True,
                 progress=False,
                 threads=False
             )
@@ -59,8 +60,17 @@ class YahooPriceProvider(PriceProvider):
             if source is not None:
                 out[target] = pd.to_numeric(frame[source], errors='coerce')
         
-        if 'adj_close' not in out and 'close' in out:
-            out['adj_close'] = out['close']
+        if 'adj_close' not in out:
+            raise ValueError(
+                "Yahoo adjusted prices unavailable"
+            )
+
+        split_column = cols.get('stock_splits')
+
+        if split_column is not None:
+            out['stock_splits'] = pd.to_numeric(
+                frame[split_column], errors='coerce'
+            ).fillna(0.0)
         
         out['source'] = self.name
         return out.dropna(subset=['close'])

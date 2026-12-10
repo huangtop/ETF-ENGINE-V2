@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import hashlib
+from datetime import datetime
 import json
 import os
 from collections import defaultdict
@@ -21,6 +22,135 @@ EVENT_TYPES = [
     "WEIGHT_DECREASED",
     "UNCHANGED",
 ]
+
+
+
+def comparison_metadata(previous, current):
+    def provider_date(row):
+        value = row.get("provider_as_of")
+        if not value:
+            return None
+        try:
+            return datetime.fromisoformat(
+                str(value).replace("Z", "+00:00")
+            ).date().isoformat()
+        except (ValueError, TypeError):
+            return None
+
+    start = provider_date(previous)
+    end = provider_date(current)
+
+    if not start or not end:
+        status = "MISSING_PROVIDER_DATES"
+    elif start >= end:
+        status = "NON_INCREASING_PROVIDER_DATES"
+    else:
+        status = "DATED_SNAPSHOT_DIFFERENCE"
+
+    return {
+        "previous_provider_as_of": start,
+        "current_provider_as_of": end,
+        "comparison_status": status,
+        "comparison_basis": "provider_as_of",
+        "official_verified": False,
+        "trade_inference_allowed": False,
+        "requested_week_match": None,
+    }
+
+
+
+def phase7_comparison(
+    previous_observation,
+    current_observation,
+    previous,
+    current,
+):
+    from datetime import date
+
+    def parse(value):
+        if not value:
+            return None
+        try:
+            return date.fromisoformat(str(value)[:10])
+        except ValueError:
+            return None
+
+    previous_date = parse(
+        previous_observation.get("provider_as_of")
+    )
+
+    current_date = parse(
+        current_observation.get("provider_as_of")
+    )
+
+    previous_source = (
+        previous.get("source") if previous else None
+    )
+
+    current_source = (
+        current.get("source") if current else None
+    )
+
+    previous_coverage = previous_observation.get(
+        "coverage"
+    )
+
+    current_coverage = current_observation.get(
+        "coverage"
+    )
+
+    comparable = False
+
+    if previous is None or current is None:
+        status = "TOP_HOLDINGS_MEMBERSHIP_CHANGE"
+
+    elif not previous_date or not current_date:
+        status = "MISSING_PROVIDER_DATES"
+
+    elif current_date <= previous_date:
+        status = "NON_INCREASING_PROVIDER_DATES"
+
+    elif (
+        not previous_source
+        or previous_source != current_source
+    ):
+        status = "SOURCE_MISMATCH"
+
+    elif (
+        not previous_coverage
+        or previous_coverage != current_coverage
+    ):
+        status = "COVERAGE_MISMATCH"
+
+    else:
+        status = "DATED_SNAPSHOT_DIFFERENCE"
+        comparable = True
+
+    return {
+        "comparison_status": status,
+        "comparison_basis": "provider_as_of",
+        "previous_provider_as_of": (
+            previous_date.isoformat()
+            if previous_date else None
+        ),
+        "current_provider_as_of": (
+            current_date.isoformat()
+            if current_date else None
+        ),
+        "comparable_delta_weight": (
+            round(
+                float(current["weight"])
+                - float(previous["weight"]),
+                8,
+            )
+            if comparable else None
+        ),
+        "trade_inference_allowed": False,
+        "official_verified": False,
+    }
+
+
+
 
 
 class HoldingsChangeExporter:
@@ -47,7 +177,7 @@ class HoldingsChangeExporter:
             if observation.get("content_changed"):
                 observations_by_etf[observation["etf_id"]].append(observation)
 
-        all_latest: list[dict[str, Any]] = []
+        recent_changes: list[dict[str, Any]] = []
         total_transitions = 0
         total_events = 0
 
@@ -65,7 +195,32 @@ class HoldingsChangeExporter:
                 continue
 
             total_transitions += len(transitions)
-            all_latest.extend(transitions[-1]["changes"])
+
+            for change in transitions[-1]["changes"]:
+                recent = dict(change)
+
+                recent.update({
+                    "selection": "latest_content_transition",
+                    "comparison_basis": (
+                        "provider_as_of"
+                        if recent.get("previous_provider_as_of")
+                        and recent.get("current_provider_as_of")
+                        else "observed_at"
+                    ),
+                    "trade_inference_allowed": False,
+                })
+
+                if (
+                    not recent.get("previous_source")
+                    or recent.get("previous_source")
+                    != recent.get("current_source")
+                ):
+                    recent["delta_weight"] = None
+                    recent["comparable_delta_weight"] = None
+
+                recent_changes.append(recent)
+
+
             self._write_atomic(
                 self.public_dir / f"{etf_id}.json",
                 {
@@ -78,13 +233,32 @@ class HoldingsChangeExporter:
                 },
             )
 
+        # Filter the current index only; preserve all ETF histories.
+        from etf_engine.repository import SeedRepository
+        from etf_engine.services.research_policy import load_policy
+
+        manager = load_policy(settings.seed_dir)
+
+        if manager.enforce:
+            selected_ids = {
+                entity.etf_id
+                for entity in manager.select(
+                    SeedRepository().entities()
+                )
+            }
+
+            recent_changes = [
+                row for row in recent_changes
+                if row["etf_id"] in selected_ids
+            ]
+
         generated_at = history_manifest.get("updated_at")
         latest_document = {
             "schema_version": SCHEMA_VERSION,
             "generated_at": generated_at,
             "coverage": COVERAGE,
             "selection": "latest_transition_per_etf",
-            "changes": all_latest,
+            "changes": recent_changes,
         }
         self._write_atomic(self.public_dir / "latest_changes.json", latest_document)
 
@@ -99,7 +273,7 @@ class HoldingsChangeExporter:
             ),
             "transition_count": total_transitions,
             "event_count": total_events,
-            "latest_event_count": len(all_latest),
+            "latest_event_count": len(recent_changes),
             "latest_changes": "latest_changes.json",
             "etf_history_pattern": "<etf_id>.json",
             "identity_mapping": "not_included",
@@ -130,6 +304,9 @@ class HoldingsChangeExporter:
             for symbol in sorted(set(previous) | set(current))
         ]
         return {
+            **comparison_metadata(
+                previous_observation, current_observation
+            ),
             "transition_id": current_observation["observation_id"],
             "etf_id": etf_id,
             "coverage": COVERAGE,
@@ -162,7 +339,12 @@ class HoldingsChangeExporter:
         else:
             change_type = "UNCHANGED"
 
-        delta_weight = round((current_weight or 0.0) - (previous_weight or 0.0), 8)
+        delta_weight = (
+            round(current_weight - previous_weight, 8)
+            if current_weight is not None
+            and previous_weight is not None
+            else None
+        )
         identity = "|".join(
             [
                 etf_id,
@@ -178,6 +360,19 @@ class HoldingsChangeExporter:
         display_name = name_zh or name_en or symbol
         bilingual_name = f"{name_en}（{name_zh}）" if name_en and name_zh else display_name
         return {
+            **comparison_metadata(
+                previous_observation, current_observation
+            ),
+            "comparable_delta_weight": (
+                delta_weight
+                if previous_weight is not None
+                and current_weight is not None
+                and previous.get("source") == current.get("source")
+                and comparison_metadata(
+                    previous_observation, current_observation
+                )["comparison_status"] == "DATED_SNAPSHOT_DIFFERENCE"
+                else None
+            ),
             "event_id": hashlib.sha256(identity.encode("utf-8")).hexdigest(),
             "etf_id": etf_id,
             "holding_symbol": symbol,
@@ -197,6 +392,12 @@ class HoldingsChangeExporter:
             "previous_observed_at": previous_observation["observed_at"],
             "current_observed_at": current_observation["observed_at"],
             "coverage": COVERAGE,
+            **phase7_comparison(
+                previous_observation,
+                current_observation,
+                previous,
+                current,
+            ),
         }
 
     def _snapshot(self, snapshot_id: str) -> dict[str, Any]:
@@ -214,7 +415,12 @@ class HoldingsChangeExporter:
         temporary = path.with_name(f".{path.name}.{uuid4().hex}.tmp")
         try:
             temporary.write_text(
-                json.dumps(data, ensure_ascii=False, indent=2, allow_nan=False) + "\n",
+                json.dumps(
+                    data,
+                    ensure_ascii=False,
+                    separators=(",", ":"),
+                    allow_nan=False,
+                ) + "\n",
                 encoding="utf-8",
             )
             os.replace(temporary, path)

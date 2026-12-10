@@ -8,6 +8,7 @@ from typing import Any
 from uuid import uuid4
 
 from etf_engine.models import ETFEntity
+from etf_engine.services.universe_manager import UniverseManager
 from etf_engine.repository import SeedRepository
 from etf_engine.services.holding_service import HoldingService
 from etf_engine.services.metric_service import calculate_metrics
@@ -15,6 +16,10 @@ from etf_engine.services.price_service import PriceService
 from etf_engine.services.provider_health import ProviderCircuitBreaker
 from etf_engine.services.public_builder import build_public
 from etf_engine.settings import settings
+from etf_engine.services.research_policy import (
+    validate_policy,
+    bounded_rotation,
+)
 
 CORE_DAILY_HOLDINGS_IDS = {
     "TW-0050",
@@ -254,10 +259,18 @@ def run(
     settings.ensure_dirs()
     seed = SeedRepository()
     all_entities = seed.entities()
+    universe = UniverseManager.load(
+        getattr(settings, "seed_dir", settings.state_dir.parent / "seed")
+        / "research_universe.json"
+    )
+
+    validate_policy(universe, all_entities)
+
+    eligible_entities = universe.select(all_entities)
+
     entities = [
-        entity
-        for entity in all_entities
-        if entity.active and (market == "all" or entity.listing_market == market)
+        entity for entity in eligible_entities
+        if market == "all" or entity.listing_market == market
     ]
     limit = _configured_bootstrap_limit(bootstrap_limit)
     holdings_limit = _configured_holdings_rotation_limit(holdings_rotation_limit)
@@ -313,7 +326,7 @@ def run(
         bootstrap_state.get("holdings_cursor_by_market", {})
     )
     next_holdings_cursors: dict[str, str | None] = {}
-    if market == "all" and holdings_limit > 0:
+    if market == "all" and holdings_limit > 0 and entities:
         markets = sorted({entity.listing_market for entity in entities})
         base, remainder = divmod(holdings_limit, len(markets))
         holdings_by_id: dict[str, ETFEntity] = {}
@@ -345,6 +358,85 @@ def run(
     if bootstrap_only:
         holdings_scheduled = attempted_new
         holdings_rotating = attempted_new
+
+    # Strict research scheduling when enforcement is enabled.
+    # Existing unlimited/test behavior is preserved otherwise.
+    if universe.enforce:
+        protected_ids = set(
+            universe.config.get("protected_etf_ids", [])
+        )
+
+        excluded_ids = set(
+            universe.config.get("excluded_etf_ids", [])
+        )
+
+        priority_ids = protected_ids | {
+            entity.etf_id
+            for entity in entities
+            if entity.management_style == "active"
+        } | CORE_DAILY_HOLDINGS_IDS
+
+        allowed = {
+            entity.etf_id for entity in entities
+        } - excluded_ids
+
+        attempted_new = [
+            entity for entity in attempted_new
+            if entity.etf_id in allowed
+        ]
+
+        attempted_new, strict_price_cursor = bounded_rotation(
+            attempted_new,
+            limit,
+            bootstrap_state.get(
+                "strict_price_cursor", {}
+            ).get(market),
+            priority_ids,
+        )
+
+        attempted_ids = {
+            entity.etf_id for entity in attempted_new
+        }
+
+        scheduled = [
+            entity for entity in scheduled
+            if entity.etf_id in allowed
+            and (
+                entity.etf_id in attempted_ids
+                or (
+                    not bootstrap_only
+                    and entity.etf_id in cached_ids
+                )
+            )
+        ]
+
+        holdings_candidates = (
+            attempted_new if bootstrap_only else entities
+        )
+
+        holdings_candidates = [
+            entity for entity in holdings_candidates
+            if entity.etf_id in allowed
+        ]
+
+        holdings_scheduled, strict_holdings_cursor = bounded_rotation(
+            holdings_candidates,
+            holdings_limit,
+            bootstrap_state.get(
+                "strict_holdings_cursor", {}
+            ).get(market),
+            priority_ids,
+        )
+
+        holdings_rotating = list(holdings_scheduled)
+
+        bootstrap_state.setdefault(
+            "strict_price_cursor", {}
+        )[market] = strict_price_cursor
+
+        bootstrap_state.setdefault(
+            "strict_holdings_cursor", {}
+        )[market] = strict_holdings_cursor
 
     service = PriceService()
     holding_service = HoldingService()
@@ -437,6 +529,12 @@ def run(
                         "stage": "holdings",
                         "error": "; ".join(holding_result.errors),
                     }
+                )
+            else:
+                import logging
+                logging.getLogger(__name__).info(
+                    "NO_NEW_HOLDINGS_CONFIRMED: %s",
+                    entity.etf_id,
                 )
         except Exception as exc:
             holdings_breaker.observe([str(exc)])

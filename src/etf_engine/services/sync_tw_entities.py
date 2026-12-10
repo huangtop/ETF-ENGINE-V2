@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import argparse
+from datetime import date
 import json
 from pathlib import Path
 
@@ -66,9 +67,76 @@ def sync(
             "in data/seed/entities.json."
         )
 
+    existing = {
+        row["etf_id"]: row for row in current
+    }
+
+    for row in us:
+        existing.setdefault(row["etf_id"], row)
+
+    official_ids = {row["etf_id"] for row in merged}
+    today = date.today().isoformat()
+
+    # Reject suspiciously incomplete exchange directories.
+    for exchange in ("TWSE", "TPEx"):
+        known = {
+            row["etf_id"] for row in current
+            if row.get("listing_exchange") == exchange
+            and row.get("active", True)
+        }
+        listed = {
+            row["etf_id"] for row in merged
+            if row.get("listing_exchange") == exchange
+        }
+        if not listed or (
+            known and len(known - official_ids)
+            > max(3, len(known) * 0.05)
+        ):
+            raise RuntimeError(
+                f"Incomplete official directory: {exchange}"
+            )
+
+    for row in merged:
+        eid = row["etf_id"]
+
+        if eid not in existing:
+            existing[eid] = row
+            continue
+
+        old = existing[eid]
+        for key in (
+            "name", "listing_exchange", "quote_symbol"
+        ):
+            if row.get(key):
+                old[key] = row[key]
+
+        old.pop("official_missing_since", None)
+
+        if old.get("product_status") == "directory_inactive":
+            old["active"] = True
+            old["product_status"] = "active"
+
+    for eid, row in existing.items():
+        if (
+            row.get("listing_market") != "TW"
+            or not row.get("active", True)
+            or eid in official_ids
+        ):
+            continue
+
+        missing_since = row.setdefault(
+            "official_missing_since", today
+        )
+
+        if missing_since < today:
+            row["active"] = False
+            row["product_status"] = "directory_inactive"
+
     all_rows = sorted(
-        [*merged, *us],
-        key=lambda row: (row["listing_market"], row["ticker"]),
+        existing.values(),
+        key=lambda row: (
+            row["listing_market"], row["ticker"]
+        ),
     )
     write_json(output, all_rows)
     return {

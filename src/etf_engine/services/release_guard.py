@@ -232,18 +232,38 @@ def validate_candidate(
     baseline_dir: Path,
     candidate_dir: Path,
     history_dir: Path | None = None,
+    *,
+    approved_research_removals: set[str] | None = None,
+    expected_research_ids: set[str] | None = None,
 ) -> ReleaseValidation:
     baseline = _items_by_id(baseline_dir)
     candidate = _items_by_id(candidate_dir)
     candidate_counts = _counts(candidate)
     errors = _validate_internal_consistency(candidate_dir, candidate)
     errors.extend(_validate_holdings_history(baseline, candidate, history_dir))
-    approved_removals: set[str] = set()
+    approved_removals: set[str] = set(
+        approved_research_removals or ()
+    )
+
+    if expected_research_ids is not None:
+        missing = expected_research_ids - set(candidate)
+        unexpected = set(candidate) - expected_research_ids
+
+        if missing:
+            errors.append(
+                f"Required research ETFs missing: {sorted(missing)[:10]}"
+            )
+
+        if unexpected:
+            errors.append(
+                f"Unexpected research ETFs: {sorted(unexpected)[:10]}"
+            )
+
 
     if baseline and set(candidate) != set(baseline):
         removed = sorted(set(baseline) - set(candidate))
         retirement_rows = _read_json(candidate_dir / "retired_entities.json", [])
-        approved_removals = {
+        approved_removals |= {
             row.get("etf_id")
             for row in retirement_rows
             if isinstance(row, dict)
@@ -364,7 +384,8 @@ def validate_candidate(
     lost_one_year = baseline_counts["one_year_ready"] - candidate_counts["one_year_ready"]
     if lost_one_year > 0:
         baseline_short = sum(
-            _is_short_history_replacement(item) for item in baseline.values()
+            _is_short_history_replacement(item)
+            for item in retained_baseline.values()
         )
         candidate_short = sum(
             _is_short_history_replacement(item) for item in candidate.values()

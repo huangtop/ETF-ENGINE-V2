@@ -126,6 +126,15 @@ def sync(
         for ticker in set(newly_listed) - existing
         if candidate_scope(official_by_ticker[ticker]["name"])
     )
+    if previous_symbols:
+        disappeared = previous_symbols - current_symbols
+        if len(disappeared) > max(
+            10, len(previous_symbols) * 0.03
+        ):
+            raise RuntimeError(
+                "Incomplete official US ETF directory"
+            )
+
     added: list[str] = []
     if apply_new:
         translation_ids = {row["etf_id"] for row in translations}
@@ -153,8 +162,39 @@ def sync(
                 # Keep the UI complete until a reviewed Traditional Chinese name is supplied.
                 translations.append({"etf_id": etf_id, "name_zh": source["name"]})
             added.append(ticker)
+        for row in entities:
+            if row.get("listing_market") != "US":
+                continue
+
+            ticker = row["ticker"]
+
+            if ticker in official_by_ticker:
+                source = official_by_ticker[ticker]
+
+                row["name"] = source["name"]
+                row["listing_exchange"] = source[
+                    "listing_exchange"
+                ]
+
+                row.pop("official_missing_since", None)
+
+                if row.get("product_status") == "directory_inactive":
+                    row["active"] = True
+                    row["product_status"] = "active"
+
+            elif row.get("active", True):
+                missing_since = row.setdefault(
+                    "official_missing_since",
+                    today.isoformat()
+                )
+
+                if missing_since < today.isoformat():
+                    row["active"] = False
+                    row["product_status"] = "directory_inactive"
+
+        _write_json(entities_path, entities)
+
         if added:
-            _write_json(entities_path, entities)
             _write_json(translations_path, translations)
 
     generated_at = datetime.now(timezone.utc).isoformat()
