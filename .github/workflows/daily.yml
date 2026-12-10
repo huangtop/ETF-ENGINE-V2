@@ -3,6 +3,11 @@ on:
   push:
     branches: [ main ]
   workflow_dispatch:
+    inputs:
+      full_refresh:
+        description: "Refresh all ETF prices and holdings"
+        type: boolean
+        default: false
   schedule:
     - cron: "20 22 * * 1-5"
     - cron: "20 10 * * 1-5"
@@ -38,8 +43,8 @@ jobs:
       - run: python -m etf_engine.cli validate
       - name: Run bounded ETF pipeline
         env:
-          ETF_BOOTSTRAP_LIMIT: "30"
-          ETF_HOLDINGS_ROTATION_LIMIT: "40"
+          ETF_BOOTSTRAP_LIMIT: "${{ inputs.full_refresh && '0' || '30' }}"
+          ETF_HOLDINGS_ROTATION_LIMIT: "${{ inputs.full_refresh && '0' || '40' }}"
         run: python -m etf_engine.cli run --market all
       - name: Save normalized ETF cache
         if: success()
