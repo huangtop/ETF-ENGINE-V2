@@ -1,7 +1,5 @@
 name: ETF Daily Pipeline
 on:
-  push:
-    branches: [ main ]
   workflow_dispatch:
     inputs:
       full_refresh:
