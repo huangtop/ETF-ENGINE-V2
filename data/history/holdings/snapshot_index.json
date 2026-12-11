@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-11T10:59:01.983262Z",
+  "updated_at": "2026-12-11T12:27:49.014335Z",
   "etfs": {
     "TW-00400A": {
       "current": "20261019-123ff3889e38",
@@ -5877,8 +5877,8 @@
       ]
     },
     "US-SMH": {
-      "current": "20261211-52963d9406b8",
-      "previous": "20261204-9747eb33c9bd",
+      "current": "20261211-d41094f26317",
+      "previous": "20261211-52963d9406b8",
       "snapshots": [
         {
           "snapshot_id": "20260910-1b0146c24c4a",
@@ -5909,6 +5909,12 @@
           "observed_at": "2026-12-11T10:57:49.176527Z",
           "content_sha256": "52963d9406b8abecee12af08884ee3055f9a5ffee785dcc6eccf905e71d07a7f",
           "path": "snapshots/20261211-52963d9406b8.json"
+        },
+        {
+          "snapshot_id": "20261211-d41094f26317",
+          "observed_at": "2026-12-11T12:26:53.145029Z",
+          "content_sha256": "d41094f263178ca72f667e56778186db4b221fd8a09082f7d04890337e6dec69",
+          "path": "snapshots/20261211-d41094f26317.json"
         }
       ]
     },
@@ -19707,14 +19713,20 @@
       ]
     },
     "US-HYEM": {
-      "current": "20261211-8574ca496349",
-      "previous": null,
+      "current": "20261211-25fcbf50e0d1",
+      "previous": "20261211-8574ca496349",
       "snapshots": [
         {
           "snapshot_id": "20261211-8574ca496349",
           "observed_at": "2026-12-11T10:52:37.391836Z",
           "content_sha256": "8574ca4963496b48364e6950b6c8db9f84457eb76972e76efca4d61071dba3cb",
           "path": "snapshots/20261211-8574ca496349.json"
+        },
+        {
+          "snapshot_id": "20261211-25fcbf50e0d1",
+          "observed_at": "2026-12-11T12:25:38.297012Z",
+          "content_sha256": "25fcbf50e0d13a4e5b95c408405f6960b5c52725734adebfefb05071d457bb50",
+          "path": "snapshots/20261211-25fcbf50e0d1.json"
         }
       ]
     },
