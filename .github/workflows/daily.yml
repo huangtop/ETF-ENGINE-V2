@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       publish_only:
-        description: "Publish existing data without fetching Yahoo"
+        description: "Retry publication from saved update results"
         type: boolean
         default: false
       full_refresh:
@@ -30,15 +30,15 @@ jobs:
           cache: pip
       - run: pip install -e .
       - name: Restore normalized ETF cache
-        if: ${{ !inputs.publish_only }}
+        id: normalized_cache
         uses: actions/cache/restore@v4
         with:
           path: |
             data/normalized/prices
             data/normalized/holdings
-          key: etf-normalized-${{ runner.os }}-${{ github.run_id }}
-          restore-keys: |
-            etf-normalized-${{ runner.os }}-
+          key: etf-normalized-${{ runner.os }}-${{ hashFiles('data/state/last_run.json') }}
+          restore-keys: ${{ !inputs.publish_only && format('etf-normalized-{0}-', runner.os) || '' }}
+          fail-on-cache-miss: ${{ inputs.publish_only == true }}
       - name: Synchronize TW and US ETF listings
         if: ${{ !inputs.publish_only }}
         run: |
@@ -48,25 +48,38 @@ jobs:
           python -m etf_engine.cli build-classifications
       - run: python -m etf_engine.cli validate
       - name: Prune old holdings history
+        if: ${{ !inputs.publish_only }}
         run: python -m etf_engine.services.history_retention --days 90 --apply
       - name: Run bounded ETF pipeline
         if: ${{ !inputs.publish_only }}
         env:
           ETF_BOOTSTRAP_LIMIT: "${{ inputs.full_refresh && '0' || '30' }}"
           ETF_HOLDINGS_ROTATION_LIMIT: "${{ inputs.full_refresh && '0' || '40' }}"
-        run: python -m etf_engine.cli run --market all
+        run: python -u -m etf_engine.cli run --market all --no-publish
       - name: Save normalized ETF cache
-        if: ${{ !cancelled() && !inputs.publish_only }}
+        if: ${{ success() && !inputs.publish_only }}
         uses: actions/cache/save@v4
         with:
           path: |
             data/normalized/prices
             data/normalized/holdings
-          key: etf-normalized-${{ runner.os }}-${{ github.run_id }}
-      - name: Publish existing ETF data
-        if: ${{ inputs.publish_only }}
+          key: etf-normalized-${{ runner.os }}-${{ hashFiles('data/state/last_run.json') }}
+      - name: Commit update checkpoint
+        if: ${{ !inputs.publish_only }}
         run: |
-          python -c "from etf_engine.services.public_builder import build_public; build_public(preserve_existing_prices=True, holdings_updated_ids_override=set())"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/history/holdings data/normalized/metrics data/seed data/state
+          git add data/normalized/holdings
+          if git diff --cached --quiet; then
+            echo "No checkpoint changes"
+          else
+            git commit -m "data: save ETF update checkpoint"
+            git push
+          fi
+      - name: Publish validated ETF data
+        run: |
+          python -u -m etf_engine.cli build-public
       - name: Commit generated public data
         run: |
           git config user.name "github-actions[bot]"

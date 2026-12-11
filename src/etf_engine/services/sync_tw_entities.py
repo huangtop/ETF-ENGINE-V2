@@ -30,6 +30,15 @@ def sync(
     output = output or settings.seed_dir / "entities.json"
     current = read_json(output, [])
     official = fetch_official_tw_entities()
+    retired_path = settings.seed_dir / "retired_entities.json"
+    retired = {
+        row["etf_id"]: row
+        for row in read_json(retired_path, [])
+    }
+    retired_ids = {
+        eid for eid, row in retired.items()
+        if row.get("reason") == "delisted"
+    }
 
     overrides = {
         row["ticker"]: row
@@ -101,6 +110,9 @@ def sync(
     for row in merged:
         eid = row["etf_id"]
 
+        if eid in retired_ids:
+            continue
+
         if eid not in existing:
             existing[eid] = row
             continue
@@ -119,6 +131,11 @@ def sync(
             old["product_status"] = "active"
 
     for eid, row in existing.items():
+        if eid in retired_ids:
+            row["active"] = False
+            row["product_status"] = "delisted"
+            continue
+
         if (
             row.get("listing_market") != "TW"
             or not row.get("active", True)

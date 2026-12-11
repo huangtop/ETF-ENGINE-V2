@@ -607,7 +607,23 @@ def run(
         benchmark_cache[symbol] = service.sync(target, start, end)
         return benchmark_cache[symbol]
 
-    for entity in scheduled:
+    from time import monotonic
+
+    progress_started = monotonic()
+
+    print(
+        f"[PLAN] Prices: {len(scheduled)} | "
+        f"Holdings: {len(holdings_scheduled)}",
+        flush=True,
+    )
+
+    for i, entity in enumerate(scheduled, 1):
+        print(
+            f"[PRICE {i}/{len(scheduled)}] "
+            f"{entity.etf_id} | "
+            f"Elapsed: {(monotonic() - progress_started)/60:.1f}m",
+            flush=True,
+        )
         if price_breaker.halted:
             prices_skipped_after_halt.append(entity.etf_id)
             continue
@@ -644,7 +660,13 @@ def run(
                 errors.append(
                     {"etf_id": entity.etf_id, "stage": "metrics", "error": str(exc)}
                 )
-    for entity in holdings_scheduled:
+    for i, entity in enumerate(holdings_scheduled, 1):
+        print(
+            f"[HOLDINGS {i}/{len(holdings_scheduled)}] "
+            f"{entity.etf_id} | "
+            f"Elapsed: {(monotonic() - progress_started)/60:.1f}m",
+            flush=True,
+        )
         if holdings_breaker.halted:
             holdings_skipped_after_halt.append(entity.etf_id)
             continue
@@ -677,6 +699,7 @@ def run(
             holdings_breaker.observe([str(exc)])
             errors.append({"etf_id": entity.etf_id, "stage": "holdings", "error": str(exc)})
 
+    print("[SAVE] Writing metrics and run state", flush=True)
     metrics_path = settings.normalized_dir / "metrics" / "latest.json"
     last_known_metrics = _merge_metrics(
         _load_public_metrics(entities),
@@ -823,6 +846,11 @@ def run(
     print("HOLDINGS COVERAGE:", json.dumps(coverage, ensure_ascii=False))
 
     _write_json(settings.state_dir / "last_run.json", state)
+    print(
+        f"[UPDATE COMPLETE] "
+        f"Elapsed: {(monotonic() - progress_started)/60:.1f}m",
+        flush=True,
+    )
     if publish:
         build_public()
     return state

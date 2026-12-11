@@ -25,6 +25,7 @@ class UniverseManager:
         )
 
         self.states = self.config.get("states", {})
+        self.retired_ids = set()
 
         for market in ("TW", "US"):
             limit = self.limits.get(market)
@@ -46,9 +47,19 @@ class UniverseManager:
         if not path.exists():
             return cls()
 
-        return cls(json.loads(
+        manager = cls(json.loads(
             path.read_text(encoding="utf-8")
         ))
+        retired_path = path.parent / "retired_entities.json"
+        if retired_path.exists():
+            manager.retired_ids = {
+                row["etf_id"]
+                for row in json.loads(
+                    retired_path.read_text(encoding="utf-8")
+                )
+                if row.get("reason") == "delisted"
+            }
+        return manager
 
     def research_status(self, etf_id):
         default = "WATCHLIST" if self.enforce else "ACTIVE"
@@ -58,6 +69,7 @@ class UniverseManager:
         eligible = [
             entity for entity in entities
             if entity.active
+            and entity.etf_id not in self.retired_ids
             and (
                 not self.enforce
                 or self.research_status(entity.etf_id) == "ACTIVE"
@@ -111,6 +123,7 @@ class UniverseManager:
                 if row["listing_market"] == market
                 and row.get("active", True)
                 and row["etf_id"] not in excluded
+                and row["etf_id"] not in manager.retired_ids
             ]
 
             count = sum(
