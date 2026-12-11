@@ -41,6 +41,8 @@ jobs:
           python -c "from etf_engine.services.universe_manager import UniverseManager; from etf_engine.settings import settings; UniverseManager.enroll_new(settings.seed_dir)"
           python -m etf_engine.cli build-classifications
       - run: python -m etf_engine.cli validate
+      - name: Prune old holdings history
+        run: python -m etf_engine.services.history_retention --days 90 --apply
       - name: Run bounded ETF pipeline
         env:
           ETF_BOOTSTRAP_LIMIT: "${{ inputs.full_refresh && '0' || '30' }}"
