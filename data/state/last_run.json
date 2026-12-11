@@ -1,0 +1,268 @@
+{
+  "run_date": "2026-12-10",
+  "market": "all",
+  "eligible": 800,
+  "processed": 800,
+  "bootstrap_limit": 30,
+  "bootstrap_attempted": 27,
+  "bootstrap_ready": 773,
+  "bootstrap_pending": 27,
+  "metric_rows": 8815,
+  "holdings_synced": 27,
+  "holdings_rotation_limit": 40,
+  "holdings_scheduled": 40,
+  "holdings_rotating": [
+    "TW-00400A",
+    "TW-00401A",
+    "TW-00402A",
+    "TW-00403A",
+    "TW-00404A",
+    "TW-00405A",
+    "TW-00406A",
+    "TW-00407A",
+    "TW-00408A",
+    "TW-00409A",
+    "TW-00410A",
+    "TW-00411A",
+    "TW-00412A",
+    "TW-00413A",
+    "TW-00415A",
+    "TW-00416A",
+    "TW-00418A",
+    "TW-00419A",
+    "TW-00420A",
+    "TW-0050",
+    "TW-006208",
+    "TW-00980A",
+    "TW-00980D",
+    "TW-00981A",
+    "TW-0051",
+    "TW-0052",
+    "TW-0053",
+    "TW-0054",
+    "TW-0055",
+    "TW-0056",
+    "TW-0057",
+    "TW-0058",
+    "TW-0059",
+    "TW-0060",
+    "TW-0061",
+    "TW-006201",
+    "TW-006203",
+    "TW-006204",
+    "TW-006205",
+    "TW-006206"
+  ],
+  "holdings_updated": [
+    "TW-00400A",
+    "TW-00401A",
+    "TW-00402A",
+    "TW-00403A",
+    "TW-00404A",
+    "TW-00405A",
+    "TW-00406A",
+    "TW-00407A",
+    "TW-00408A",
+    "TW-00409A",
+    "TW-00410A",
+    "TW-0050",
+    "TW-006208",
+    "TW-00980A",
+    "TW-00981A",
+    "TW-0051",
+    "TW-0052",
+    "TW-0053",
+    "TW-0055",
+    "TW-0056",
+    "TW-0057",
+    "TW-0061",
+    "TW-006201",
+    "TW-006203",
+    "TW-006204",
+    "TW-006205",
+    "TW-006206"
+  ],
+  "bootstrap_only": false,
+  "published": true,
+  "provider_halted": false,
+  "provider_halt_reason": null,
+  "price_provider_halted": false,
+  "price_provider_halt_reason": null,
+  "holdings_provider_halted": false,
+  "holdings_provider_halt_reason": null,
+  "prices_skipped_after_provider_halt": [],
+  "holdings_skipped_after_provider_halt": [],
+  "skipped_after_provider_halt": [],
+  "errors": [
+    {
+      "etf_id": "TW-0053",
+      "stage": "prices_cached_fallback",
+      "error": "CORPORATE_ACTION_REPAIR: Incomplete adjusted price refresh"
+    },
+    {
+      "etf_id": "TW-00662",
+      "stage": "prices_cached_fallback",
+      "error": "CORPORATE_ACTION_REPAIR: Incomplete adjusted price refresh"
+    },
+    {
+      "etf_id": "TW-0054",
+      "stage": "prices",
+      "error": "no provider data"
+    },
+    {
+      "etf_id": "TW-0058",
+      "stage": "prices",
+      "error": "no provider data"
+    },
+    {
+      "etf_id": "TW-0059",
+      "stage": "prices",
+      "error": "no provider data"
+    },
+    {
+      "etf_id": "TW-0060",
+      "stage": "prices",
+      "error": "no provider data"
+    },
+    {
+      "etf_id": "TW-00649",
+      "stage": "prices",
+      "error": "no provider data"
+    },
+    {
+      "etf_id": "TW-00658L",
+      "stage": "prices",
+      "error": "no provider data"
+    },
+    {
+      "etf_id": "TW-00659R",
+      "stage": "prices",
+      "error": "no provider data"
+    },
+    {
+      "etf_id": "TW-00667",
+      "stage": "prices",
+      "error": "no provider data"
+    },
+    {
+      "etf_id": "TW-00672L",
+      "stage": "prices",
+      "error": "no provider data"
+    },
+    {
+      "etf_id": "TW-00677U",
+      "stage": "prices",
+      "error": "no provider data"
+    },
+    {
+      "etf_id": "TW-00691R",
+      "stage": "prices",
+      "error": "no provider data"
+    },
+    {
+      "etf_id": "TW-00698L",
+      "stage": "prices",
+      "error": "no provider data"
+    },
+    {
+      "etf_id": "TW-00699R",
+      "stage": "prices",
+      "error": "no provider data"
+    },
+    {
+      "etf_id": "TW-00704L",
+      "stage": "prices",
+      "error": "no provider data"
+    },
+    {
+      "etf_id": "TW-00705R",
+      "stage": "prices",
+      "error": "no provider data"
+    },
+    {
+      "etf_id": "TW-00716R",
+      "stage": "prices",
+      "error": "no provider data"
+    },
+    {
+      "etf_id": "TW-00729R",
+      "stage": "prices",
+      "error": "no provider data"
+    },
+    {
+      "etf_id": "TW-00732",
+      "stage": "prices",
+      "error": "no provider data"
+    },
+    {
+      "etf_id": "TW-00742",
+      "stage": "prices",
+      "error": "no provider data"
+    },
+    {
+      "etf_id": "TW-00743",
+      "stage": "prices",
+      "error": "no provider data"
+    },
+    {
+      "etf_id": "TW-00766L",
+      "stage": "prices",
+      "error": "no provider data"
+    },
+    {
+      "etf_id": "TW-00767",
+      "stage": "prices",
+      "error": "no provider data"
+    },
+    {
+      "etf_id": "TW-00774B",
+      "stage": "prices",
+      "error": "no provider data"
+    },
+    {
+      "etf_id": "TW-00774C",
+      "stage": "prices",
+      "error": "no provider data"
+    },
+    {
+      "etf_id": "TW-00776",
+      "stage": "prices",
+      "error": "no provider data"
+    },
+    {
+      "etf_id": "TW-0080",
+      "stage": "prices",
+      "error": "no provider data"
+    },
+    {
+      "etf_id": "TW-0081",
+      "stage": "prices",
+      "error": "no provider data"
+    },
+    {
+      "etf_id": "TW-00411A",
+      "stage": "holdings",
+      "error": "yahoo: No Fund data found."
+    },
+    {
+      "etf_id": "TW-0054",
+      "stage": "holdings",
+      "error": "yahoo: HTTP Error 404: "
+    },
+    {
+      "etf_id": "TW-0058",
+      "stage": "holdings",
+      "error": "yahoo: HTTP Error 404: "
+    },
+    {
+      "etf_id": "TW-0059",
+      "stage": "holdings",
+      "error": "yahoo: HTTP Error 404: "
+    },
+    {
+      "etf_id": "TW-0060",
+      "stage": "holdings",
+      "error": "yahoo: No Fund data found."
+    }
+  ]
+}
