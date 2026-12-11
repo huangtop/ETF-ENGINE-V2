@@ -693,25 +693,6 @@ def run(
         metrics,
         _load_metric_overrides(),
     )
-    from etf_engine.services.benchmark_policy import (
-        BENCHMARK_METRICS,
-        has_benchmark,
-    )
-
-    unavailable_benchmark_ids = {
-        entity.etf_id
-        for entity in all_entities
-        if not has_benchmark(entity.benchmark_symbol)
-    }
-
-    metrics = [
-        row for row in metrics
-        if not (
-            row.get("etf_id") in unavailable_benchmark_ids
-            and row.get("metric_code") in BENCHMARK_METRICS
-        )
-    ]
-
     _write_json(metrics_path, metrics)
 
     cached_after = {

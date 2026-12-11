@@ -471,15 +471,6 @@ def _render_public(
             ),
         }
 
-        from etf_engine.services.benchmark_policy import (
-            strip_unavailable_benchmark_metrics,
-        )
-
-        item["metrics"] = strip_unavailable_benchmark_metrics(
-            item["metrics"],
-            entity.get("benchmark_symbol"),
-        )
-
         payload.append(item)
         write_json(target_dir / "etf" / f"{etf_id}.json", item)
 

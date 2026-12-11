@@ -236,13 +236,6 @@ def validate_candidate(
     approved_research_removals: set[str] | None = None,
     expected_research_ids: set[str] | None = None,
 ) -> ReleaseValidation:
-    from etf_engine.services.benchmark_policy import (
-        approved_benchmark_metric_removal,
-        load_benchmark_corrections,
-    )
-
-    benchmark_corrections = load_benchmark_corrections()
-
     baseline = _items_by_id(baseline_dir)
     candidate = _items_by_id(candidate_dir)
     candidate_counts = _counts(candidate)
@@ -306,20 +299,10 @@ def validate_candidate(
                 metric_code == "total_return_since_inception"
                 and _is_full_year_replacement(current)
             )
-            invalid_benchmark_correction = (
-                approved_benchmark_metric_removal(
-                    etf_id,
-                    metric_code,
-                    previous,
-                    current,
-                    benchmark_corrections,
-                )
-            )
             if (
                 not _has_metric(current, metric_code)
                 and not short_history_replacement
                 and not full_year_replacement
-                and not invalid_benchmark_correction
             ):
                 errors.append(f"{etf_id}: lost metric {metric_code}")
 
