@@ -28,7 +28,34 @@ jobs:
         with:
           python-version: "3.12"
           cache: pip
-      - run: pip install -e .
+      - run: pip install -e ".[dev]"
+      - name: Run tests before live downloads
+        run: pytest -q
+      - name: Resolve saved cache identity
+        id: saved_identity
+        run: |
+          python - <<'PYCODE'
+          import json
+          import os
+          import hashlib
+          from pathlib import Path
+
+          path = Path("data/state/last_run.json")
+          raw = path.read_bytes() if path.exists() else b""
+          state = json.loads(raw) if raw else {}
+          run_id = state.get("run_id")
+
+          identity = (
+              "run-" + run_id
+              if run_id
+              else hashlib.sha256(raw).hexdigest()
+              if raw
+              else "missing"
+          )
+
+          with open(os.environ["GITHUB_OUTPUT"], "a") as handle:
+              handle.write(f"identity={identity}\n")
+          PYCODE
       - name: Restore normalized ETF cache
         id: normalized_cache
         uses: actions/cache/restore@v4
@@ -36,9 +63,9 @@ jobs:
           path: |
             data/normalized/prices
             data/normalized/holdings
-          key: etf-normalized-${{ runner.os }}-${{ hashFiles('data/state/last_run.json') }}
-          restore-keys: ${{ !inputs.publish_only && format('etf-normalized-{0}-', runner.os) || '' }}
-          fail-on-cache-miss: ${{ inputs.publish_only == true }}
+          key: etf-normalized-${{ runner.os }}-${{ steps.saved_identity.outputs.identity }}
+          restore-keys: ${{ !inputs.publish_only && !startsWith(steps.saved_identity.outputs.identity, 'run-') && format('etf-normalized-{0}-', runner.os) || '' }}
+          fail-on-cache-miss: ${{ inputs.publish_only == true || startsWith(steps.saved_identity.outputs.identity, 'run-') }}
       - name: Synchronize TW and US ETF listings
         if: ${{ !inputs.publish_only }}
         run: |
@@ -47,6 +74,8 @@ jobs:
           python -c "from etf_engine.services.universe_manager import UniverseManager; from etf_engine.settings import settings; UniverseManager.enroll_new(settings.seed_dir)"
           python -m etf_engine.cli build-classifications
       - run: python -m etf_engine.cli validate
+      - name: Recover interrupted local transactions
+        run: python -m etf_engine.cli recover-local
       - name: Prune old holdings history
         if: ${{ !inputs.publish_only }}
         run: python -m etf_engine.services.history_retention --days 90 --apply
@@ -56,6 +85,44 @@ jobs:
           ETF_BOOTSTRAP_LIMIT: "${{ inputs.full_refresh && '0' || '30' }}"
           ETF_HOLDINGS_ROTATION_LIMIT: "${{ inputs.full_refresh && '0' || '40' }}"
         run: python -u -m etf_engine.cli run --market all --no-publish
+      - name: Preserve interrupted transaction diagnostics
+        if: ${{ failure() && !inputs.publish_only }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: etf-interrupted-${{ github.run_id }}-${{ github.run_attempt }}
+          retention-days: 7
+          if-no-files-found: ignore
+          include-hidden-files: true
+          path: |
+            data/state/.active_run.json
+            data/state/.pending_run_checkpoint.json
+            data/history/holdings/.pending_transaction.json
+            data/normalized/holdings/.*.pending_update.json
+      - name: Verify completed update transaction
+        if: ${{ success() && !inputs.publish_only }}
+        run: |
+          python -c "from etf_engine.settings import settings; from etf_engine.services.run_integrity import assert_publication_ready; assert_publication_ready(settings)"
+      - name: Resolve completed cache identity
+        if: ${{ success() && !inputs.publish_only }}
+        id: completed_identity
+        run: |
+          python - <<'PYCODE'
+          import json
+          import os
+          from pathlib import Path
+
+          state = json.loads(
+              Path("data/state/last_run.json").read_text()
+          )
+
+          run_id = state["run_id"]
+
+          if not isinstance(run_id, str) or not run_id:
+              raise RuntimeError("INVALID_COMPLETED_RUN_ID")
+
+          with open(os.environ["GITHUB_OUTPUT"], "a") as handle:
+              handle.write(f"identity=run-{run_id}\n")
+          PYCODE
       - name: Save normalized ETF cache
         if: ${{ success() && !inputs.publish_only }}
         uses: actions/cache/save@v4
@@ -63,7 +130,7 @@ jobs:
           path: |
             data/normalized/prices
             data/normalized/holdings
-          key: etf-normalized-${{ runner.os }}-${{ hashFiles('data/state/last_run.json') }}
+          key: etf-normalized-${{ runner.os }}-${{ steps.completed_identity.outputs.identity }}
       - name: Commit update checkpoint
         if: ${{ !inputs.publish_only }}
         run: |

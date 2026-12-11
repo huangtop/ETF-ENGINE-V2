@@ -326,6 +326,15 @@ def _render_public(
         )
 
         frame = pd.DataFrame() if preserve_existing_prices else price_repo.load(etf_id)
+
+        from etf_engine.services.public_quality import (
+            filter_public_prices,
+        )
+
+        frame = filter_public_prices(
+            frame,
+            last_run.get("price_end_by_id", {}).get(etf_id),
+        )
         latest_price = None
         trend = []
         price_history = existing.get("price_history")
@@ -499,6 +508,17 @@ def _render_public(
     ]
     public_metrics.sort(key=lambda row: (row["etf_id"], row["metric_code"]))
 
+    from etf_engine.services.public_quality import (
+        build_quality,
+    )
+
+    quality = build_quality(payload, last_run)
+
+    write_json(
+        target_dir / "data_quality.json",
+        quality,
+    )
+
     write_json(target_dir / "etfs.json", payload)
     write_json(target_dir / "classifications.json", classifications)
     write_json(target_dir / "latest_metrics.json", public_metrics)
@@ -533,6 +553,13 @@ def _render_public(
             "holding_symbols": len(reverse_holdings),
             "overlap_pairs": 0,
             "bootstrap": bootstrap_counts,
+            "data_quality": {
+                "schema_version": "1.0",
+                "path": "data_quality.json",
+                "run_id": quality["run_id"],
+                "run_date": quality["run_date"],
+                "counts": quality["counts"],
+            },
             "translations": {
                 "locale": "zh-TW",
                 "etf_count": len(translations),
@@ -563,6 +590,11 @@ def build_public(
     preserve_existing_prices: bool = False,
 ):
     """Render, validate, and atomically publish a complete public dataset."""
+    from etf_engine.services.run_integrity import (
+        assert_publication_ready,
+    )
+
+    assert_publication_ready(settings)
     public_dir = settings.public_dir
     public_dir.parent.mkdir(parents=True, exist_ok=True)
     candidate_dir = public_dir.with_name(f".{public_dir.name}-candidate-{uuid4().hex}")
@@ -619,6 +651,12 @@ def build_public(
         )
         if not validation.passed:
             raise ReleaseRejectedError(validation)
+        from etf_engine.services.public_quality import (
+            validate_public_quality,
+        )
+
+        validate_public_quality(candidate_dir)
+
         promote_candidate(public_dir, candidate_dir)
         return validation
     finally:

@@ -431,7 +431,7 @@ def test_benchmark_failure_keeps_price_metrics_and_holdings_independent(
 
     class Prices:
         def sync(self, target, _start, _end):
-            if target.etf_id == "TW-BENCH":
+            if target.etf_id == pipeline.benchmark_cache_id("0050.TW"):
                 raise RuntimeError("benchmark unavailable")
             return prices
 
@@ -639,7 +639,7 @@ def test_holdings_rate_limit_does_not_erase_successful_price_metrics(
         publish=False,
     )
 
-    assert [etf_id for etf_id in price_attempted if etf_id != "US-BENCH"] == [
+    assert [etf_id for etf_id in price_attempted if etf_id != pipeline.benchmark_cache_id("SPY")] == [
         "US-A",
         "US-B",
         "US-C",
@@ -718,6 +718,60 @@ def test_public_builder_exposes_ready_pending_and_failed(tmp_path, monkeypatch):
         "US-FAILED": "failed",
     }
     assert manifest["bootstrap"] == {"ready": 1, "pending": 1, "failed": 1}
+
+
+    quality_path = fake_settings.public_dir / "data_quality.json"
+    quality = json.loads(quality_path.read_text())
+
+    assert quality["entities"]["US-READY"]["price_as_of"] == "2026-07-29"
+    assert quality["entities"]["US-FAILED"]["status"] == "failed"
+    assert quality["entities"]["US-PENDING"]["status"] == "unknown"
+    assert sum(quality["counts"].values()) == 3
+    assert manifest["data_quality"]["counts"] == quality["counts"]
+
+    from etf_engine.services.public_quality import (
+        validate_public_quality,
+    )
+
+    validate_public_quality(fake_settings.public_dir)
+
+    before = {
+        file.relative_to(fake_settings.public_dir): file.read_bytes()
+        for file in fake_settings.public_dir.rglob("*")
+        if file.is_file()
+    }
+
+    original_render = public_builder._render_public
+
+    def corrupt_candidate(target_dir, *args, **kwargs):
+        original_render(target_dir, *args, **kwargs)
+
+        candidate_quality = target_dir / "data_quality.json"
+        document = json.loads(candidate_quality.read_text())
+        document["counts"]["failed"] += 1
+        candidate_quality.write_text(json.dumps(document))
+
+    monkeypatch.setattr(
+        public_builder,
+        "_render_public",
+        corrupt_candidate,
+    )
+
+    import pytest
+
+    with pytest.raises(
+        ValueError,
+        match="PUBLIC_QUALITY_MISMATCH",
+    ):
+        public_builder.build_public()
+
+    after = {
+        file.relative_to(fake_settings.public_dir): file.read_bytes()
+        for file in fake_settings.public_dir.rglob("*")
+        if file.is_file()
+    }
+
+    assert before == after
 
 
 def test_public_builder_preserves_last_known_good_when_cache_is_missing(

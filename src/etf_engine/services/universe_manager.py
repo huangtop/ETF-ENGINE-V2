@@ -51,11 +51,17 @@ class UniverseManager:
             path.read_text(encoding="utf-8")
         ))
         retired_path = path.parent / "retired_entities.json"
+        from etf_engine.services.lifecycle_registry import (
+            validate_retirements,
+        )
+
         if retired_path.exists():
             manager.retired_ids = {
                 row["etf_id"]
-                for row in json.loads(
-                    retired_path.read_text(encoding="utf-8")
+                for row in validate_retirements(
+                    json.loads(
+                        retired_path.read_text(encoding="utf-8")
+                    )
                 )
                 if row.get("reason") == "delisted"
             }

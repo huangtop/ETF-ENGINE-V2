@@ -4,9 +4,9 @@ from pathlib import Path
 from etf_engine.settings import settings
 
 import pandas as pd
+import numpy as np
 
 from etf_engine.models import ETFEntity
-from etf_engine.providers.twse import TWSEPriceProvider
 from etf_engine.providers.yahoo import YahooPriceProvider
 from etf_engine.repository import PriceRepository
 
@@ -16,18 +16,104 @@ class PriceService:
 
     def __init__(self, repo=None, providers=None):
         self.repo = repo or PriceRepository()
-        self.providers = providers or [TWSEPriceProvider(), YahooPriceProvider()]
+        self.providers = providers or [YahooPriceProvider()]
         self.last_fetch_errors: list[str] = []
         self.used_cached_fallback = False
+        self.circuit = None
+
+    def _trusted_cache(self, frame):
+        if frame.empty:
+            return False
+
+        try:
+            self._validate_combined(
+                pd.DataFrame(), frame
+            )
+            self._validate_adjusted_history(frame)
+        except (ValueError, TypeError):
+            return False
+
+        return True
+
+    def fetch_start_for(self, entity, start):
+        existing = self.repo.load(entity.etf_id)
+
+        if existing.empty:
+            return start
+
+        if not self._trusted_cache(existing):
+            if isinstance(existing.index, pd.DatetimeIndex):
+                first = existing.index.min()
+
+                if pd.notna(first):
+                    return min(start, first.date())
+
+            return start
+
+        last = pd.Timestamp(existing.index.max()).date()
+
+        return max(
+            start,
+            last - timedelta(days=self.repair_lookback_days),
+        )
+
+    def _fetch(self, provider, entity, start, end):
+        if (
+            provider.name == "yahoo"
+            and self.circuit is not None
+            and self.circuit.halted
+        ):
+            prepared = getattr(
+                provider, "has_prepared", None
+            )
+
+            if not (
+                callable(prepared)
+                and prepared(
+                    entity.quote_symbol, start, end
+                )
+            ):
+                raise RuntimeError(
+                    "provider_rate_limit_circuit_open"
+                )
+
+        if start > end:
+            raise ValueError("INVALID_PRICE_DATE_RANGE")
+
+        frame = provider.fetch(entity, start, end)
+
+        if frame.empty:
+            return frame
+
+        if not isinstance(frame.index, pd.DatetimeIndex):
+            raise ValueError("INVALID_PROVIDER_DATE_INDEX")
+
+        if frame.index.hasnans:
+            raise ValueError("INVALID_PROVIDER_DATE")
+
+        mask = (
+            (frame.index.date >= start)
+            & (frame.index.date <= end)
+        )
+
+        return frame.loc[mask].copy()
 
     def sync(self, entity: ETFEntity, start: date, end: date) -> pd.DataFrame:
         self.last_fetch_errors = []
         self.used_cached_fallback = False
         existing = self.repo.load(entity.etf_id)
-        fetch_start = start
-        if not existing.empty:
-            last = pd.Timestamp(existing.index.max()).date()
-            fetch_start = max(start, last - timedelta(days=self.repair_lookback_days))
+        untrusted_existing = (
+            not existing.empty
+            and not self._trusted_cache(existing)
+        )
+
+        if start > end:
+            raise ValueError("INVALID_PRICE_DATE_RANGE")
+
+        fetch_start = min(
+            self.fetch_start_for(entity, start),
+            end,
+        )
 
         errors = []
         fresh = pd.DataFrame()
@@ -44,23 +130,61 @@ class PriceService:
                 continue
 
             try:
-                fresh = provider.fetch(entity, fetch_start, end)
+                fresh = self._fetch(
+                    provider, entity, fetch_start, end
+                )
                 if not fresh.empty:
+                    adjusted = (
+                        pd.to_numeric(fresh["adj_close"], errors="coerce")
+                        if "adj_close" in fresh
+                        else pd.Series(dtype=float)
+                    )
+                    if (
+                        adjusted.empty
+                        or adjusted.isna().any()
+                        or not np.isfinite(adjusted).all()
+                        or (adjusted <= 0).any()
+                        or provider.name == "twse"
+                        or (
+                            "source" in fresh
+                            and fresh["source"].astype(str).str.lower().eq("twse").any()
+                        )
+                    ):
+                        errors.append(
+                            f"{provider.name}: ADJUSTED_PRICE_UNAVAILABLE"
+                        )
+                        fresh = pd.DataFrame()
+                        continue
                     break
             except Exception as exc:
+                fresh = pd.DataFrame()
                 errors.append(f"{provider.name}: {exc}")
 
         self.last_fetch_errors = errors
 
         if fresh.empty:
+            if untrusted_existing:
+                raise RuntimeError(
+                    "UNTRUSTED_TWSE_CACHE: adjusted history must be rebuilt "
+                    "before financial metrics can be refreshed"
+                )
             if existing.empty:
                 raise RuntimeError("; ".join(errors) or "no provider data")
+            if not self._trusted_cache(existing):
+                raise ValueError("UNTRUSTED_PRICE_CACHE")
+
             self.used_cached_fallback = True
             return existing.loc[str(start) : str(end)]
 
-        combined = pd.concat(
-            [existing, fresh]
-        ).sort_index() if not existing.empty else fresh
+        if untrusted_existing:
+            # Never merge Yahoo adjusted history with old TWSE raw prices.
+            combined = fresh.sort_index()
+        else:
+            combined = (
+                pd.concat([existing, fresh]).sort_index()
+                if not existing.empty
+                else fresh
+            )
 
         combined = combined[
             ~combined.index.duplicated(keep="last")
@@ -68,7 +192,7 @@ class PriceService:
 
         repair_required = False
 
-        if not existing.empty:
+        if not existing.empty and not untrusted_existing:
             if "stock_splits" in fresh:
                 splits = fresh["stock_splits"].fillna(0)
 
@@ -99,6 +223,52 @@ class PriceService:
                 )
 
                 if len(overlap):
+                    # Compare adjustment factors rather than adjusted
+                    # prices alone. Ordinary close-price corrections
+                    # must not trigger a full historical rebuild.
+                    if (
+                        "close" in existing
+                        and "close" in fresh
+                    ):
+                        old_close = pd.to_numeric(
+                            existing.loc[overlap, "close"],
+                            errors="coerce",
+                        )
+                        new_close = pd.to_numeric(
+                            fresh.loc[overlap, "close"],
+                            errors="coerce",
+                        )
+                        old_adj = pd.to_numeric(
+                            existing.loc[overlap, "adj_close"],
+                            errors="coerce",
+                        )
+                        new_adj = pd.to_numeric(
+                            fresh.loc[overlap, "adj_close"],
+                            errors="coerce",
+                        )
+
+                        valid = (
+                            old_close.gt(0)
+                            & new_close.gt(0)
+                            & old_adj.gt(0)
+                            & new_adj.gt(0)
+                        )
+
+                        old_factor = old_adj[valid] / old_close[valid]
+                        new_factor = new_adj[valid] / new_close[valid]
+
+                        factor_ratio = (
+                            new_factor / old_factor
+                        ).dropna()
+
+                        if (
+                            (factor_ratio < 0.9999)
+                            | (factor_ratio > 1.0001)
+                        ).any():
+                            repair_required = True
+
+                    # Retain the original large-change protection,
+                    # including caches without raw close prices.
                     old = existing.loc[overlap, "adj_close"]
                     new = fresh.loc[overlap, "adj_close"]
                     ratio = (new / old).dropna()
@@ -110,13 +280,27 @@ class PriceService:
 
         try:
             self._validate_price_discontinuity(
-                existing, combined
+                pd.DataFrame() if untrusted_existing else existing,
+                combined,
             )
         except ValueError:
             repair_required = True
 
         if repair_required:
             try:
+                if (
+                    not existing.empty
+                    and isinstance(
+                        existing.index, pd.DatetimeIndex
+                    )
+                    and (
+                        existing.index.date > end
+                    ).any()
+                ):
+                    raise ValueError(
+                        "REPAIR_DEFERRED_FUTURE_CACHE"
+                    )
+
                 yahoo = next(
                     provider for provider in self.providers
                     if provider.name == "yahoo"
@@ -132,8 +316,8 @@ class PriceService:
                         ).date()
                     )
 
-                repaired = yahoo.fetch(
-                    entity, repair_start, end
+                repaired = self._fetch(
+                    yahoo, entity, repair_start, end
                 ).sort_index()
 
                 if (
@@ -154,6 +338,7 @@ class PriceService:
                         "Incomplete adjusted price refresh"
                     )
 
+                self._validate_adjusted_history(repaired)
                 self._validate_price_discontinuity(
                     pd.DataFrame(), repaired
                 )
@@ -165,22 +350,30 @@ class PriceService:
                     f"CORPORATE_ACTION_REPAIR: {exc}"
                 )
 
-                if existing.empty:
+                if existing.empty or untrusted_existing:
                     raise
+
+                if not self._trusted_cache(existing):
+                    raise ValueError("UNTRUSTED_PRICE_CACHE")
 
                 self.used_cached_fallback = True
                 return existing.loc[str(start):str(end)]
 
         combined = combined[~combined.index.duplicated(keep="last")]
-        self._validate_combined(existing, combined)
         try:
+            self._validate_combined(existing, combined)
+            self._validate_adjusted_history(combined)
             self._validate_price_discontinuity(
-                existing, combined
+                pd.DataFrame() if untrusted_existing else existing,
+                combined,
             )
         except ValueError as exc:
             self.last_fetch_errors.append(str(exc))
-            if existing.empty:
+            if existing.empty or untrusted_existing:
                 raise
+            if not self._trusted_cache(existing):
+                raise ValueError("UNTRUSTED_PRICE_CACHE")
+
             self.used_cached_fallback = True
             return existing.loc[str(start):str(end)]
 
@@ -188,11 +381,36 @@ class PriceService:
         return combined.loc[str(start) : str(end)]
 
     @staticmethod
+    def _validate_adjusted_history(frame: pd.DataFrame) -> None:
+        if frame.empty or "adj_close" not in frame:
+            raise ValueError("ADJUSTED_HISTORY_UNAVAILABLE")
+
+        adjusted = pd.to_numeric(
+            frame["adj_close"], errors="coerce"
+        )
+
+        if (
+            adjusted.isna().any()
+            or not np.isfinite(adjusted).all()
+            or adjusted.le(0).any()
+        ):
+            raise ValueError("INVALID_ADJUSTED_HISTORY")
+
+        if (
+            "source" in frame
+            and frame["source"].astype(str).str.lower().eq("twse").any()
+        ):
+            raise ValueError("UNTRUSTED_TWSE_CACHE")
+
+    @staticmethod
     def _validate_combined(existing: pd.DataFrame, combined: pd.DataFrame) -> None:
         if combined.empty:
             raise ValueError("refusing to replace price cache with empty data")
         if not isinstance(combined.index, pd.DatetimeIndex):
             raise ValueError("price cache index must be a DatetimeIndex")
+        if combined.index.hasnans:
+            raise ValueError("INVALID_PRICE_CACHE_DATE")
+
         if combined.index.has_duplicates or not combined.index.is_monotonic_increasing:
             raise ValueError("price cache dates must be unique and sorted")
         if "close" not in combined and "adj_close" not in combined:

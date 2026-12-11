@@ -1,8 +1,9 @@
 from __future__ import annotations
 
+import hashlib
 import json
 import os
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 from uuid import uuid4
@@ -13,8 +14,22 @@ from etf_engine.repository import SeedRepository
 from etf_engine.services.holding_service import HoldingService
 from etf_engine.services.metric_service import calculate_metrics
 from etf_engine.services.price_service import PriceService
+from etf_engine.services.price_cooldown import PriceCooldown
+from etf_engine.services.calendar_registry import CalendarRegistry
+from etf_engine.services.price_batch import (
+    PriceBatch,
+    observe_price_errors,
+)
 from etf_engine.services.provider_health import ProviderCircuitBreaker
 from etf_engine.services.public_builder import build_public
+from etf_engine.services.run_integrity import (
+    atomic_json,
+    begin_run,
+    commit_checkpoint,
+    recover_before_run,
+    recover_holdings,
+    assert_publication_ready,
+)
 from etf_engine.settings import settings
 from etf_engine.services.research_policy import (
     validate_policy,
@@ -28,6 +43,14 @@ CORE_DAILY_HOLDINGS_IDS = {
     "US-QQQ",
     "US-LYTE",
 }
+
+
+def benchmark_cache_id(symbol: str) -> str:
+    """Stable, isolated cache identity for a non-entity benchmark."""
+    symbol = symbol.strip().upper()
+    market = "TW" if symbol.endswith((".TW", ".TWO")) else "US"
+    digest = hashlib.sha256(symbol.encode("utf-8")).hexdigest()[:24]
+    return f"{market}-BENCH-{digest}"
 
 
 def is_priority_etf(entity: ETFEntity) -> bool:
@@ -150,16 +173,7 @@ def _read_json(path: Path, default: Any) -> Any:
 
 
 def _write_json(path: Path, value: Any) -> None:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    temporary = path.with_name(f".{path.name}.{uuid4().hex}.tmp")
-    try:
-        temporary.write_text(
-            json.dumps(value, ensure_ascii=False, indent=2, allow_nan=False) + "\n",
-            encoding="utf-8",
-        )
-        os.replace(temporary, path)
-    finally:
-        temporary.unlink(missing_ok=True)
+    atomic_json(path, value)
 
 
 def _configured_bootstrap_limit(explicit: int | None) -> int:
@@ -257,6 +271,12 @@ def run(
     publish: bool = True,
 ) -> dict[str, Any]:
     settings.ensure_dirs()
+    recovery = recover_before_run(settings)
+    run_id = begin_run(
+        settings,
+        market,
+        bootstrap_only=bootstrap_only,
+    )
     seed = SeedRepository()
     all_entities = seed.entities()
     universe = UniverseManager.load(
@@ -276,6 +296,9 @@ def run(
     holdings_limit = _configured_holdings_rotation_limit(holdings_rotation_limit)
     bootstrap_path = settings.state_dir / "bootstrap.json"
     bootstrap_state = _read_json(bootstrap_path, {})
+    price_cooldown = PriceCooldown(
+        bootstrap_state.get("price_cooldown", {})
+    )
     holdings_cooldown = dict(
         bootstrap_state.get("holdings_cooldown", {})
     )
@@ -571,14 +594,70 @@ def run(
     holding_service = HoldingService()
     end = date.today()
     start = end - timedelta(days=365 * 3 + 15)
+
+    calendar_now = datetime.now(timezone.utc)
+
+    calendar_registry = CalendarRegistry(
+        getattr(
+            settings,
+            "seed_dir",
+            settings.state_dir.parent / "seed",
+        ) / "trading_calendars"
+    )
+
+    price_end_by_id = {}
+
+    def price_end_for(entity):
+        if entity.etf_id not in price_end_by_id:
+            price_end_by_id[entity.etf_id] = (
+                calendar_registry.end_for(
+                    entity, end, calendar_now
+                )
+            )
+
+        return price_end_by_id[entity.etf_id]
     current_metrics: list[dict[str, Any]] = []
     metrics_refreshed: set[str] = set()
+    metrics_degraded: dict[str, str] = {}
+    benchmark_degraded: dict[str, str] = {}
     errors: list[dict[str, str]] = []
     holdings_synced = 0
+    prices_succeeded = 0
+    prices_failed = 0
+    prices_cached_fallback = 0
     holdings_no_data = []
     holdings_updated: list[str] = []
     benchmark_cache: dict[str, Any] = {}
+    price_cache_by_symbol: dict[str, Any] = {}
+    benchmark_status: dict[str, tuple] = {}
     price_breaker = ProviderCircuitBreaker()
+    service.circuit = price_breaker
+
+    prices_skipped_cooldown = [
+        entity.etf_id
+        for entity in scheduled
+        if price_cooldown.active(entity.etf_id, end)
+    ]
+
+    cooldown_ids = set(prices_skipped_cooldown)
+
+    price_batch = PriceBatch(
+        service,
+        [
+            entity for entity in scheduled
+            if entity.etf_id not in cooldown_ids
+        ],
+        start,
+        end,
+        price_breaker,
+        batch_size=int(
+            os.getenv("ETF_YAHOO_BATCH_SIZE", "10")
+        ),
+        end_for=price_end_for,
+    )
+
+    benchmark_failures = {}
+    holding_service.yahoo_circuit = price_breaker
     holdings_breaker = ProviderCircuitBreaker()
     prices_skipped_after_halt: list[str] = []
     holdings_skipped_after_halt: list[str] = []
@@ -586,26 +665,80 @@ def run(
     def get_benchmark(symbol: str):
         if not symbol or not symbol.strip():
             return None
+
+        if (
+            symbol in benchmark_failures
+            or symbol in benchmark_degraded
+        ):
+            return None
+
         if symbol in benchmark_cache:
+            return benchmark_cache[symbol]
+        if symbol in price_cache_by_symbol:
+            benchmark_cache[symbol] = price_cache_by_symbol[symbol]
             return benchmark_cache[symbol]
         target = next(
             (entity for entity in all_entities if entity.quote_symbol == symbol),
             None,
         )
         if target is None:
-            market_prefix = "TW" if ".TW" in symbol else "US"
+            market_prefix = (
+                "TW" if symbol.upper().endswith((".TW", ".TWO"))
+                else "US"
+            )
             target = ETFEntity(
-                etf_id=f"{market_prefix}-BENCH",
+                etf_id=benchmark_cache_id(symbol),
                 ticker=symbol.split(".")[0],
                 quote_symbol=symbol,
                 name=symbol,
                 listing_market=market_prefix,
-                listing_exchange="TWSE" if market_prefix == "TW" else "US",
+                listing_exchange=(
+                    "TPEX" if symbol.upper().endswith(".TWO")
+                    else "TWSE" if market_prefix == "TW"
+                    else "US"
+                ),
                 currency="TWD" if market_prefix == "TW" else "USD",
                 benchmark_symbol=symbol,
             )
-        benchmark_cache[symbol] = service.sync(target, start, end)
-        return benchmark_cache[symbol]
+        if (
+            price_breaker.halted
+            and not price_batch.has_prepared_success(target)
+        ):
+            raise RuntimeError("provider_rate_limit_circuit_open")
+
+        try:
+            price_batch.prepare_for(target)
+            frame = service.sync(
+                target, start, price_end_for(target)
+            )
+        except Exception as exc:
+            benchmark_failures[symbol] = str(exc)
+            raise
+
+        fetch_errors = list(
+            getattr(service, "last_fetch_errors", [])
+        )
+        fallback = bool(
+            getattr(service, "used_cached_fallback", False)
+        )
+
+        observe_price_errors(price_breaker, fetch_errors)
+
+        benchmark_status[symbol] = (
+            target.etf_id,
+            fetch_errors,
+            fallback,
+        )
+
+        benchmark_cache[symbol] = frame
+
+        if fallback:
+            benchmark_degraded[symbol] = (
+                "cached_fallback"
+            )
+            return None
+
+        return frame
 
     from time import monotonic
 
@@ -618,22 +751,99 @@ def run(
     )
 
     for i, entity in enumerate(scheduled, 1):
+        if entity.etf_id in cooldown_ids:
+            continue
+
         print(
             f"[PRICE {i}/{len(scheduled)}] "
             f"{entity.etf_id} | "
             f"Elapsed: {(monotonic() - progress_started)/60:.1f}m",
             flush=True,
         )
-        if price_breaker.halted:
+        if (
+            price_breaker.halted
+            and not price_batch.has_prepared_success(entity)
+            and not (
+                entity.quote_symbol in benchmark_cache
+                and benchmark_status.get(
+                    entity.quote_symbol, (None,)
+                )[0] == entity.etf_id
+            )
+        ):
             prices_skipped_after_halt.append(entity.etf_id)
             continue
         try:
-            prices = service.sync(entity, start, end)
+            cached_status = benchmark_status.get(
+                entity.quote_symbol
+            )
+
+            if (
+                entity.quote_symbol in benchmark_cache
+                and cached_status is not None
+                and cached_status[0] == entity.etf_id
+            ):
+                prices = benchmark_cache[entity.quote_symbol]
+                service.last_fetch_errors = list(cached_status[1])
+                service.used_cached_fallback = cached_status[2]
+                reused_benchmark = True
+            else:
+                price_batch.prepare_for(entity)
+                prices = service.sync(
+                    entity, start, price_end_for(entity)
+                )
+                reused_benchmark = False
         except Exception as exc:
-            price_breaker.observe([str(exc)])
+            prices_failed += 1
+
+            price_cooldown.observe(
+                entity.etf_id,
+                end,
+                [str(exc)],
+            )
+
+            observe_price_errors(price_breaker, [str(exc)])
             errors.append({"etf_id": entity.etf_id, "stage": "prices", "error": str(exc)})
         else:
+            if (
+                prices.empty
+                or "adj_close" not in prices
+                or (
+                    "source" in prices
+                    and prices["source"].astype(str).str.lower().eq("twse").any()
+                )
+            ):
+                prices_failed += 1
+                errors.append({
+                    "etf_id": entity.etf_id,
+                    "stage": "prices",
+                    "error": "UNTRUSTED_ADJUSTED_PRICE",
+                })
+                continue
+            if getattr(service, "used_cached_fallback", False):
+                benchmark_degraded[
+                    entity.quote_symbol
+                ] = "cached_fallback"
+            else:
+                price_cache_by_symbol[
+                    entity.quote_symbol
+                ] = prices
+                benchmark_degraded.pop(
+                    entity.quote_symbol, None
+                )
+
+            if getattr(service, "used_cached_fallback", False):
+                prices_cached_fallback += 1
+            else:
+                prices_succeeded += 1
             fetch_errors = getattr(service, "last_fetch_errors", [])
+
+            if getattr(service, "used_cached_fallback", False):
+                price_cooldown.observe(
+                    entity.etf_id, end, fetch_errors
+                )
+            else:
+                price_cooldown.clear(entity.etf_id)
+
             if getattr(service, "used_cached_fallback", False) and fetch_errors:
                 errors.append(
                     {
@@ -642,20 +852,38 @@ def run(
                         "error": "; ".join(fetch_errors),
                     }
                 )
-            price_breaker.observe(fetch_errors)
+            if not reused_benchmark:
+                observe_price_errors(price_breaker, fetch_errors)
+
+            if getattr(service, "used_cached_fallback", False):
+                metrics_degraded[
+                    entity.etf_id
+                ] = "price_cached_fallback"
+                continue
+
             try:
                 benchmark = get_benchmark(entity.benchmark_symbol)
             except Exception as exc:
-                price_breaker.observe([str(exc)])
+                observe_price_errors(price_breaker, [str(exc)])
                 errors.append(
                     {"etf_id": entity.etf_id, "stage": "benchmark", "error": str(exc)}
                 )
                 benchmark = None
+            if (
+                entity.benchmark_symbol
+                and benchmark is None
+            ):
+                metrics_degraded[
+                    entity.etf_id
+                ] = "benchmark_unavailable"
+
             try:
-                current_metrics.extend(
-                    calculate_metrics(entity.etf_id, prices, benchmark)
+                new_metrics = calculate_metrics(
+                    entity.etf_id, prices, benchmark
                 )
-                metrics_refreshed.add(entity.etf_id)
+                if new_metrics:
+                    current_metrics.extend(new_metrics)
+                    metrics_refreshed.add(entity.etf_id)
             except Exception as exc:
                 errors.append(
                     {"etf_id": entity.etf_id, "stage": "metrics", "error": str(exc)}
@@ -683,7 +911,10 @@ def run(
                     mark_holdings_unavailable(
                         entity.etf_id
                     )
-                holdings_breaker.observe(list(holding_result.errors))
+                holdings_breaker.observe([
+                    error for error in holding_result.errors
+                    if not error.startswith("yahoo:")
+                ])
                 errors.append(
                     {
                         "etf_id": entity.etf_id,
@@ -716,7 +947,6 @@ def run(
         metrics,
         _load_metric_overrides(),
     )
-    _write_json(metrics_path, metrics)
 
     cached_after = {
         entity.etf_id
@@ -726,6 +956,7 @@ def run(
     cursor_by_market.update(next_cursors)
     holdings_cursor_by_market.update(next_holdings_cursors)
     bootstrap_payload = {
+        "price_cooldown": price_cooldown.state,
         "holdings_cooldown": holdings_cooldown,
         "updated_at": end.isoformat(),
         "cursor_by_market": cursor_by_market,
@@ -744,13 +975,45 @@ def run(
         "ready_after": len(cached_after),
         "pending_after": len(entities) - len(cached_after),
     }
-    _write_json(bootstrap_path, bootstrap_payload)
 
     state = {
+        "run_id": run_id,
         "run_date": end.isoformat(),
         "market": market,
         "eligible": len(entities),
-        "processed": len(scheduled),
+        "processed": len(scheduled),  # backward-compatible scheduled count
+        "prices_succeeded": prices_succeeded,
+        "price_batch": price_batch.stats(),
+        "trading_calendar": calendar_registry.status(),
+        "price_end_by_id": {
+            etf_id: value.isoformat()
+            for etf_id, value in sorted(
+                price_end_by_id.items()
+            )
+        },
+        "benchmark_failures": benchmark_failures,
+        "prices_failed": prices_failed,
+        "prices_cached_fallback": prices_cached_fallback,
+        "prices_skipped": (
+            len(prices_skipped_after_halt)
+            + len(prices_skipped_cooldown)
+        ),
+        "prices_skipped_cooldown": prices_skipped_cooldown,
+        "price_cooldown_count": sum(
+            price_cooldown.active(etf_id, end)
+            for etf_id in price_cooldown.state
+        ),
+        "metrics_refreshed": len(metrics_refreshed),
+        "metrics_refreshed_ids": sorted(metrics_refreshed),
+        "metrics_degraded": dict(sorted(
+            metrics_degraded.items()
+        )),
+        "benchmark_degraded": dict(sorted(
+            benchmark_degraded.items()
+        )),
+        "holdings_failed": sum(
+            error["stage"] == "holdings" for error in errors
+        ),
         "bootstrap_limit": limit,
         "bootstrap_attempted": len(attempted_new),
         "bootstrap_ready": len(cached_after),
@@ -764,7 +1027,9 @@ def run(
         "holdings_rotating": [entity.etf_id for entity in holdings_rotating],
         "holdings_updated": holdings_updated,
         "bootstrap_only": bootstrap_only,
-        "published": publish,
+        "published": False,
+        "publication_stage": "update_complete",
+        "recovery": recovery,
         "provider_halted": price_breaker.halted or holdings_breaker.halted,
         "provider_halt_reason": price_breaker.halt_reason or holdings_breaker.halt_reason,
         "price_provider_halted": price_breaker.halted,
@@ -778,6 +1043,9 @@ def run(
         ),
         "errors": errors,
     }
+    recovered_at_end = recover_holdings(settings)
+    state["recovery"]["holdings_at_end"] = recovered_at_end
+
     coverage = {}
 
     for entity in entities:
@@ -838,19 +1106,29 @@ def run(
         2,
     )
 
-    _write_json(
-        settings.state_dir / "holdings_coverage.json",
-        coverage,
+    commit_checkpoint(
+        settings,
+        {
+            "metrics": metrics,
+            "bootstrap": bootstrap_payload,
+            "coverage": coverage,
+            "last_run": state,
+        },
     )
+
+    assert_publication_ready(settings)
 
     print("HOLDINGS COVERAGE:", json.dumps(coverage, ensure_ascii=False))
 
-    _write_json(settings.state_dir / "last_run.json", state)
     print(
         f"[UPDATE COMPLETE] "
         f"Elapsed: {(monotonic() - progress_started)/60:.1f}m",
         flush=True,
     )
     if publish:
+        assert_publication_ready(settings)
         build_public()
+        state["published"] = True
+        state["publication_stage"] = "validated_local"
+        _write_json(settings.state_dir / "last_run.json", state)
     return state
