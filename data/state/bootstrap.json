@@ -1,24 +1,85 @@
 {
+  "price_cooldown": {
+    "TW-0054": {
+      "count": 1,
+      "last_empty": "2026-12-11",
+      "until": null
+    },
+    "TW-0058": {
+      "count": 1,
+      "last_empty": "2026-12-11",
+      "until": null
+    },
+    "TW-00658L": {
+      "count": 1,
+      "last_empty": "2026-12-11",
+      "until": null
+    },
+    "TW-00677U": {
+      "count": 1,
+      "last_empty": "2026-12-11",
+      "until": null
+    },
+    "TW-00742": {
+      "count": 1,
+      "last_empty": "2026-12-11",
+      "until": null
+    },
+    "TW-00743": {
+      "count": 1,
+      "last_empty": "2026-12-11",
+      "until": null
+    },
+    "TW-00766L": {
+      "count": 1,
+      "last_empty": "2026-12-11",
+      "until": null
+    },
+    "TW-00767": {
+      "count": 1,
+      "last_empty": "2026-12-11",
+      "until": null
+    },
+    "TW-00774C": {
+      "count": 1,
+      "last_empty": "2026-12-11",
+      "until": null
+    },
+    "TW-00866": {
+      "count": 1,
+      "last_empty": "2026-12-11",
+      "until": null
+    }
+  },
   "holdings_cooldown": {},
   "updated_at": "2026-12-11",
   "cursor_by_market": {
     "all": "TW-00866",
-    "TW": "TW-0081",
+    "TW": "TW-00866",
     "US": "US-PRAM"
   },
   "holdings_cursor_by_market": {
     "US": "US-SCHX",
-    "TW": "TW-009832",
+    "TW": "TW-0057",
     "all": "TW-00992B"
   },
   "strict_price_cursor": {
     "all": null
   },
   "strict_holdings_cursor": {
-    "all": {}
+    "all": {
+      "missing": {
+        "priority": "TW-00984D",
+        "normal": "TW-00665L"
+      },
+      "populated": {
+        "priority": "TW-00406A",
+        "normal": "TW-0055"
+      }
+    }
   },
   "market": "all",
-  "limit": 0,
+  "limit": 30,
   "eligible": 1018,
   "cached_before": 1008,
   "attempted_new": [
