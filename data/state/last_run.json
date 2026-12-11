@@ -1,5 +1,5 @@
 {
-  "run_id": "8d03ebf8190141aeb807d54f7b065105",
+  "run_id": "378f653866cf499f9aad55271d4842a5",
   "run_date": "2026-12-11",
   "market": "all",
   "eligible": 1018,
@@ -9,8 +9,8 @@
     "enabled": true,
     "batch_size": 10,
     "prepared_requests": 1020,
-    "download_calls": 161,
-    "batch_download_calls": 111
+    "download_calls": 109,
+    "batch_download_calls": 107
   },
   "trading_calendar": {
     "loaded": [],
@@ -2015,53 +2015,53 @@
     "TW-00980D",
     "TW-00981D",
     "TW-00984D",
-    "TW-0058",
-    "TW-00632R",
-    "TW-00634R",
-    "TW-00635U",
-    "TW-00638R",
-    "TW-00641R",
-    "TW-00642U",
-    "TW-00647L",
-    "TW-00648R",
-    "TW-00650L",
-    "TW-00651R",
-    "TW-00653L",
-    "TW-00654R",
-    "TW-00656R",
-    "TW-00658L",
-    "TW-00663L",
-    "TW-00664R",
-    "TW-00665L",
-    "TW-00400A",
-    "TW-00401A",
-    "TW-00402A",
-    "TW-00403A",
-    "TW-00404A",
-    "TW-00405A",
-    "TW-00406A",
-    "TW-0051",
-    "TW-0052",
-    "TW-0053",
-    "TW-0054",
-    "TW-0055"
+    "TW-00666R",
+    "TW-00669R",
+    "TW-00670L",
+    "TW-00671R",
+    "TW-00673R",
+    "TW-00674R",
+    "TW-00675L",
+    "TW-00676R",
+    "TW-00677U",
+    "TW-00679B",
+    "TW-00680L",
+    "TW-00681R",
+    "TW-00682U",
+    "TW-00683L",
+    "TW-00684R",
+    "TW-00685L",
+    "TW-00686R",
+    "TW-00687B",
+    "TW-00407A",
+    "TW-00408A",
+    "TW-00409A",
+    "TW-00410A",
+    "TW-00418A",
+    "TW-0050",
+    "TW-006208",
+    "TW-0056",
+    "TW-0057",
+    "TW-0061",
+    "TW-006201",
+    "TW-006203"
   ],
   "holdings_updated": [
-    "TW-00400A",
-    "TW-00401A",
-    "TW-00402A",
-    "TW-00403A",
-    "TW-00404A",
-    "TW-00405A",
-    "TW-00406A",
-    "TW-0051",
-    "TW-0052",
-    "TW-0053",
-    "TW-0055"
+    "TW-00407A",
+    "TW-00408A",
+    "TW-00409A",
+    "TW-00410A",
+    "TW-0050",
+    "TW-006208",
+    "TW-0056",
+    "TW-0057",
+    "TW-0061",
+    "TW-006201",
+    "TW-006203"
   ],
   "bootstrap_only": false,
-  "published": true,
-  "publication_stage": "validated_local",
+  "published": false,
+  "publication_stage": "update_complete",
   "recovery": {
     "holdings": [],
     "checkpoint": false,
@@ -2086,7 +2086,7 @@
     {
       "etf_id": "TW-0052",
       "stage": "prices",
-      "error": "PRICE_DISCONTINUITY: 2025-11-17 00:00:00, ratio=0.143145; possible split or reverse split; cache not updated"
+      "error": "Incomplete adjusted price refresh"
     },
     {
       "etf_id": "TW-0053",
@@ -2469,99 +2469,99 @@
       "error": "ishares: 'TW-00984D'; vaneck: 'TW-00984D'"
     },
     {
-      "etf_id": "TW-0058",
+      "etf_id": "TW-00666R",
       "stage": "holdings",
-      "error": "ishares: 'TW-0058'; vaneck: 'TW-0058'; yahoo: HTTP Error 404: "
+      "error": "ishares: 'TW-00666R'; vaneck: 'TW-00666R'"
     },
     {
-      "etf_id": "TW-00632R",
+      "etf_id": "TW-00669R",
       "stage": "holdings",
-      "error": "ishares: 'TW-00632R'; vaneck: 'TW-00632R'"
+      "error": "ishares: 'TW-00669R'; vaneck: 'TW-00669R'"
     },
     {
-      "etf_id": "TW-00634R",
+      "etf_id": "TW-00670L",
       "stage": "holdings",
-      "error": "ishares: 'TW-00634R'; vaneck: 'TW-00634R'"
+      "error": "ishares: 'TW-00670L'; vaneck: 'TW-00670L'"
     },
     {
-      "etf_id": "TW-00635U",
+      "etf_id": "TW-00671R",
       "stage": "holdings",
-      "error": "ishares: 'TW-00635U'; vaneck: 'TW-00635U'"
+      "error": "ishares: 'TW-00671R'; vaneck: 'TW-00671R'"
     },
     {
-      "etf_id": "TW-00638R",
+      "etf_id": "TW-00673R",
       "stage": "holdings",
-      "error": "ishares: 'TW-00638R'; vaneck: 'TW-00638R'"
+      "error": "ishares: 'TW-00673R'; vaneck: 'TW-00673R'"
     },
     {
-      "etf_id": "TW-00641R",
+      "etf_id": "TW-00674R",
       "stage": "holdings",
-      "error": "ishares: 'TW-00641R'; vaneck: 'TW-00641R'"
+      "error": "ishares: 'TW-00674R'; vaneck: 'TW-00674R'"
     },
     {
-      "etf_id": "TW-00642U",
+      "etf_id": "TW-00675L",
       "stage": "holdings",
-      "error": "ishares: 'TW-00642U'; vaneck: 'TW-00642U'"
+      "error": "ishares: 'TW-00675L'; vaneck: 'TW-00675L'"
     },
     {
-      "etf_id": "TW-00647L",
+      "etf_id": "TW-00676R",
       "stage": "holdings",
-      "error": "ishares: 'TW-00647L'; vaneck: 'TW-00647L'"
+      "error": "ishares: 'TW-00676R'; vaneck: 'TW-00676R'"
     },
     {
-      "etf_id": "TW-00648R",
+      "etf_id": "TW-00677U",
       "stage": "holdings",
-      "error": "ishares: 'TW-00648R'; vaneck: 'TW-00648R'"
+      "error": "ishares: 'TW-00677U'; vaneck: 'TW-00677U'; yahoo: HTTP Error 404: "
     },
     {
-      "etf_id": "TW-00650L",
+      "etf_id": "TW-00679B",
       "stage": "holdings",
-      "error": "ishares: 'TW-00650L'; vaneck: 'TW-00650L'"
+      "error": "ishares: 'TW-00679B'; vaneck: 'TW-00679B'"
     },
     {
-      "etf_id": "TW-00651R",
+      "etf_id": "TW-00680L",
       "stage": "holdings",
-      "error": "ishares: 'TW-00651R'; vaneck: 'TW-00651R'"
+      "error": "ishares: 'TW-00680L'; vaneck: 'TW-00680L'"
     },
     {
-      "etf_id": "TW-00653L",
+      "etf_id": "TW-00681R",
       "stage": "holdings",
-      "error": "ishares: 'TW-00653L'; vaneck: 'TW-00653L'"
+      "error": "ishares: 'TW-00681R'; vaneck: 'TW-00681R'"
     },
     {
-      "etf_id": "TW-00654R",
+      "etf_id": "TW-00682U",
       "stage": "holdings",
-      "error": "ishares: 'TW-00654R'; vaneck: 'TW-00654R'"
+      "error": "ishares: 'TW-00682U'; vaneck: 'TW-00682U'"
     },
     {
-      "etf_id": "TW-00656R",
+      "etf_id": "TW-00683L",
       "stage": "holdings",
-      "error": "ishares: 'TW-00656R'; vaneck: 'TW-00656R'"
+      "error": "ishares: 'TW-00683L'; vaneck: 'TW-00683L'"
     },
     {
-      "etf_id": "TW-00658L",
+      "etf_id": "TW-00684R",
       "stage": "holdings",
-      "error": "ishares: 'TW-00658L'; vaneck: 'TW-00658L'; yahoo: HTTP Error 404: "
+      "error": "ishares: 'TW-00684R'; vaneck: 'TW-00684R'"
     },
     {
-      "etf_id": "TW-00663L",
+      "etf_id": "TW-00685L",
       "stage": "holdings",
-      "error": "ishares: 'TW-00663L'; vaneck: 'TW-00663L'"
+      "error": "ishares: 'TW-00685L'; vaneck: 'TW-00685L'"
     },
     {
-      "etf_id": "TW-00664R",
+      "etf_id": "TW-00686R",
       "stage": "holdings",
-      "error": "ishares: 'TW-00664R'; vaneck: 'TW-00664R'"
+      "error": "ishares: 'TW-00686R'; vaneck: 'TW-00686R'"
     },
     {
-      "etf_id": "TW-00665L",
+      "etf_id": "TW-00687B",
       "stage": "holdings",
-      "error": "ishares: 'TW-00665L'; vaneck: 'TW-00665L'"
+      "error": "ishares: 'TW-00687B'; vaneck: 'TW-00687B'"
     },
     {
-      "etf_id": "TW-0054",
+      "etf_id": "TW-00418A",
       "stage": "holdings",
-      "error": "ishares: 'TW-0054'; vaneck: 'TW-0054'; yahoo: HTTP Error 404: "
+      "error": "fuhwa: no valid official holdings workbook: 2026-12-03: File is not a zip file; 2026-12-02: File is not a zip file; 2026-12-01: File is not a zip file"
     }
   ],
   "holdings_coverage": {
