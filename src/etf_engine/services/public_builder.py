@@ -471,19 +471,14 @@ def _render_public(
             ),
         }
 
-        # Do not restore invalid benchmark-relative metrics
-        # from previously published data.
-        if (
-            etf_id == "TW-00715L"
-            and entity.get("benchmark_symbol") == ""
-        ):
-            item["metrics"] = {
-                code: metric
-                for code, metric in item["metrics"].items()
-                if code not in {
-                    "alpha", "beta", "tracking_error"
-                }
-            }
+        from etf_engine.services.benchmark_policy import (
+            strip_unavailable_benchmark_metrics,
+        )
+
+        item["metrics"] = strip_unavailable_benchmark_metrics(
+            item["metrics"],
+            entity.get("benchmark_symbol"),
+        )
 
         payload.append(item)
         write_json(target_dir / "etf" / f"{etf_id}.json", item)
