@@ -28,8 +28,9 @@ class UniverseManager:
 
         for market in ("TW", "US"):
             limit = self.limits.get(market)
+            maximum = 400 if market == "TW" else 800
 
-            if type(limit) is not int or not 1 <= limit <= 400:
+            if type(limit) is not int or not 1 <= limit <= maximum:
                 raise ValueError("Invalid market limit")
 
         for eid, state in self.states.items():
@@ -73,7 +74,7 @@ class UniverseManager:
 
         if self.enforce:
             for market, count in counts.items():
-                if count > self.limits[market]:
+                if self.limits[market] > 0 and count > self.limits[market]:
                     raise ValueError(
                         f"{market} universe exceeds limit: "
                         f"{count}/{self.limits[market]}"
@@ -130,7 +131,10 @@ class UniverseManager:
                 }:
                     continue
 
-                if count < manager.limits[market]:
+                if (
+                    manager.limits[market] == 0
+                    or count < manager.limits[market]
+                ):
                     states[eid] = "ACTIVE"
                     count += 1
                 else:

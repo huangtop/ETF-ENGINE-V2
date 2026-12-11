@@ -1,0 +1,136 @@
+{
+  "TotalPages": -1,
+  "TotalItems": 0,
+  "Entries": {
+    "FundConstituentData": {
+      "Date": "2026/12/10",
+      "Item1": [
+        {
+          "Fund_Size": "2709097968",
+          "Fund_Unit": "44691793.00",
+          "Fund_NAV": "60.62"
+        }
+      ],
+      "Item2": [
+        {
+          "RowNo": 1,
+          "Item": "股票",
+          "Amt": "0.00",
+          "Rate": "0 %"
+        },
+        {
+          "RowNo": 2,
+          "Item": "期貨(名目本金)",
+          "Amt": "5,390,328,711.00",
+          "Rate": "198.97 %"
+        },
+        {
+          "RowNo": 3,
+          "Item": "債券",
+          "Amt": "0.00",
+          "Rate": "0 %"
+        },
+        {
+          "RowNo": 4,
+          "Item": "股票ETF",
+          "Amt": "0.00",
+          "Rate": "0 %"
+        }
+      ],
+      "Item3": [
+        {
+          "RowNo": 1,
+          "Item": "應收期貨保證金(TWD)",
+          "Amt": "561,232,382.00",
+          "Rate": "20.72 %"
+        },
+        {
+          "RowNo": 2,
+          "Item": "應收利息(TWD)",
+          "Amt": "2,828,937.00",
+          "Rate": "0.10 %"
+        },
+        {
+          "RowNo": 3,
+          "Item": "活期存款(TWD)",
+          "Amt": "19,182,780.00",
+          "Rate": "0.71 %"
+        },
+        {
+          "RowNo": 4,
+          "Item": "應收期貨保證金(USD)",
+          "Amt": "64,477,601.39",
+          "Rate": "78.64 %"
+        },
+        {
+          "RowNo": 5,
+          "Item": "應收利息(USD)",
+          "Amt": "70,959.76",
+          "Rate": "0.09 %"
+        },
+        {
+          "RowNo": 6,
+          "Item": "活期存款(USD)",
+          "Amt": "1,285.31",
+          "Rate": "0.00 %"
+        }
+      ],
+      "Tables": [
+        {
+          "TableTitle": "期貨投資比例",
+          "Columns": [
+            {
+              "RowNo": 1,
+              "ColumnsName": "期貨代號",
+              "ColumnsRate": "15%",
+              "ColumnsKey": "Future_Code"
+            },
+            {
+              "RowNo": 2,
+              "ColumnsName": "期貨名稱",
+              "ColumnsRate": "45%",
+              "ColumnsKey": "Future_Name"
+            },
+            {
+              "RowNo": 3,
+              "ColumnsName": "口數",
+              "ColumnsRate": "10%",
+              "ColumnsKey": "Future_Unit"
+            },
+            {
+              "RowNo": 4,
+              "ColumnsName": "投資比例",
+              "ColumnsRate": "20%",
+              "ColumnsKey": "Future_Percentage"
+            },
+            {
+              "RowNo": 5,
+              "ColumnsName": "契約年月",
+              "ColumnsRate": "10%",
+              "ColumnsKey": "Future_Y_M"
+            }
+          ],
+          "RowDetails": [
+            [
+              "B_202703",
+              "202703 布蘭特",
+              "1,483.00",
+              "159.48000 %",
+              "202703"
+            ],
+            [
+              "B_202702",
+              "202702 布蘭特",
+              "359.00",
+              "39.49000 %",
+              "202702"
+            ]
+          ],
+          "Remark": ""
+        }
+      ]
+    }
+  },
+  "Message": "",
+  "StatusCode": 0
+}

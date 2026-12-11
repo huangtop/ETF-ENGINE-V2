@@ -276,6 +276,29 @@ def run(
     holdings_limit = _configured_holdings_rotation_limit(holdings_rotation_limit)
     bootstrap_path = settings.state_dir / "bootstrap.json"
     bootstrap_state = _read_json(bootstrap_path, {})
+    holdings_cooldown = dict(
+        bootstrap_state.get("holdings_cooldown", {})
+    )
+    today = date.today().isoformat()
+
+    holdings_cooldown = {
+        eid: until
+        for eid, until in holdings_cooldown.items()
+        if isinstance(until, str) and until > today
+    }
+
+    def mark_holdings_unavailable(etf_id):
+        holdings_cooldown[etf_id] = (
+            date.today() + timedelta(days=30)
+        ).isoformat()
+
+    def permanent_no_holdings(errors):
+        messages = [str(e).lower() for e in errors]
+        return bool(messages) and all(
+            "no fund data found" in message
+            or "http error 404" in message
+            for message in messages
+        )
     cursor_by_market = dict(bootstrap_state.get("cursor_by_market", {}))
     cursor = cursor_by_market.get(market)
     cached_ids = {
@@ -419,14 +442,120 @@ def run(
             if entity.etf_id in allowed
         ]
 
-        holdings_scheduled, strict_holdings_cursor = bounded_rotation(
-            holdings_candidates,
-            holdings_limit,
-            bootstrap_state.get(
-                "strict_holdings_cursor", {}
-            ).get(market),
-            priority_ids,
+        # Reserve capacity for ETFs with missing holdings.
+        # Keep separate cursors to avoid starvation.
+        def has_holdings(entity):
+            for path in (
+                settings.normalized_dir / "holdings" / f"{entity.etf_id}.json",
+                settings.public_dir / "etf" / f"{entity.etf_id}.json",
+            ):
+                try:
+                    payload = json.loads(
+                        path.read_text(encoding="utf-8")
+                    )
+                    rows = (
+                        payload.get("top_holdings", [])
+                        if isinstance(payload, dict)
+                        else payload
+                    )
+                    if isinstance(rows, list) and rows:
+                        return True
+                except (OSError, ValueError, TypeError):
+                    continue
+            return False
+
+        missing = []
+        populated = []
+
+        for entity in holdings_candidates:
+            if (
+                holdings_limit > 0
+                and entity.etf_id in holdings_cooldown
+            ):
+                continue
+            if has_holdings(entity):
+                populated.append(entity)
+            else:
+                missing.append(entity)
+
+        previous_cursor = bootstrap_state.get(
+            "strict_holdings_cursor", {}
+        ).get(market)
+
+        previous_cursor = (
+            previous_cursor
+            if isinstance(previous_cursor, dict)
+            else {}
         )
+
+        if holdings_limit <= 0:
+            holdings_scheduled = missing + populated
+            strict_holdings_cursor = previous_cursor
+        else:
+            missing_quota = min(
+                len(missing),
+                max(1, int(holdings_limit * 0.7)),
+            )
+
+            if not populated:
+                missing_quota = min(
+                    len(missing), holdings_limit
+                )
+
+            if not missing:
+                missing_quota = 0
+
+            missing_selected = []
+            missing_cursor = previous_cursor.get("missing")
+
+            if missing_quota > 0:
+                missing_selected, missing_cursor = bounded_rotation(
+                    missing,
+                    missing_quota,
+                    missing_cursor,
+                    priority_ids,
+                )
+
+            normal_quota = holdings_limit - len(missing_selected)
+            normal_selected = []
+            normal_cursor = previous_cursor.get("populated")
+
+            if normal_quota > 0:
+                normal_selected, normal_cursor = bounded_rotation(
+                    populated,
+                    normal_quota,
+                    normal_cursor,
+                    priority_ids,
+                )
+
+            remaining = holdings_limit - (
+                len(missing_selected) + len(normal_selected)
+            )
+
+            if remaining > 0:
+                selected_ids = {
+                    e.etf_id for e in missing_selected
+                }
+
+                extra_candidates = [
+                    e for e in missing
+                    if e.etf_id not in selected_ids
+                ]
+
+                extra, missing_cursor = bounded_rotation(
+                    extra_candidates,
+                    remaining,
+                    missing_cursor,
+                    priority_ids,
+                )
+                missing_selected.extend(extra)
+
+            holdings_scheduled = missing_selected + normal_selected
+
+            strict_holdings_cursor = {
+                "missing": missing_cursor,
+                "populated": normal_cursor,
+            }
 
         holdings_rotating = list(holdings_scheduled)
 
@@ -446,6 +575,7 @@ def run(
     metrics_refreshed: set[str] = set()
     errors: list[dict[str, str]] = []
     holdings_synced = 0
+    holdings_no_data = []
     holdings_updated: list[str] = []
     benchmark_cache: dict[str, Any] = {}
     price_breaker = ProviderCircuitBreaker()
@@ -454,6 +584,8 @@ def run(
     holdings_skipped_after_halt: list[str] = []
 
     def get_benchmark(symbol: str):
+        if not symbol or not symbol.strip():
+            return None
         if symbol in benchmark_cache:
             return benchmark_cache[symbol]
         target = next(
@@ -519,9 +651,16 @@ def run(
         try:
             holding_result = holding_service.sync_with_status(entity)
             if holding_result.fetched:
+                holdings_cooldown.pop(entity.etf_id, None)
                 holdings_synced += 1
                 holdings_updated.append(entity.etf_id)
             elif holding_result.errors:
+                if permanent_no_holdings(
+                    holding_result.errors
+                ):
+                    mark_holdings_unavailable(
+                        entity.etf_id
+                    )
                 holdings_breaker.observe(list(holding_result.errors))
                 errors.append(
                     {
@@ -531,11 +670,9 @@ def run(
                     }
                 )
             else:
-                import logging
-                logging.getLogger(__name__).info(
-                    "NO_NEW_HOLDINGS_CONFIRMED: %s",
-                    entity.etf_id,
-                )
+                if not holding_result.rows:
+                    holdings_no_data.append(entity.etf_id)
+                    mark_holdings_unavailable(entity.etf_id)
         except Exception as exc:
             holdings_breaker.observe([str(exc)])
             errors.append({"etf_id": entity.etf_id, "stage": "holdings", "error": str(exc)})
@@ -566,9 +703,16 @@ def run(
     cursor_by_market.update(next_cursors)
     holdings_cursor_by_market.update(next_holdings_cursors)
     bootstrap_payload = {
+        "holdings_cooldown": holdings_cooldown,
         "updated_at": end.isoformat(),
         "cursor_by_market": cursor_by_market,
         "holdings_cursor_by_market": holdings_cursor_by_market,
+        "strict_price_cursor": bootstrap_state.get(
+            "strict_price_cursor", {}
+        ),
+        "strict_holdings_cursor": bootstrap_state.get(
+            "strict_holdings_cursor", {}
+        ),
         "market": market,
         "limit": limit,
         "eligible": len(entities),
@@ -590,6 +734,8 @@ def run(
         "bootstrap_pending": len(entities) - len(cached_after),
         "metric_rows": len(metrics),
         "holdings_synced": holdings_synced,
+        "holdings_no_data": holdings_no_data,
+        "holdings_cooldown_count": len(holdings_cooldown),
         "holdings_rotation_limit": holdings_limit,
         "holdings_scheduled": len(holdings_scheduled),
         "holdings_rotating": [entity.etf_id for entity in holdings_rotating],
@@ -609,6 +755,73 @@ def run(
         ),
         "errors": errors,
     }
+    coverage = {}
+
+    for entity in entities:
+        market_key = entity.listing_market
+
+        stats = coverage.setdefault(
+            market_key,
+            {
+                "total": 0,
+                "with_holdings": 0,
+                "empty": 0,
+                "empty_ids": [],
+            },
+        )
+
+        stats["total"] += 1
+
+        rows = _read_json(
+            settings.normalized_dir
+            / "holdings"
+            / f"{entity.etf_id}.json",
+            [],
+        )
+        if isinstance(rows, dict):
+            rows = rows.get(
+                "holdings",
+                rows.get("top_holdings", []),
+            )
+
+        if not rows:
+            try:
+                previous = json.loads(
+                    (
+                        settings.public_dir
+                        / "etf"
+                        / f"{entity.etf_id}.json"
+                    ).read_text(encoding="utf-8")
+                )
+                rows = previous.get("top_holdings", [])
+            except (OSError, ValueError, TypeError):
+                rows = []
+
+        if rows:
+            stats["with_holdings"] += 1
+        else:
+            stats["empty"] += 1
+            stats["empty_ids"].append(entity.etf_id)
+
+    for stats in coverage.values():
+        stats["coverage_pct"] = round(
+            100 * stats["with_holdings"] / max(stats["total"], 1),
+            2,
+        )
+
+    state["holdings_coverage"] = coverage
+    state["holdings_sync_rate_pct"] = round(
+        100 * holdings_synced / max(len(holdings_scheduled), 1),
+        2,
+    )
+
+    _write_json(
+        settings.state_dir / "holdings_coverage.json",
+        coverage,
+    )
+
+    print("HOLDINGS COVERAGE:", json.dumps(coverage, ensure_ascii=False))
+
     _write_json(settings.state_dir / "last_run.json", state)
     if publish:
         build_public()

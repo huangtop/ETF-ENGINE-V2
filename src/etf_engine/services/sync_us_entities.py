@@ -3,6 +3,7 @@ from __future__ import annotations
 import csv
 import io
 import json
+import re
 from datetime import date, datetime, timezone
 from pathlib import Path
 from typing import Any
@@ -17,20 +18,97 @@ OTHER_LISTED_URL = "https://www.nasdaqtrader.com/dynamic/symdir/otherlisted.txt"
 EXCHANGES = {"A": "NYSE American", "N": "NYSE", "P": "NYSE Arca", "Z": "Cboe BZX", "V": "IEX"}
 
 AI_TECH_TERMS = (
-    "artificial intelligence", " ai ", "generative ai", "semiconductor", "chip",
-    "robotics", "automation", "cloud", "cybersecurity", "cyber security",
-    "data center", "digital infrastructure", "quantum", "photonics", "optics",
-    "optical", "software", "technology", "uranium", "nuclear",
+    "artificial intelligence",
+    "ai",
+    "generative ai",
+    "semiconductor",
+    "semiconductors",
+    "chip",
+    "chips",
+    "advanced packaging",
+    "high bandwidth memory",
+    "hbm",
+    "robotics",
+    "automation",
+    "cloud",
+    "cloud computing",
+    "cybersecurity",
+    "cyber security",
+    "data center",
+    "data centers",
+    "datacenter",
+    "digital infrastructure",
+    "quantum",
+    "photonics",
+    "silicon photonics",
+    "optical networking",
+    "optical communications",
+    "software",
+    "technology",
+    "uranium",
+    "nuclear",
+    "power infrastructure",
+    "electric grid",
+    "smart grid",
+    "electrification",
 )
+
 BROAD_MARKET_TERMS = (
-    "s&p 500", "total stock market", "total market", "nasdaq 100", "nasdaq-100",
-    "russell 1000", "russell 2000", "dow jones industrial", "total world",
-    "all-world", "developed markets", "emerging markets", "large-cap", "mid-cap",
-    "small-cap",
+    "s&p 500",
+    "total stock market",
+    "total market",
+    "nasdaq 100",
+    "russell 1000",
+    "russell 2000",
+    "dow jones industrial",
+    "total world",
+    "all world",
+    "developed markets",
+    "emerging markets",
 )
+
+MACRO_TERMS = (
+    "brent crude",
+    "brent oil",
+    "wti crude",
+    "wti oil",
+    "crude oil",
+    "gold",
+    "silver",
+    "copper",
+    "us treasury",
+    "u.s. treasury",
+    "treasury bond",
+    "treasury bill",
+    "treasury inflation protected",
+    "inflation protected",
+    "us dollar",
+    "u.s. dollar",
+    "dollar index",
+)
+
 TACTICAL_TERMS = (
-    "2x", "3x", "ultra", "leveraged", "inverse", "daily bull", "daily bear",
-    "single stock", "single-stock",
+    "2x",
+    "3x",
+    "1.5x",
+    "ultra",
+    "ultrapro",
+    "ultrashort",
+    "leveraged",
+    "inverse",
+    "daily bull",
+    "daily bear",
+    "single stock",
+    "buffer",
+    "defined outcome",
+    "structured protection",
+    "downside protection",
+    "target outcome",
+    "accelerated return",
+    "covered call",
+    "option income",
+    "weekly income",
+    "daily income",
 )
 
 
@@ -74,14 +152,36 @@ def fetch_official_us_etfs(session=requests) -> list[dict[str, str]]:
 
 
 def candidate_scope(name: str) -> str | None:
-    """Return the auto-enrollment scope for a relevant, non-tactical new ETF."""
-    text = f" {name.lower()} "
-    if any(term in text for term in TACTICAL_TERMS):
+    """Classify relevant non-tactical new US ETFs."""
+    text = re.sub(
+        r"[-_/]+", " ", name.lower()
+    )
+
+    text = re.sub(r"\\s+", " ", text).strip()
+
+    def matches(terms):
+        return any(
+            re.search(
+                r"(?<![a-z0-9])"
+                + re.escape(term)
+                + r"(?![a-z0-9])",
+                text,
+            )
+            for term in terms
+        )
+
+    if matches(TACTICAL_TERMS):
         return None
-    if any(term in text for term in AI_TECH_TERMS):
+
+    if matches(AI_TECH_TERMS):
         return "ai_technology"
-    if any(term in text for term in BROAD_MARKET_TERMS):
+
+    if matches(BROAD_MARKET_TERMS):
         return "broad_market"
+
+    if matches(MACRO_TERMS):
+        return "macro"
+
     return None
 
 
@@ -115,16 +215,43 @@ def sync(
     entities = _read_json(entities_path, [])
     translations = _read_json(translations_path, [])
     existing = {row["ticker"] for row in entities if row.get("listing_market") == "US"}
+    policy = _read_json(
+        settings.seed_dir / "research_universe.json",
+        {},
+    )
+
+    manual_include = {
+        str(ticker).upper()
+        for ticker in policy.get(
+            "us_auto_include_tickers", []
+        )
+    }
+
+    excluded_ids = set(
+        policy.get("excluded_etf_ids", [])
+    )
+
+    def eligible_candidate(ticker):
+        if f"US-{ticker}" in excluded_ids:
+            return False
+
+        return (
+            ticker in manual_include
+            or candidate_scope(
+                official_by_ticker[ticker]["name"]
+            ) is not None
+        )
+
     all_missing = current_symbols - existing
     relevant_missing = sorted(
         ticker
         for ticker in all_missing
-        if candidate_scope(official_by_ticker[ticker]["name"])
+        if eligible_candidate(ticker)
     )
     eligible = sorted(
         ticker
         for ticker in set(newly_listed) - existing
-        if candidate_scope(official_by_ticker[ticker]["name"])
+        if eligible_candidate(ticker)
     )
     if previous_symbols:
         disappeared = previous_symbols - current_symbols
@@ -134,6 +261,43 @@ def sync(
             raise RuntimeError(
                 "Incomplete official US ETF directory"
             )
+
+    scope_priority = {
+        "ai_technology": 1,
+        "broad_market": 2,
+        "macro": 3,
+    }
+
+    eligible.sort(
+        key=lambda ticker: (
+            0 if ticker in manual_include else
+            scope_priority.get(
+                candidate_scope(
+                    official_by_ticker[ticker]["name"]
+                ),
+                9,
+            ),
+            ticker,
+        )
+    )
+
+    capacity_deferred = []
+
+    if policy.get("enforce", False):
+        limit = policy["limits"]["US"]
+        states = policy.get("states", {})
+
+        occupied = sum(
+            row.get("listing_market") == "US"
+            and row.get("active", True)
+            and states.get(row["etf_id"]) == "ACTIVE"
+            for row in entities
+        )
+
+        remaining = max(0, limit - occupied)
+
+        capacity_deferred = eligible[remaining:]
+        eligible = eligible[:remaining]
 
     added: list[str] = []
     if apply_new:
@@ -206,6 +370,7 @@ def sync(
             "new_since_previous_snapshot": newly_listed,
             "relevant_missing_from_curated_seed": relevant_missing,
             "auto_enrolled": added,
+            "capacity_deferred": capacity_deferred,
         },
     )
     _write_json(

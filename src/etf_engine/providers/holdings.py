@@ -4,6 +4,7 @@ import csv
 import html
 import io
 import json
+import math
 import re
 import signal
 import ssl
@@ -67,26 +68,89 @@ def normalize(etf_id: str, raw: Any, source: str) -> list[dict[str, Any]]:
             or normalized.get("證券代號")
             or normalized.get("index")
         )
-        weight = (
-            normalized.get("weight")
-            or normalized.get("holding_percent")
-            or normalized.get("percent_assets")
-            or normalized.get("權重")
-            or normalized.get("權重(%)")
-            or normalized.get("持股權重")
+        weight = next(
+            (
+                normalized[key]
+                for key in (
+                    "weight",
+                    "holding_percent",
+                    "percent_assets",
+                    "權重",
+                    "權重(%)",
+                    "持股權重",
+                )
+                if key in normalized
+                and optional_provider_value(
+                    normalized[key]
+                ) is not None
+            ),
+            None,
         )
+
         if symbol is None or weight is None:
+            continue
+
+        symbol = str(symbol).strip().upper()
+
+        if not symbol or symbol in {
+            "NAN", "NONE", "NAT"
+        }:
+            continue
+
+        weight_kind = str(
+            normalized.get("weight_kind") or "allocation"
+        ).strip().lower()
+
+        weight_unit = str(
+            normalized.get("weight_unit") or ""
+        ).strip().lower()
+
+        if weight_kind not in {
+            "allocation", "exposure"
+        }:
+            continue
+
+        if weight_unit not in {
+            "", "ratio", "percent"
+        }:
             continue
 
         try:
             weight_text = str(weight).strip()
-            parsed_weight = float(weight_text.replace("%", ""))
-            if "%" in weight_text or parsed_weight > 1:
+            parsed_weight = float(
+                weight_text.replace("%", "").replace(",", "")
+            )
+
+            if "%" in weight_text:
                 parsed_weight /= 100
+
+            elif weight_unit == "percent":
+                parsed_weight /= 100
+
+            elif weight_unit == "ratio":
+                pass
+
+            elif weight_kind == "exposure":
+                # Explicit units are required for exposure.
+                continue
+
+            elif parsed_weight > 1:
+                # Preserve existing provider compatibility.
+                parsed_weight /= 100
+
         except (TypeError, ValueError):
             continue
 
-        if not 0 <= parsed_weight <= 1:
+        if not math.isfinite(parsed_weight):
+            continue
+
+        if parsed_weight < 0:
+            continue
+
+        if (
+            weight_kind == "allocation"
+            and parsed_weight > 1
+        ):
             continue
 
         provider_as_of = optional_provider_value(normalized.get("as_of"))
@@ -108,6 +172,17 @@ def normalize(etf_id: str, raw: Any, source: str) -> list[dict[str, Any]]:
             "source": source,
             "rank": rank,
         }
+        if weight_kind == "exposure":
+            item["weight_kind"] = "exposure"
+            item["weight_unit"] = "ratio"
+
+        instrument_type = optional_provider_value(
+            normalized.get("instrument_type")
+        )
+
+        if instrument_type is not None:
+            item["instrument_type"] = instrument_type.lower()
+
         provider_generated_at = optional_provider_value(normalized.get("provider_generated_at"))
         if provider_generated_at is not None:
             item["provider_generated_at"] = provider_generated_at
@@ -383,7 +458,12 @@ class FuhwaProvider:
     coverage = "full_portfolio"
     authoritative = True
     endpoint = "https://www.fhtrust.com.tw/api/assetsExcel/{fund_id}/{date}"
-    fund_ids = {"TW-00991A": "ETF23"}
+    fund_ids = {
+        'TW-00418A': 'ETF27',
+        'TW-00731': 'ETF08',
+        'TW-00929': 'ETF21',
+        'TW-00991A': 'ETF23',
+    }
     max_lookback_days = 10
     timeout_seconds = 30
 
@@ -514,6 +594,227 @@ class FuhwaProvider:
             for row in payload
             if isinstance(row, dict)
         }
+
+
+
+class JkoamHoldingsProvider:
+    """Official daily futures exposure from JKO Asset Management."""
+
+    name = "jkoam"
+    coverage = "futures_exposure"
+    authoritative = True
+
+    endpoint = (
+        "https://www.jkoam.com/webapi/api/"
+        "Fund/GetFundConstituent"
+    )
+
+    fund_ids = {
+        "TW-00715L": "39",
+    }
+
+    max_age_days = 10
+    timeout_seconds = 25
+
+    def __init__(self, session=None, today=None):
+        self.session = session or requests.Session()
+        self.today = today or date.today
+
+    def supports(self, entity: ETFEntity) -> bool:
+        return entity.etf_id in self.fund_ids
+
+    def fetch(self, entity: ETFEntity):
+        fund_id = self.fund_ids.get(entity.etf_id)
+
+        if fund_id is None:
+            return []
+
+        response = self.session.post(
+            self.endpoint,
+            json={"FundNo": fund_id},
+            headers={
+                "User-Agent": "Mozilla/5.0 ETF-ENGINE-V2",
+                "Origin": "https://www.jkoam.com",
+                "Referer": (
+                    "https://www.jkoam.com/"
+                    f"etf/etf-info/{fund_id}?tab=5"
+                ),
+            },
+            timeout=self.timeout_seconds,
+        )
+
+        response.raise_for_status()
+
+        return self.parse(
+            entity.etf_id,
+            response.json(),
+        )
+
+    def parse(self, etf_id, payload):
+        if payload.get("StatusCode") != 0:
+            raise ValueError(
+                "JKOAM API error: "
+                + str(payload.get("Message"))
+            )
+
+        data = (
+            (payload.get("Entries") or {})
+            .get("FundConstituentData")
+        )
+
+        if not isinstance(data, dict):
+            raise ValueError(
+                "JKOAM constituent data missing"
+            )
+
+        provider_date = date.fromisoformat(
+            str(data.get("Date") or "").replace("/", "-")
+        )
+
+        age = (self.today() - provider_date).days
+
+        if not 0 <= age <= self.max_age_days:
+            raise ValueError(
+                f"JKOAM stale or future date: {provider_date}"
+            )
+
+        records = []
+        metadata = {}
+
+        required = {
+            "Future_Code",
+            "Future_Name",
+            "Future_Unit",
+            "Future_Percentage",
+            "Future_Y_M",
+        }
+
+        for table in data.get("Tables") or []:
+            columns = [
+                col.get("ColumnsKey")
+                for col in table.get("Columns") or []
+            ]
+
+            if not required.issubset(columns):
+                continue
+
+            for values in table.get("RowDetails") or []:
+                if len(values) != len(columns):
+                    raise ValueError(
+                        "JKOAM unexpected futures row"
+                    )
+
+                row = dict(zip(columns, values))
+
+                code = str(
+                    row["Future_Code"]
+                ).strip().upper()
+
+                expiry = str(
+                    row["Future_Y_M"]
+                ).strip()
+
+                if not re.fullmatch(
+                    r"[A-Z0-9_-]+", code
+                ):
+                    raise ValueError(
+                        "JKOAM invalid futures symbol"
+                    )
+
+                if not re.fullmatch(
+                    r"[0-9]{4}(0[1-9]|1[0-2])",
+                    expiry
+                ):
+                    raise ValueError(
+                        "JKOAM invalid contract month"
+                    )
+
+                contracts = float(
+                    str(row["Future_Unit"])
+                    .replace(",", "")
+                )
+
+                if (
+                    not math.isfinite(contracts)
+                    or contracts <= 0
+                    or not contracts.is_integer()
+                ):
+                    raise ValueError(
+                        "JKOAM invalid contract count"
+                    )
+
+                if code in metadata:
+                    raise ValueError(
+                        "JKOAM duplicate futures contract"
+                    )
+
+                records.append({
+                    "symbol": code,
+                    "name": row["Future_Name"],
+                    "weight": row["Future_Percentage"],
+                    "weight_kind": "exposure",
+                    "weight_unit": "percent",
+                    "instrument_type": "futures",
+                    "as_of": provider_date.isoformat(),
+                })
+
+                metadata[code] = {
+                    "contract_month": expiry,
+                    "contracts": int(contracts),
+                    "source_url": self.endpoint,
+                }
+
+        rows = normalize(
+            etf_id, records, self.name
+        )
+
+        if not rows or len(rows) != len(records):
+            raise ValueError(
+                "JKOAM incomplete futures exposure"
+            )
+
+        # Compare individual contracts with the
+        # official aggregate futures exposure.
+        aggregate = next(
+            (
+                row for row in data.get("Item2") or []
+                if row.get("Item") == "期貨(名目本金)"
+            ),
+            None,
+        )
+
+        if aggregate is None:
+            raise ValueError(
+                "JKOAM aggregate exposure missing"
+            )
+
+        expected = float(
+            str(aggregate["Rate"])
+            .replace("%", "")
+            .replace(",", "")
+            .strip()
+        ) / 100
+
+        actual = sum(
+            float(row["weight"]) for row in rows
+        )
+
+        if (
+            not math.isfinite(expected)
+            or expected <= 0
+            or abs(actual - expected) > 0.005
+        ):
+            raise ValueError(
+                "JKOAM futures exposure mismatch: "
+                f"{actual:.6f} vs {expected:.6f}"
+            )
+
+        for row in rows:
+            row.update(
+                metadata[row["holding_symbol"]]
+            )
+
+        return rows
 
 
 class YahooProvider:

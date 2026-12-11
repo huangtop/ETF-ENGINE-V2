@@ -10,6 +10,7 @@ from uuid import uuid4
 from etf_engine.models import ETFEntity
 from etf_engine.providers.holdings import (
     FuhwaProvider,
+    JkoamHoldingsProvider,
     ManualProvider,
     NomuraHoldingsProvider,
     UniPresidentHoldingsProvider,
@@ -17,6 +18,8 @@ from etf_engine.providers.holdings import (
 )
 from etf_engine.services.holdings_history import HoldingsHistoryService
 from etf_engine.settings import settings
+from etf_engine.providers.ishares_holdings import IsharesHoldingsProvider
+from etf_engine.providers.vaneck_holdings import VaneckHoldingsProvider
 
 
 @dataclass(frozen=True)
@@ -43,6 +46,9 @@ class HoldingService:
             FuhwaProvider(),
             UniPresidentHoldingsProvider(),
             NomuraHoldingsProvider(),
+            JkoamHoldingsProvider(),
+            IsharesHoldingsProvider(),
+            VaneckHoldingsProvider(),
             YahooProvider(),
         ]
         self.history = history or HoldingsHistoryService()
@@ -142,6 +148,16 @@ class HoldingService:
 
 def overlap(left: list[dict[str, Any]], right: list[dict[str, Any]]) -> dict[str, Any]:
     """Weighted overlap: sum of the lower weight for every shared holding."""
+    # Allocation overlap must not include
+    # leveraged derivative exposure.
+    left = [
+        x for x in left
+        if x.get("weight_kind") != "exposure"
+    ]
+    right = [
+        x for x in right
+        if x.get("weight_kind") != "exposure"
+    ]
     lmap = {x["holding_symbol"]: float(x["weight"]) for x in left}
     rmap = {x["holding_symbol"]: float(x["weight"]) for x in right}
     shared = sorted(set(lmap) & set(rmap))

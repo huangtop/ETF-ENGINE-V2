@@ -7,6 +7,7 @@ from pathlib import Path
 
 from etf_engine.providers.official_openapi import fetch_official_tw_entities
 from etf_engine.settings import settings
+from etf_engine.services.tw_metadata import normalize_tw_metadata
 
 
 def read_json(path: Path, default):
@@ -52,6 +53,7 @@ def sync(
         ):
             if key in override:
                 row[key] = override[key]
+        normalize_tw_metadata(row)
         merged.append(row)
 
     tickers = {row["ticker"] for row in merged}
@@ -138,6 +140,9 @@ def sync(
             row["listing_market"], row["ticker"]
         ),
     )
+    for row in all_rows:
+        normalize_tw_metadata(row)
+
     write_json(output, all_rows)
     return {
         "tw": len(merged),
