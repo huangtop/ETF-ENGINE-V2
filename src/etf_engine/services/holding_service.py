@@ -40,7 +40,12 @@ class HoldingService:
         path = self.path(etf_id)
         return json.loads(path.read_text(encoding="utf-8")) if path.exists() else []
 
-    def __init__(self, providers=None, history: HoldingsHistoryService | None = None):
+    def __init__(
+        self,
+        providers=None,
+        history: HoldingsHistoryService | None = None,
+        yahoo_circuit=None,
+    ):
         self.providers = providers or [
             ManualProvider(),
             FuhwaProvider(),
@@ -52,18 +57,33 @@ class HoldingService:
             YahooProvider(),
         ]
         self.history = history or HoldingsHistoryService()
+        self.yahoo_circuit = yahoo_circuit
 
     def sync(self, entity: ETFEntity) -> list[dict[str, Any]]:
         """Preserve the original list-returning API for callers."""
         return self.sync_with_status(entity).rows
 
     def sync_with_status(self, entity: ETFEntity) -> HoldingSyncResult:
+        self.recover_pending_update(entity.etf_id)
+
         errors = []
         for provider in self.providers:
+            if (
+                provider.name == "yahoo"
+                and self.yahoo_circuit is not None
+                and self.yahoo_circuit.halted
+            ):
+                errors.append("yahoo: provider_rate_limit_circuit_open")
+                continue
             try:
                 rows = provider.fetch(entity)
             except Exception as exc:
                 errors.append(f"{provider.name}: {exc}")
+                if (
+                    provider.name == "yahoo"
+                    and self.yahoo_circuit is not None
+                ):
+                    self.yahoo_circuit.observe([str(exc)])
                 if getattr(provider, "authoritative", False) and provider.supports(entity):
                     break
                 continue
@@ -89,8 +109,7 @@ class HoldingService:
                 for row in rows
             }
             provider_generated_at = generated_dates.pop() if len(generated_dates) == 1 else None
-            self._write_cache_atomic(entity.etf_id, rows)
-            self.history.record(
+            self._commit_update(
                 entity.etf_id,
                 rows,
                 provider_generated_at=provider_generated_at,
@@ -105,6 +124,94 @@ class HoldingService:
             fetched=False,
             errors=tuple(errors),
         )
+
+    def _pending_path(self, etf_id: str) -> Path:
+        path = self.path(etf_id)
+        return path.with_name(
+            f".{path.stem}.pending_update.json"
+        )
+
+    def _commit_update(
+        self,
+        etf_id: str,
+        rows: list[dict[str, Any]],
+        *,
+        provider_generated_at: str | None,
+        provider_as_of: str | None,
+        coverage: str,
+    ) -> None:
+        pending = self._pending_path(etf_id)
+
+        if pending.exists():
+            raise RuntimeError("HOLDINGS_UPDATE_ALREADY_PENDING")
+
+        document = {
+            "transaction_version": 1,
+            "observation_id": f"holding-{etf_id}-{uuid4().hex}",
+            "etf_id": etf_id,
+            "rows": rows,
+            "provider_generated_at": provider_generated_at,
+            "provider_as_of": provider_as_of,
+            "coverage": coverage,
+        }
+
+        self.history._write_atomic(pending, document)
+        self.recover_pending_update(etf_id)
+
+    def recover_pending_update(self, etf_id: str) -> bool:
+        pending = self._pending_path(etf_id)
+
+        if not pending.exists():
+            return False
+
+        document = json.loads(
+            pending.read_text(encoding="utf-8")
+        )
+
+        required = {
+            "transaction_version",
+            "observation_id",
+            "etf_id",
+            "rows",
+            "provider_generated_at",
+            "provider_as_of",
+            "coverage",
+        }
+
+        if (
+            not isinstance(document, dict)
+            or set(document) != required
+            or document.get("transaction_version") != 1
+            or document.get("etf_id") != etf_id
+            or not isinstance(document.get("observation_id"), str)
+            or not document["observation_id"]
+            or not isinstance(document.get("rows"), list)
+            or not document["rows"]
+            or not isinstance(document.get("coverage"), str)
+        ):
+            raise ValueError("INVALID_HOLDINGS_UPDATE_JOURNAL")
+
+        rows = document["rows"]
+
+        # Validate before replacing the current cache.
+        json.dumps(rows, ensure_ascii=False, allow_nan=False)
+        self.history._canonical_content(etf_id, rows)
+
+        self.history.recover_pending_transaction()
+
+        self._write_cache_atomic(etf_id, rows)
+
+        self.history.record(
+            etf_id,
+            rows,
+            provider_generated_at=document["provider_generated_at"],
+            provider_as_of=document["provider_as_of"],
+            coverage=document["coverage"],
+            observation_id=document["observation_id"],
+        )
+
+        pending.unlink()
+        return True
 
     @staticmethod
     def _preserve_unchanged_metadata(

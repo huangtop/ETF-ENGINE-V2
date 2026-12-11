@@ -207,6 +207,21 @@ def sync(
     entities_path = settings.seed_dir / "entities.json"
     translations_path = settings.seed_dir / "translations_zh.json"
     previous = _read_json(snapshot_path, {})
+    previous_candidates = _read_json(candidates_path, {})
+    retired_rows = _read_json(
+        settings.seed_dir / "retired_entities.json", []
+    )
+    from etf_engine.services.lifecycle_registry import (
+        validate_retirements,
+    )
+
+    retired_rows = validate_retirements(retired_rows, today=today)
+
+    retired_ids = {
+        row["etf_id"]
+        for row in retired_rows
+        if row.get("reason") == "delisted"
+    }
     previous_symbols = set(previous.get("symbols", []))
     official_by_ticker = {row["ticker"]: row for row in official_rows}
     current_symbols = set(official_by_ticker)
@@ -232,7 +247,10 @@ def sync(
     )
 
     def eligible_candidate(ticker):
-        if f"US-{ticker}" in excluded_ids:
+        if (
+            f"US-{ticker}" in excluded_ids
+            or f"US-{ticker}" in retired_ids
+        ):
             return False
 
         return (
@@ -248,11 +266,21 @@ def sync(
         for ticker in all_missing
         if eligible_candidate(ticker)
     )
-    eligible = sorted(
-        ticker
-        for ticker in set(newly_listed) - existing
-        if eligible_candidate(ticker)
+    pending = (
+        set(previous_candidates.get("pending_enrollment", []))
+        | set(previous_candidates.get("capacity_deferred", []))
+        | set(newly_listed)
     )
+
+    pending = {
+        ticker
+        for ticker in pending
+        if ticker in current_symbols
+        and ticker not in existing
+        and eligible_candidate(ticker)
+    }
+
+    eligible = sorted(pending)
     if previous_symbols:
         disappeared = previous_symbols - current_symbols
         if len(disappeared) > max(
@@ -332,6 +360,12 @@ def sync(
 
             ticker = row["ticker"]
 
+            if row["etf_id"] in retired_ids:
+                row["active"] = False
+                row["product_status"] = "delisted"
+                row.pop("official_missing_since", None)
+                continue
+
             if ticker in official_by_ticker:
                 source = official_by_ticker[ticker]
 
@@ -371,6 +405,9 @@ def sync(
             "relevant_missing_from_curated_seed": relevant_missing,
             "auto_enrolled": added,
             "capacity_deferred": capacity_deferred,
+            "pending_enrollment": sorted(
+                pending - set(added)
+            ),
         },
     )
     _write_json(

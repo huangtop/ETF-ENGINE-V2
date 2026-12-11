@@ -156,12 +156,14 @@ class AuthoritativeProvider(Provider):
         return True
 
 
-class HistorySpy:
-    def __init__(self):
+class HistorySpy(HoldingsHistoryService):
+    def __init__(self, history_dir):
+        super().__init__(history_dir=history_dir)
         self.calls = []
 
     def record(self, *args, **kwargs):
         self.calls.append((args, kwargs))
+        return super().record(*args, **kwargs)
 
 
 def entity():
@@ -178,7 +180,7 @@ def entity():
 
 
 def test_provider_failure_preserves_last_known_good_and_does_not_record(tmp_path, monkeypatch):
-    spy = HistorySpy()
+    spy = HistorySpy(tmp_path / "history")
     service = HoldingService(providers=[Provider(error=RuntimeError("provider down"))], history=spy)
     cache = tmp_path / "US-TEST.json"
     cache.write_text(json.dumps(holdings()), encoding="utf-8")
@@ -196,7 +198,7 @@ def test_provider_failure_preserves_last_known_good_and_does_not_record(tmp_path
 def test_authoritative_provider_failure_does_not_fall_back_or_replace_cache(
     tmp_path, monkeypatch
 ):
-    spy = HistorySpy()
+    spy = HistorySpy(tmp_path / "history")
     fallback = Provider(result=holdings(0.9))
     service = HoldingService(
         providers=[AuthoritativeProvider(error=RuntimeError("official down")), fallback],
@@ -215,7 +217,7 @@ def test_authoritative_provider_failure_does_not_fall_back_or_replace_cache(
 
 
 def test_success_records_history_and_updates_cache(tmp_path, monkeypatch):
-    spy = HistorySpy()
+    spy = HistorySpy(tmp_path / "history")
     fresh = holdings(0.2)
     service = HoldingService(providers=[Provider(result=fresh)], history=spy)
     cache = tmp_path / "US-TEST.json"
@@ -229,7 +231,7 @@ def test_success_records_history_and_updates_cache(tmp_path, monkeypatch):
 
 
 def test_cache_replace_failure_preserves_last_known_good_and_skips_history(tmp_path, monkeypatch):
-    spy = HistorySpy()
+    spy = HistorySpy(tmp_path / "history")
     old = holdings(0.1)
     fresh = holdings(0.2)
     service = HoldingService(providers=[Provider(result=fresh)], history=spy)
@@ -257,7 +259,7 @@ def test_same_content_preserves_provider_metadata(tmp_path, monkeypatch):
     fresh = holdings(0.1)
     fresh[0]["holding_name"] = None
     fresh[0]["as_of"] = None
-    spy = HistorySpy()
+    spy = HistorySpy(tmp_path / "history")
     service = HoldingService(providers=[Provider(result=fresh)], history=spy)
     cache = tmp_path / "US-TEST.json"
     cache.write_text(json.dumps(old), encoding="utf-8")
@@ -274,7 +276,7 @@ def test_changed_weight_does_not_reuse_old_provider_date(tmp_path, monkeypatch):
     old[0]["as_of"] = "2026-07-19"
     fresh = holdings(0.2)
     fresh[0]["as_of"] = None
-    service = HoldingService(providers=[Provider(result=fresh)], history=HistorySpy())
+    service = HoldingService(providers=[Provider(result=fresh)], history=HistorySpy(tmp_path / "history"))
     cache = tmp_path / "US-TEST.json"
     cache.write_text(json.dumps(old), encoding="utf-8")
     monkeypatch.setattr(service, "path", lambda _etf_id: cache)

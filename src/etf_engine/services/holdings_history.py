@@ -46,9 +46,52 @@ class HoldingsHistoryService:
         provider_generated_at: str | None = None,
         provider_as_of: str | None = None,
         coverage: str = COVERAGE,
+        observation_id: str | None = None,
     ) -> dict[str, Any]:
         if not holdings:
             raise ValueError("cannot record an empty holdings snapshot")
+
+        self.recover_pending_transaction()
+
+        if observation_id is not None:
+            previous = self._read(
+                self.history_dir / "observations.json",
+                {
+                    "schema_version": SCHEMA_VERSION,
+                    "observations": [],
+                },
+            )
+
+            for row in previous["observations"]:
+                if row["observation_id"] != observation_id:
+                    continue
+
+                expected_hash = hashlib.sha256(
+                    json.dumps(
+                        self._canonical_content(etf_id, holdings),
+                        ensure_ascii=False,
+                        sort_keys=True,
+                        separators=(",", ":"),
+                    ).encode("utf-8")
+                ).hexdigest()
+
+                if (
+                    row["etf_id"] != etf_id
+                    or row["content_sha256"] != expected_hash
+                    or row.get("provider_as_of") != provider_as_of
+                    or row.get("provider_generated_at")
+                    != provider_generated_at
+                    or row.get("coverage") != coverage
+                ):
+                    raise ValueError(
+                        "HOLDINGS_OBSERVATION_ID_CONFLICT"
+                    )
+
+                return {
+                    "snapshot_id": row["snapshot_id"],
+                    "snapshot_created": False,
+                    "content_changed": row["content_changed"],
+                }
 
         observed_at = isoformat_z(self.clock())
         content = self._canonical_content(etf_id, holdings)
@@ -103,7 +146,10 @@ class HoldingsHistoryService:
         )
         observations["observations"].append(
             {
-                "observation_id": f"{observed_at}-{etf_id}-{uuid4().hex[:8]}",
+                "observation_id": (
+                    observation_id
+                    or f"{observed_at}-{etf_id}-{uuid4().hex[:8]}"
+                ),
                 "observed_at": observed_at,
                 "etf_id": etf_id,
                 "snapshot_id": snapshot_id,
@@ -117,7 +163,6 @@ class HoldingsHistoryService:
                 "coverage": coverage,
             }
         )
-        self._write_atomic(self.history_dir / "observations.json", observations)
 
         if content_changed:
             entry["previous"] = entry["current"]
@@ -132,7 +177,6 @@ class HoldingsHistoryService:
                 }
             )
         index["updated_at"] = observed_at
-        self._write_atomic(index_path, index)
 
         manifest = {
             "schema_version": SCHEMA_VERSION,
@@ -146,12 +190,89 @@ class HoldingsHistoryService:
             "observations": "observations.json",
             "snapshots_directory": "snapshots/",
         }
-        self._write_atomic(self.history_dir / "manifest.json", manifest)
+        self._commit_transaction({
+            "observations.json": observations,
+            "snapshot_index.json": index,
+            "manifest.json": manifest,
+        })
         return {
             "snapshot_id": snapshot_id,
             "snapshot_created": snapshot_created,
             "content_changed": content_changed,
         }
+
+    @property
+    def transaction_path(self) -> Path:
+        return self.history_dir / ".pending_transaction.json"
+
+    def _commit_transaction(
+        self, documents: dict[str, Any]
+    ) -> None:
+        if self.transaction_path.exists():
+            raise RuntimeError(
+                "HOLDINGS_TRANSACTION_ALREADY_PENDING"
+            )
+
+        self._write_atomic(
+            self.transaction_path,
+            {
+                "transaction_version": 1,
+                "documents": documents,
+            },
+        )
+
+        self.recover_pending_transaction()
+
+    def recover_pending_transaction(self) -> bool:
+        """Replay an interrupted transaction without appending again."""
+        if not self.transaction_path.exists():
+            return False
+
+        transaction = json.loads(
+            self.transaction_path.read_text(encoding="utf-8")
+        )
+
+        if transaction.get("transaction_version") != 1:
+            raise ValueError(
+                "INVALID_HOLDINGS_TRANSACTION_VERSION"
+            )
+
+        documents = transaction.get("documents")
+
+        filenames = (
+            "observations.json",
+            "snapshot_index.json",
+            "manifest.json",
+        )
+
+        if (
+            not isinstance(documents, dict)
+            or set(documents) != set(filenames)
+            or not all(
+                isinstance(documents[name], dict)
+                for name in filenames
+            )
+        ):
+            raise ValueError(
+                "INVALID_HOLDINGS_TRANSACTION_DOCUMENTS"
+            )
+
+        # Validate every payload before changing any target.
+        for name in filenames:
+            json.dumps(
+                documents[name],
+                ensure_ascii=False,
+                allow_nan=False,
+            )
+
+        for name in filenames:
+            self._write_atomic(
+                self.history_dir / name,
+                documents[name],
+            )
+
+        self.transaction_path.unlink()
+        return True
 
     @staticmethod
     def _canonical_content(etf_id: str, holdings: list[dict[str, Any]]) -> list[dict[str, Any]]:
@@ -179,22 +300,60 @@ class HoldingsHistoryService:
 
     @staticmethod
     def _write_immutable(path: Path, data: dict[str, Any]) -> None:
+        payload = json.dumps(
+            data,
+            ensure_ascii=False,
+            indent=2,
+            allow_nan=False,
+        ) + "\n"
+
+        path.parent.mkdir(parents=True, exist_ok=True)
+        temporary = path.with_name(
+            f".{path.name}.{uuid4().hex}.tmp"
+        )
+
         try:
-            with path.open("x", encoding="utf-8") as handle:
-                json.dump(data, handle, ensure_ascii=False, indent=2, allow_nan=False)
-                handle.write("\n")
-        except FileExistsError:
-            pass
+            with temporary.open("x", encoding="utf-8") as handle:
+                handle.write(payload)
+                handle.flush()
+                os.fsync(handle.fileno())
+
+            try:
+                os.link(temporary, path)
+            except FileExistsError:
+                existing = json.loads(
+                    path.read_text(encoding="utf-8")
+                )
+                for key in (
+                    "snapshot_id",
+                    "content_sha256",
+                    "etf_id",
+                    "holdings",
+                ):
+                    if existing.get(key) != data.get(key):
+                        raise ValueError(
+                            f"IMMUTABLE_SNAPSHOT_CONFLICT: {path}"
+                        )
+        finally:
+            temporary.unlink(missing_ok=True)
 
     @staticmethod
     def _write_atomic(path: Path, data: dict[str, Any]) -> None:
         path.parent.mkdir(parents=True, exist_ok=True)
         temporary = path.with_name(f".{path.name}.{uuid4().hex}.tmp")
         try:
-            temporary.write_text(
-                json.dumps(data, ensure_ascii=False, indent=2, allow_nan=False) + "\n",
-                encoding="utf-8",
-            )
+            payload = json.dumps(
+                data,
+                ensure_ascii=False,
+                indent=2,
+                allow_nan=False,
+            ) + "\n"
+
+            with temporary.open("x", encoding="utf-8") as handle:
+                handle.write(payload)
+                handle.flush()
+                os.fsync(handle.fileno())
+
             os.replace(temporary, path)
         finally:
             temporary.unlink(missing_ok=True)

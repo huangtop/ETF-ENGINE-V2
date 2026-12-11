@@ -2,7 +2,10 @@ import json
 
 import typer
 
-from etf_engine.pipeline import run as run_pipeline
+from etf_engine.pipeline import (
+    run as run_pipeline, _read_json, _write_json,
+)
+from etf_engine.settings import settings
 from etf_engine.services.build_classifications import build as build_classifications
 from etf_engine.services.data_audit import audit_price_caches
 from etf_engine.services.public_builder import build_public
@@ -44,9 +47,31 @@ def run(
     typer.echo(json.dumps(result, ensure_ascii=False, indent=2))
 
 
+@app.command("recover-local")
+def recover_local():
+    """Recover durable journals without provider requests."""
+    from etf_engine.services.run_integrity import (
+        recover_before_run,
+    )
+
+    result = recover_before_run(settings)
+    typer.echo(json.dumps(result, ensure_ascii=False, indent=2))
+
+
 @app.command("build-public")
 def public():
+    from etf_engine.services.run_integrity import (
+        assert_publication_ready,
+    )
+
+    assert_publication_ready(settings)
     build_public()
+    state_path = settings.state_dir / "last_run.json"
+    if state_path.exists():
+        state = _read_json(state_path, {})
+        state["published"] = True
+        state["publication_stage"] = "validated_local"
+        _write_json(state_path, state)
     typer.echo("Public JSON built")
 
 

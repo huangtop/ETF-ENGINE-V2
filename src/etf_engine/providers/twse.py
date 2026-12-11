@@ -86,6 +86,6 @@ class TWSEPriceProvider(PriceProvider):
         if not rows:
             return pd.DataFrame()
         output = pd.DataFrame(rows).set_index("date").sort_index()
-        output["adj_close"] = output["close"]
+        output["adjustment_status"] = "unadjusted"
         output["source"] = self.name
         return output

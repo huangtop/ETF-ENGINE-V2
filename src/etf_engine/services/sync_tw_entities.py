@@ -15,11 +15,61 @@ def read_json(path: Path, default):
 
 
 def write_json(path: Path, data) -> None:
+    import os
+    from uuid import uuid4
+
+    payload = json.dumps(
+        data,
+        ensure_ascii=False,
+        indent=2,
+        allow_nan=False,
+    ) + "\n"
+
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(
-        json.dumps(data, ensure_ascii=False, indent=2, allow_nan=False) + "\n",
-        encoding="utf-8",
+    temporary = path.with_name(
+        f".{path.name}.{uuid4().hex}.tmp"
     )
+
+    try:
+        with temporary.open("x", encoding="utf-8") as handle:
+            handle.write(payload)
+            handle.flush()
+            os.fsync(handle.fileno())
+
+        os.replace(temporary, path)
+    finally:
+        temporary.unlink(missing_ok=True)
+
+
+
+def validate_official_snapshot(current, official, retired_ids):
+    ids = [row["etf_id"] for row in official]
+    tickers = [row["ticker"] for row in official]
+
+    if len(ids) != len(set(ids)):
+        raise RuntimeError("DUPLICATE_TW_ETF_ID")
+
+    if len(tickers) != len(set(tickers)):
+        raise RuntimeError("DUPLICATE_TW_TICKER")
+
+    if any(not value for value in ids + tickers):
+        raise RuntimeError("INVALID_TW_ETF_IDENTITY")
+
+    previous = {
+        row["etf_id"]
+        for row in current
+        if row.get("listing_market") == "TW"
+        and row.get("active", True)
+        and row["etf_id"] not in retired_ids
+    }
+
+    missing = previous - set(ids)
+
+    if len(missing) > max(5, len(previous) * 0.03):
+        raise RuntimeError(
+            "INCOMPLETE_TW_OFFICIAL_DIRECTORY: "
+            f"{len(missing)} active ETFs missing"
+        )
 
 
 def sync(
@@ -31,9 +81,15 @@ def sync(
     current = read_json(output, [])
     official = fetch_official_tw_entities()
     retired_path = settings.seed_dir / "retired_entities.json"
+    from etf_engine.services.lifecycle_registry import (
+        validate_retirements,
+    )
+
     retired = {
         row["etf_id"]: row
-        for row in read_json(retired_path, [])
+        for row in validate_retirements(
+            read_json(retired_path, [])
+        )
     }
     retired_ids = {
         eid for eid, row in retired.items()
@@ -64,6 +120,10 @@ def sync(
                 row[key] = override[key]
         normalize_tw_metadata(row)
         merged.append(row)
+
+    validate_official_snapshot(
+        current, merged, retired_ids
+    )
 
     tickers = {row["ticker"] for row in merged}
     if "0050" not in tickers:
