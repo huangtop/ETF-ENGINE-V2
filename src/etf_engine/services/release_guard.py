@@ -299,10 +299,18 @@ def validate_candidate(
                 metric_code == "total_return_since_inception"
                 and _is_full_year_replacement(current)
             )
+            invalid_benchmark_correction = (
+                etf_id == "TW-00715L"
+                and metric_code in
+                {"alpha", "beta", "tracking_error"}
+                and current.get("benchmark_symbol") == ""
+                and previous.get("benchmark_symbol") == "0050.TW"
+            )
             if (
                 not _has_metric(current, metric_code)
                 and not short_history_replacement
                 and not full_year_replacement
+                and not invalid_benchmark_correction
             ):
                 errors.append(f"{etf_id}: lost metric {metric_code}")
 

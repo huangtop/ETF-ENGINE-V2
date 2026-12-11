@@ -49,7 +49,7 @@ jobs:
           ETF_HOLDINGS_ROTATION_LIMIT: "${{ inputs.full_refresh && '0' || '40' }}"
         run: python -m etf_engine.cli run --market all
       - name: Save normalized ETF cache
-        if: success()
+        if: ${{ !cancelled() }}
         uses: actions/cache/save@v4
         with:
           path: |

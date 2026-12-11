@@ -687,6 +687,16 @@ def run(
         current_metrics,
         metrics_refreshed,
     )
+    # 00715L previously used 0050.TW as an incorrect benchmark.
+    # Never retain these invalid benchmark-relative metrics.
+    metrics = [
+        row for row in metrics
+        if not (
+            row.get("etf_id") == "TW-00715L"
+            and row.get("metric_code") in
+            {"alpha", "beta", "tracking_error"}
+        )
+    ]
     # Static provider/prospectus metrics are not price-derived and must survive
     # a successful price refresh for the same ETF.
     metrics = _merge_metrics(
