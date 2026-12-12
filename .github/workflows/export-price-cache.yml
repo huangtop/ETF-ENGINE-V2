@@ -32,7 +32,7 @@ jobs:
               raise RuntimeError("INVALID_RUN_ID")
 
           with open(os.environ["GITHUB_OUTPUT"], "a") as f:
-              f.write(f"run_id={run_id}\\n")
+              print(f"run_id={run_id}", file=f)
 
           print("RUN ID:", run_id)
           print("RUN DATE:", state.get("run_date"))
