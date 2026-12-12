@@ -147,6 +147,9 @@ jobs:
       - name: Publish validated ETF data
         run: |
           python -u -m etf_engine.cli build-public
+      - name: Publish validated portfolio recommendations
+        run: |
+          python -u -m etf_engine.portfolio.release
       - name: Commit generated public data
         run: |
           git config user.name "github-actions[bot]"
