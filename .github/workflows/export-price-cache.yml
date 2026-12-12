@@ -1,0 +1,111 @@
+name: Export ETF Price Cache
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Resolve production cache identity
+        id: identity
+        run: |
+          python3 - <<'PYCODE'
+          import json
+          import os
+          from pathlib import Path
+
+          state = json.loads(
+              Path("data/state/last_run.json").read_text()
+          )
+
+          run_id = state.get("run_id")
+
+          if not isinstance(run_id, str) or not run_id:
+              raise RuntimeError("INVALID_RUN_ID")
+
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write(f"run_id={run_id}\\n")
+
+          print("RUN ID:", run_id)
+          print("RUN DATE:", state.get("run_date"))
+          PYCODE
+
+      - name: Remove checkout cache remnants
+        run: |
+          rm -rf data/normalized/prices
+          rm -rf data/normalized/holdings
+
+      - name: Restore exact production cache
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            data/normalized/prices
+            data/normalized/holdings
+          key: etf-normalized-Linux-run-${{ steps.identity.outputs.run_id }}
+          fail-on-cache-miss: true
+
+      - name: Prepare price export
+        run: |
+          python3 - <<'PYCODE'
+          from pathlib import Path
+          import hashlib
+          import json
+          import shutil
+
+          source = Path("data/normalized/prices")
+          output = Path("price-export")
+          output.mkdir()
+
+          files = sorted(source.glob("*.parquet"))
+
+          if not files:
+              raise RuntimeError("EMPTY_PRICE_CACHE")
+
+          shutil.copytree(source, output / "prices")
+          shutil.copy2(
+              "data/state/last_run.json",
+              output / "last_run.json"
+          )
+
+          state = json.loads(
+              (output / "last_run.json").read_text()
+          )
+
+          manifest = {
+              "run_id": state["run_id"],
+              "run_date": state.get("run_date"),
+              "file_count": len(files),
+              "files": {
+                  p.name: hashlib.sha256(
+                      p.read_bytes()
+                  ).hexdigest()
+                  for p in files
+              }
+          }
+
+          (output / "manifest.json").write_text(
+              json.dumps(manifest, indent=2)
+          )
+
+          print("PRICE FILES:", len(files))
+          print("TW:", sum(p.name.startswith("TW-") for p in files))
+          print("US:", sum(p.name.startswith("US-") for p in files))
+          print("EXPORT READY")
+          PYCODE
+
+      - name: Upload price cache artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: etf-price-cache-${{ steps.identity.outputs.run_id }}
+          path: price-export/
+          retention-days: 3
+          if-no-files-found: error
+          compression-level: 0
