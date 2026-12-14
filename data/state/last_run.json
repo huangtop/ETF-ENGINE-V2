@@ -1,16 +1,16 @@
 {
-  "run_id": "7797c57a6e474c06ad1ee927e9aa15e2",
+  "run_id": "5c8272fca33740b684f0e9e83cf541c4",
   "run_date": "2026-12-14",
   "market": "all",
-  "eligible": 1018,
-  "processed": 1018,
-  "prices_succeeded": 950,
+  "eligible": 1019,
+  "processed": 1019,
+  "prices_succeeded": 949,
   "price_batch": {
     "enabled": true,
     "batch_size": 10,
-    "prepared_requests": 1020,
-    "download_calls": 123,
-    "batch_download_calls": 107
+    "prepared_requests": 1021,
+    "download_calls": 109,
+    "batch_download_calls": 106
   },
   "trading_calendar": {
     "loaded": [],
@@ -398,6 +398,7 @@
     "TW-00992A": "2026-12-14",
     "TW-00992B": "2026-12-14",
     "TW-00993A": "2026-12-14",
+    "TW-00993B": "2026-12-14",
     "TW-00994A": "2026-12-14",
     "TW-00995A": "2026-12-14",
     "TW-00996A": "2026-12-14",
@@ -1045,14 +1046,13 @@
     "US-ZDAY": "2026-12-14"
   },
   "benchmark_failures": {},
-  "prices_failed": 66,
-  "prices_cached_fallback": 2,
+  "prices_failed": 67,
+  "prices_cached_fallback": 3,
   "prices_skipped": 0,
   "prices_skipped_cooldown": [],
   "price_cooldown_count": 0,
-  "metrics_refreshed": 932,
+  "metrics_refreshed": 931,
   "metrics_refreshed_ids": [
-    "TW-00401A",
     "TW-00402A",
     "TW-00403A",
     "TW-00404A",
@@ -1987,19 +1987,21 @@
   ],
   "metrics_degraded": {
     "TW-00400A": "price_cached_fallback",
+    "TW-00401A": "price_cached_fallback",
     "TW-00985B": "price_cached_fallback"
   },
   "benchmark_degraded": {
     "00400A.TW": "cached_fallback",
+    "00401A.TW": "cached_fallback",
     "00985B.TW": "cached_fallback"
   },
-  "holdings_failed": 28,
+  "holdings_failed": 29,
   "bootstrap_limit": 30,
-  "bootstrap_attempted": 10,
+  "bootstrap_attempted": 11,
   "bootstrap_ready": 1008,
-  "bootstrap_pending": 10,
+  "bootstrap_pending": 11,
   "metric_rows": 8832,
-  "holdings_synced": 12,
+  "holdings_synced": 11,
   "holdings_no_data": [],
   "holdings_cooldown_count": 0,
   "holdings_rotation_limit": 40,
@@ -2015,54 +2017,53 @@
     "TW-00980D",
     "TW-00981D",
     "TW-00984D",
-    "TW-00687C",
-    "TW-00688L",
-    "TW-00689R",
-    "TW-00693U",
-    "TW-00694B",
-    "TW-00695B",
-    "TW-00696B",
-    "TW-00697B",
-    "TW-00706L",
-    "TW-00707R",
-    "TW-00708L",
-    "TW-00710B",
-    "TW-00711B",
-    "TW-00719B",
-    "TW-00720B",
-    "TW-00722B",
-    "TW-00723B",
-    "TW-00724B",
-    "TW-00980A",
-    "TW-00981A",
-    "TW-00982A",
-    "TW-00982D",
-    "TW-00983A",
-    "TW-00983D",
-    "TW-00984A",
-    "TW-006204",
-    "TW-006205",
-    "TW-006206",
-    "TW-006207",
-    "TW-00625K"
+    "TW-00725B",
+    "TW-00726B",
+    "TW-00727B",
+    "TW-00734B",
+    "TW-00738U",
+    "TW-00740B",
+    "TW-00741B",
+    "TW-00743",
+    "TW-00746B",
+    "TW-00749B",
+    "TW-00750B",
+    "TW-00751B",
+    "TW-00754B",
+    "TW-00755B",
+    "TW-00756B",
+    "TW-00758B",
+    "TW-00759B",
+    "TW-00760B",
+    "TW-00985A",
+    "TW-00985D",
+    "TW-00986A",
+    "TW-00986D",
+    "TW-00987A",
+    "TW-00988A",
+    "TW-00989A",
+    "TW-00631L",
+    "TW-00633L",
+    "TW-00636",
+    "TW-00636K",
+    "TW-00637L"
   ],
   "holdings_updated": [
-    "TW-00980A",
-    "TW-00981A",
-    "TW-00982A",
-    "TW-00982D",
-    "TW-00983A",
-    "TW-00983D",
-    "TW-00984A",
-    "TW-006204",
-    "TW-006205",
-    "TW-006206",
-    "TW-006207",
-    "TW-00625K"
+    "TW-00985A",
+    "TW-00985D",
+    "TW-00986A",
+    "TW-00987A",
+    "TW-00988A",
+    "TW-00989A",
+    "TW-00631L",
+    "TW-00633L",
+    "TW-00636",
+    "TW-00636K",
+    "TW-00637L"
   ],
   "bootstrap_only": false,
-  "published": true,
-  "publication_stage": "validated_local",
+  "published": false,
+  "publication_stage": "update_complete",
   "recovery": {
     "holdings": [],
     "checkpoint": false,
@@ -2081,6 +2082,11 @@
   "errors": [
     {
       "etf_id": "TW-00400A",
+      "stage": "prices_cached_fallback",
+      "error": "CORPORATE_ACTION_REPAIR: Incomplete adjusted price refresh"
+    },
+    {
+      "etf_id": "TW-00401A",
       "stage": "prices_cached_fallback",
       "error": "CORPORATE_ACTION_REPAIR: Incomplete adjusted price refresh"
     },
@@ -2420,6 +2426,11 @@
       "error": "yahoo: YAHOO_PREPARED_FAILURE: YAHOO_EMPTY_RESPONSE: 00866.TW"
     },
     {
+      "etf_id": "TW-00993B",
+      "stage": "prices",
+      "error": "yahoo: YAHOO_PREPARED_FAILURE: YAHOO_EMPTY_RESPONSE: 00993B.TWO"
+    },
+    {
       "etf_id": "TW-00411A",
       "stage": "holdings",
       "error": "ishares: 'TW-00411A'; vaneck: 'TW-00411A'; yahoo: No Fund data found."
@@ -2470,101 +2481,106 @@
       "error": "ishares: 'TW-00984D'; vaneck: 'TW-00984D'"
     },
     {
-      "etf_id": "TW-00687C",
+      "etf_id": "TW-00725B",
       "stage": "holdings",
-      "error": "ishares: 'TW-00687C'; vaneck: 'TW-00687C'"
+      "error": "ishares: 'TW-00725B'; vaneck: 'TW-00725B'"
     },
     {
-      "etf_id": "TW-00688L",
+      "etf_id": "TW-00726B",
       "stage": "holdings",
-      "error": "ishares: 'TW-00688L'; vaneck: 'TW-00688L'"
+      "error": "ishares: 'TW-00726B'; vaneck: 'TW-00726B'"
     },
     {
-      "etf_id": "TW-00689R",
+      "etf_id": "TW-00727B",
       "stage": "holdings",
-      "error": "ishares: 'TW-00689R'; vaneck: 'TW-00689R'"
+      "error": "ishares: 'TW-00727B'; vaneck: 'TW-00727B'"
     },
     {
-      "etf_id": "TW-00693U",
+      "etf_id": "TW-00734B",
       "stage": "holdings",
-      "error": "ishares: 'TW-00693U'; vaneck: 'TW-00693U'"
+      "error": "ishares: 'TW-00734B'; vaneck: 'TW-00734B'"
     },
     {
-      "etf_id": "TW-00694B",
+      "etf_id": "TW-00738U",
       "stage": "holdings",
-      "error": "ishares: 'TW-00694B'; vaneck: 'TW-00694B'"
+      "error": "ishares: 'TW-00738U'; vaneck: 'TW-00738U'"
     },
     {
-      "etf_id": "TW-00695B",
+      "etf_id": "TW-00740B",
       "stage": "holdings",
-      "error": "ishares: 'TW-00695B'; vaneck: 'TW-00695B'"
+      "error": "ishares: 'TW-00740B'; vaneck: 'TW-00740B'"
     },
     {
-      "etf_id": "TW-00696B",
+      "etf_id": "TW-00741B",
       "stage": "holdings",
-      "error": "ishares: 'TW-00696B'; vaneck: 'TW-00696B'"
+      "error": "ishares: 'TW-00741B'; vaneck: 'TW-00741B'"
     },
     {
-      "etf_id": "TW-00697B",
+      "etf_id": "TW-00743",
       "stage": "holdings",
-      "error": "ishares: 'TW-00697B'; vaneck: 'TW-00697B'"
+      "error": "ishares: 'TW-00743'; vaneck: 'TW-00743'; yahoo: HTTP Error 404: "
     },
     {
-      "etf_id": "TW-00706L",
+      "etf_id": "TW-00746B",
       "stage": "holdings",
-      "error": "ishares: 'TW-00706L'; vaneck: 'TW-00706L'"
+      "error": "ishares: 'TW-00746B'; vaneck: 'TW-00746B'"
     },
     {
-      "etf_id": "TW-00707R",
+      "etf_id": "TW-00749B",
       "stage": "holdings",
-      "error": "ishares: 'TW-00707R'; vaneck: 'TW-00707R'"
+      "error": "ishares: 'TW-00749B'; vaneck: 'TW-00749B'"
     },
     {
-      "etf_id": "TW-00708L",
+      "etf_id": "TW-00750B",
       "stage": "holdings",
-      "error": "ishares: 'TW-00708L'; vaneck: 'TW-00708L'"
+      "error": "ishares: 'TW-00750B'; vaneck: 'TW-00750B'"
     },
     {
-      "etf_id": "TW-00710B",
+      "etf_id": "TW-00751B",
       "stage": "holdings",
-      "error": "ishares: 'TW-00710B'; vaneck: 'TW-00710B'"
+      "error": "ishares: 'TW-00751B'; vaneck: 'TW-00751B'"
     },
     {
-      "etf_id": "TW-00711B",
+      "etf_id": "TW-00754B",
       "stage": "holdings",
-      "error": "ishares: 'TW-00711B'; vaneck: 'TW-00711B'"
+      "error": "ishares: 'TW-00754B'; vaneck: 'TW-00754B'"
     },
     {
-      "etf_id": "TW-00719B",
+      "etf_id": "TW-00755B",
       "stage": "holdings",
-      "error": "ishares: 'TW-00719B'; vaneck: 'TW-00719B'"
+      "error": "ishares: 'TW-00755B'; vaneck: 'TW-00755B'"
     },
     {
-      "etf_id": "TW-00720B",
+      "etf_id": "TW-00756B",
       "stage": "holdings",
-      "error": "ishares: 'TW-00720B'; vaneck: 'TW-00720B'"
+      "error": "ishares: 'TW-00756B'; vaneck: 'TW-00756B'"
     },
     {
-      "etf_id": "TW-00722B",
+      "etf_id": "TW-00758B",
       "stage": "holdings",
-      "error": "ishares: 'TW-00722B'; vaneck: 'TW-00722B'"
+      "error": "ishares: 'TW-00758B'; vaneck: 'TW-00758B'"
     },
     {
-      "etf_id": "TW-00723B",
+      "etf_id": "TW-00759B",
       "stage": "holdings",
-      "error": "ishares: 'TW-00723B'; vaneck: 'TW-00723B'"
+      "error": "ishares: 'TW-00759B'; vaneck: 'TW-00759B'"
     },
     {
-      "etf_id": "TW-00724B",
+      "etf_id": "TW-00760B",
       "stage": "holdings",
-      "error": "ishares: 'TW-00724B'; vaneck: 'TW-00724B'"
+      "error": "ishares: 'TW-00760B'; vaneck: 'TW-00760B'"
+    },
+    {
+      "etf_id": "TW-00986D",
+      "stage": "holdings",
+      "error": "ishares: 'TW-00986D'; vaneck: 'TW-00986D'"
     }
   ],
   "holdings_coverage": {
     "TW": {
-      "total": 381,
+      "total": 382,
       "with_holdings": 213,
-      "empty": 168,
+      "empty": 169,
       "empty_ids": [
         "TW-00411A",
         "TW-00412A",
@@ -2733,9 +2749,10 @@
         "TW-00989B",
         "TW-00990B",
         "TW-00991B",
-        "TW-00992B"
+        "TW-00992B",
+        "TW-00993B"
       ],
-      "coverage_pct": 55.91
+      "coverage_pct": 55.76
     },
     "US": {
       "total": 637,
@@ -2871,5 +2888,5 @@
       "coverage_pct": 80.38
     }
   },
-  "holdings_sync_rate_pct": 30.0
+  "holdings_sync_rate_pct": 27.5
 }
