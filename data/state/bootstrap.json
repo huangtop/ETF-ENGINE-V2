@@ -55,12 +55,12 @@
   "updated_at": "2026-12-15",
   "cursor_by_market": {
     "all": "TW-00866",
-    "TW": "TW-00993B",
+    "TW": "TW-00866",
     "US": "US-PRAM"
   },
   "holdings_cursor_by_market": {
     "US": "US-SCHX",
-    "TW": "TW-00706L",
+    "TW": "TW-00730",
     "all": "TW-00992B"
   },
   "strict_price_cursor": {
@@ -70,18 +70,18 @@
     "all": {
       "missing": {
         "priority": "TW-00984D",
-        "normal": "TW-00786B"
+        "normal": "TW-00852L"
       },
       "populated": {
-        "priority": "TW-00996A",
-        "normal": "TW-00645"
+        "priority": "US-ARKK",
+        "normal": "TW-00657K"
       }
     }
   },
   "market": "all",
   "limit": 30,
   "eligible": 1020,
-  "cached_before": 1008,
+  "cached_before": 1010,
   "attempted_new": [
     "TW-0054",
     "TW-0058",
@@ -92,9 +92,7 @@
     "TW-00766L",
     "TW-00767",
     "TW-00774C",
-    "TW-00866",
-    "TW-00993B",
-    "US-JBAI"
+    "TW-00866"
   ],
   "ready_after": 1010,
   "pending_after": 10
