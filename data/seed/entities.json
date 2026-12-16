@@ -11451,20 +11451,19 @@
     "etf_id": "US-FIVG",
     "ticker": "FIVG",
     "quote_symbol": "FIVG",
-    "name": "Defiance Next Gen Connectivity ETF",
+    "name": "Corgi Bloomberg 500 Growth ETF",
     "short_name": "FIVG",
     "listing_market": "US",
-    "listing_exchange": "NYSE/NASDAQ",
+    "listing_exchange": "Cboe BZX",
     "currency": "USD",
     "benchmark_symbol": "SPY",
     "benchmark_name": "S&P 500 ETF",
     "issuer": "Defiance Next Gen Connectivity",
     "asset_class": "equity",
     "is_thematic": true,
-    "active": false,
-    "product_status": "directory_inactive",
-    "management_style": "passive",
-    "official_missing_since": "2026-12-10"
+    "active": true,
+    "product_status": "active",
+    "management_style": "passive"
   },
   {
     "etf_id": "US-FLAG",
@@ -18413,5 +18412,20 @@
     "active": true,
     "product_status": "active",
     "first_seen_at": "2026-11-17"
+  },
+  {
+    "etf_id": "US-ISEM",
+    "ticker": "ISEM",
+    "quote_symbol": "ISEM",
+    "name": "IncomeQ Semiconductor Premium Income ETF",
+    "short_name": "ISEM",
+    "listing_market": "US",
+    "listing_exchange": "Cboe BZX",
+    "currency": "USD",
+    "benchmark_symbol": "SPY",
+    "benchmark_name": "Pending research",
+    "active": true,
+    "product_status": "active",
+    "first_seen_at": "2026-12-16"
   }
 ]
