@@ -5,6 +5,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from uuid import uuid4
 
+import numpy as np
 import pandas as pd
 
 from etf_engine.repository import SeedRepository, PriceRepository
@@ -39,6 +40,13 @@ def write_json(path: Path, data):
         return
 
     path.write_text(content, encoding="utf-8")
+
+
+from etf_engine.services.performance_public import build_close_history_1y
+from etf_engine.services.performance_public import (
+    build_public_performance,
+    performance_summary,
+)
 
 
 def _market_summary(item: dict) -> dict:
@@ -93,6 +101,10 @@ def _market_summary(item: dict) -> dict:
                     "unit": "percent",
                 }
     summary["metrics"] = metrics
+    if "performance" in item:
+        summary["performance"] = performance_summary(
+            item["performance"]
+        )
     return summary
 
 
@@ -349,9 +361,15 @@ def _render_public(
             series = series.dropna()
 
             if len(series):
+                quote = frame["close"].reindex(series.index)
+                quote_value = float(quote.iloc[-1])
+
+                if not np.isfinite(quote_value) or quote_value <= 0:
+                    raise ValueError(f"INVALID_LATEST_CLOSE:{etf_id}")
+
                 fresh_latest_price = {
                     "date": str(series.index[-1].date()),
-                    "value": round(float(series.iloc[-1]), 4),
+                    "value": round(quote_value, 4),
                     "currency": entity["currency"],
                 }
 
@@ -480,6 +498,16 @@ def _render_public(
             ),
         }
 
+        item["performance"] = build_public_performance(
+            frame,
+            latest_price,
+            last_run,
+            etf_id,
+        )
+
+        item["close_history_1y"] = build_close_history_1y(
+            frame, latest_price, item["performance"]
+        )
         payload.append(item)
         write_json(target_dir / "etf" / f"{etf_id}.json", item)
 

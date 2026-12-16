@@ -659,7 +659,11 @@ def test_public_builder_exposes_ready_pending_and_failed(tmp_path, monkeypatch):
             return []
 
     ready_prices = pd.DataFrame(
-        {"adj_close": [100.0, 101.0]},
+        {
+            "close": [102.0, 103.0],
+            "adj_close": [100.0, 101.0],
+            "source": ["yahoo", "yahoo"],
+        },
         index=pd.date_range("2026-07-28", periods=2),
     )
 
