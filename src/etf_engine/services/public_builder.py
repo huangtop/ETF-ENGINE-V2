@@ -657,6 +657,70 @@ def build_public(
 
         validate_public_quality(candidate_dir)
 
+        # Preserve the independent quarterly portfolio snapshot.
+        from etf_engine.portfolio.publisher import validate_payload
+        from etf_engine.portfolio.release import (
+            make_descriptor,
+            read_json,
+            read_quarterly_snapshot,
+            snapshot_descriptor,
+        )
+        from etf_engine.portfolio.publisher import atomic_write_json
+
+        old_portfolio = (
+            public_dir / "portfolio/recommendations.json"
+        )
+
+        if old_portfolio.exists():
+            old_api = read_json(public_dir / "api_manifest.json")
+            old_payload = read_json(old_portfolio)
+
+            validate_payload(old_payload)
+
+            old_descriptor = make_descriptor(
+                public_dir, old_payload
+            )
+
+            if old_api.get("portfolio_recommendations") != old_descriptor:
+                raise ValueError("INVALID_BASELINE_PORTFOLIO_DESCRIPTOR")
+
+            new_portfolio = (
+                candidate_dir / "portfolio/recommendations.json"
+            )
+
+            new_portfolio.parent.mkdir(
+                parents=True, exist_ok=True
+            )
+
+            shutil.copy2(old_portfolio, new_portfolio)
+
+            candidate_api_path = candidate_dir / "api_manifest.json"
+            candidate_api = read_json(candidate_api_path)
+
+            candidate_api["portfolio_recommendations"] = (
+                make_descriptor(candidate_dir, old_payload)
+            )
+
+            snapshot = read_quarterly_snapshot(
+                public_dir, old_api
+            )
+
+            if snapshot is not None:
+                old_snapshot = (
+                    public_dir / "portfolio/quarterly_snapshot.json"
+                )
+                new_snapshot = (
+                    candidate_dir / "portfolio/quarterly_snapshot.json"
+                )
+
+                shutil.copy2(old_snapshot, new_snapshot)
+
+                candidate_api["portfolio_quarterly_snapshot"] = (
+                    snapshot_descriptor(candidate_dir, snapshot)
+                )
+
+            atomic_write_json(candidate_api_path, candidate_api)
+
         promote_candidate(public_dir, candidate_dir)
         return validation
     finally:

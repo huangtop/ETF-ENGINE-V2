@@ -6,6 +6,10 @@ on:
         description: "Retry publication from saved update results"
         type: boolean
         default: false
+      portfolio_refresh:
+        description: "Force portfolio reoptimization"
+        type: boolean
+        default: false
       full_refresh:
         description: "Refresh all ETF prices and holdings"
         type: boolean
@@ -147,7 +151,9 @@ jobs:
       - name: Publish validated ETF data
         run: |
           python -u -m etf_engine.cli build-public
-      - name: Publish validated portfolio recommendations
+      - name: Publish or retain quarterly portfolio recommendations
+        env:
+          ETF_PORTFOLIO_FORCE_REFRESH: "${{ inputs.portfolio_refresh && '1' || '0' }}"
         run: |
           python -u -m etf_engine.portfolio.release
       - name: Commit generated public data

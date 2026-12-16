@@ -5,7 +5,7 @@ from etf_engine.models import ETFEntity
 
 
 def test_research_profiles_reference_existing_us_universe():
-    root = Path(__file__).resolve().parents[1]
+    root = Path(__file__).resolve().parents[2]
     entities = json.loads((root / "data" / "seed" / "entities.json").read_text())
     profiles = json.loads((root / "data" / "seed" / "research_profiles.json").read_text())
     us_ids = {row["etf_id"] for row in entities if row.get("listing_market") == "US"}
@@ -107,7 +107,7 @@ def test_research_profiles_reference_existing_us_universe():
 
 
 def test_required_research_control_points_are_defined():
-    root = Path(__file__).resolve().parents[1]
+    root = Path(__file__).resolve().parents[2]
     profiles = json.loads((root / "data" / "seed" / "research_profiles.json").read_text())
     by_id = {row["etf_id"]: row for row in profiles}
 
@@ -121,7 +121,7 @@ def test_required_research_control_points_are_defined():
 
 
 def test_new_products_keep_original_universe_and_lifecycle_metadata():
-    root = Path(__file__).resolve().parents[1]
+    root = Path(__file__).resolve().parents[2]
     entities = json.loads((root / "data" / "seed" / "entities.json").read_text())
     by_id = {row["etf_id"]: row for row in entities}
     added = {

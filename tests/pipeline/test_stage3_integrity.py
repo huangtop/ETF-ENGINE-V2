@@ -6,7 +6,7 @@ import pytest
 from etf_engine.pipeline import benchmark_cache_id
 from etf_engine.services.price_service import PriceService
 
-from test_engine_hardening_contract import (
+from tests.prices.test_engine_hardening_contract import (
     MemoryRepo,
     FakeProvider,
     entity,

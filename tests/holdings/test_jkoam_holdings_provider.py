@@ -14,7 +14,7 @@ from etf_engine.services.holding_service import overlap
 @pytest.fixture
 def payload():
     path = (
-        Path(__file__).parent
+        Path(__file__).resolve().parents[1]
         / "fixtures"
         / "jkoam_00715l.json"
     )

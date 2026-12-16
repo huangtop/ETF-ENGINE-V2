@@ -8,7 +8,7 @@ from etf_engine.providers.yahoo import YahooPriceProvider
 from etf_engine.services.price_batch import PriceBatch
 from etf_engine.services.provider_health import ProviderCircuitBreaker
 
-from test_engine_hardening_contract import (
+from tests.prices.test_engine_hardening_contract import (
     MemoryRepo,
     FakeProvider,
     entity,

@@ -8,7 +8,7 @@ from etf_engine import pipeline
 from etf_engine.services.holding_service import (
     HoldingSyncResult,
 )
-from test_pipeline_bootstrap import entity
+from tests.pipeline.test_pipeline_bootstrap import entity
 
 
 @pytest.mark.parametrize(

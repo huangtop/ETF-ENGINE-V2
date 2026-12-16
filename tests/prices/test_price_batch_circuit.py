@@ -10,7 +10,7 @@ from etf_engine.services.price_batch import (
 )
 from etf_engine.services.price_service import PriceService
 
-from test_price_batch import START, END, frame
+from tests.prices.test_price_batch import START, END, frame
 
 
 class CircuitSpy:
