@@ -8126,7 +8126,8 @@
     "product_structure": "standard",
     "asset_class": "fixed_income",
     "include_in_ranking": true,
-    "official_source": "tpex"
+    "official_source": "tpex",
+    "official_missing_since": "2026-12-17"
   },
   {
     "etf_id": "TW-00986D",
@@ -11590,6 +11591,21 @@
     "first_seen_at": "2026-11-02"
   },
   {
+    "etf_id": "US-FYEG",
+    "ticker": "FYEG",
+    "quote_symbol": "FYEG",
+    "name": "Fidelity Yield Enhanced Gold ETF",
+    "short_name": "FYEG",
+    "listing_market": "US",
+    "listing_exchange": "Cboe BZX",
+    "currency": "USD",
+    "benchmark_symbol": "SPY",
+    "benchmark_name": "Pending research",
+    "active": true,
+    "product_status": "active",
+    "first_seen_at": "2026-12-17"
+  },
+  {
     "etf_id": "US-GCPU",
     "ticker": "GCPU",
     "quote_symbol": "GCPU",
@@ -12822,6 +12838,21 @@
     "active": true,
     "product_status": "active",
     "first_seen_at": "2026-11-02"
+  },
+  {
+    "etf_id": "US-JEMP",
+    "ticker": "JEMP",
+    "quote_symbol": "JEMP",
+    "name": "JOHCM Emerging Markets ETF",
+    "short_name": "JEMP",
+    "listing_market": "US",
+    "listing_exchange": "NYSE",
+    "currency": "USD",
+    "benchmark_symbol": "SPY",
+    "benchmark_name": "Pending research",
+    "active": true,
+    "product_status": "active",
+    "first_seen_at": "2026-12-17"
   },
   {
     "etf_id": "US-JEPI",
@@ -17759,6 +17790,21 @@
     "management_style": "passive"
   },
   {
+    "etf_id": "US-WAGI",
+    "ticker": "WAGI",
+    "quote_symbol": "WAGI",
+    "name": "WisdomTree AI Infrastructure Fund",
+    "short_name": "WAGI",
+    "listing_market": "US",
+    "listing_exchange": "Cboe BZX",
+    "currency": "USD",
+    "benchmark_symbol": "SPY",
+    "benchmark_name": "Pending research",
+    "active": true,
+    "product_status": "active",
+    "first_seen_at": "2026-12-17"
+  },
+  {
     "etf_id": "US-WAR",
     "ticker": "WAR",
     "quote_symbol": "WAR",
@@ -18429,50 +18475,5 @@
     "active": true,
     "product_status": "active",
     "first_seen_at": "2026-11-17"
-  },
-  {
-    "etf_id": "US-WAGI",
-    "ticker": "WAGI",
-    "quote_symbol": "WAGI",
-    "name": "WisdomTree AI Infrastructure Fund",
-    "short_name": "WAGI",
-    "listing_market": "US",
-    "listing_exchange": "Cboe BZX",
-    "currency": "USD",
-    "benchmark_symbol": "SPY",
-    "benchmark_name": "Pending research",
-    "active": true,
-    "product_status": "active",
-    "first_seen_at": "2026-12-17"
-  },
-  {
-    "etf_id": "US-JEMP",
-    "ticker": "JEMP",
-    "quote_symbol": "JEMP",
-    "name": "JOHCM Emerging Markets ETF",
-    "short_name": "JEMP",
-    "listing_market": "US",
-    "listing_exchange": "NYSE",
-    "currency": "USD",
-    "benchmark_symbol": "SPY",
-    "benchmark_name": "Pending research",
-    "active": true,
-    "product_status": "active",
-    "first_seen_at": "2026-12-17"
-  },
-  {
-    "etf_id": "US-FYEG",
-    "ticker": "FYEG",
-    "quote_symbol": "FYEG",
-    "name": "Fidelity Yield Enhanced Gold ETF",
-    "short_name": "FYEG",
-    "listing_market": "US",
-    "listing_exchange": "Cboe BZX",
-    "currency": "USD",
-    "benchmark_symbol": "SPY",
-    "benchmark_name": "Pending research",
-    "active": true,
-    "product_status": "active",
-    "first_seen_at": "2026-12-17"
   }
 ]
