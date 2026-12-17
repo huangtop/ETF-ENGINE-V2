@@ -9470,7 +9470,8 @@
     "benchmark_name": "Pending research",
     "active": true,
     "product_status": "active",
-    "first_seen_at": "2026-11-02"
+    "first_seen_at": "2026-11-02",
+    "official_missing_since": "2026-12-17"
   },
   {
     "etf_id": "US-CAPA",
@@ -11670,7 +11671,7 @@
     "name": "Goldman Sachs MarketBeta Russell 1000 Growth Equity ETF",
     "short_name": "GGUS",
     "listing_market": "US",
-    "listing_exchange": "NYSE Arca",
+    "listing_exchange": "F",
     "currency": "USD",
     "benchmark_symbol": "SPY",
     "benchmark_name": "Pending research",
@@ -11763,7 +11764,7 @@
     "name": "Goldman Sachs MarketBeta Russell 1000 Value Equity ETF",
     "short_name": "GVUS",
     "listing_market": "US",
-    "listing_exchange": "NYSE Arca",
+    "listing_exchange": "F",
     "currency": "USD",
     "benchmark_symbol": "SPY",
     "benchmark_name": "Pending research",
@@ -17198,7 +17199,8 @@
     "benchmark_name": "Pending research",
     "active": true,
     "product_status": "active",
-    "first_seen_at": "2026-11-02"
+    "first_seen_at": "2026-11-02",
+    "official_missing_since": "2026-12-17"
   },
   {
     "etf_id": "US-VB",
@@ -18427,5 +18429,50 @@
     "active": true,
     "product_status": "active",
     "first_seen_at": "2026-11-17"
+  },
+  {
+    "etf_id": "US-WAGI",
+    "ticker": "WAGI",
+    "quote_symbol": "WAGI",
+    "name": "WisdomTree AI Infrastructure Fund",
+    "short_name": "WAGI",
+    "listing_market": "US",
+    "listing_exchange": "Cboe BZX",
+    "currency": "USD",
+    "benchmark_symbol": "SPY",
+    "benchmark_name": "Pending research",
+    "active": true,
+    "product_status": "active",
+    "first_seen_at": "2026-12-17"
+  },
+  {
+    "etf_id": "US-JEMP",
+    "ticker": "JEMP",
+    "quote_symbol": "JEMP",
+    "name": "JOHCM Emerging Markets ETF",
+    "short_name": "JEMP",
+    "listing_market": "US",
+    "listing_exchange": "NYSE",
+    "currency": "USD",
+    "benchmark_symbol": "SPY",
+    "benchmark_name": "Pending research",
+    "active": true,
+    "product_status": "active",
+    "first_seen_at": "2026-12-17"
+  },
+  {
+    "etf_id": "US-FYEG",
+    "ticker": "FYEG",
+    "quote_symbol": "FYEG",
+    "name": "Fidelity Yield Enhanced Gold ETF",
+    "short_name": "FYEG",
+    "listing_market": "US",
+    "listing_exchange": "Cboe BZX",
+    "currency": "USD",
+    "benchmark_symbol": "SPY",
+    "benchmark_name": "Pending research",
+    "active": true,
+    "product_status": "active",
+    "first_seen_at": "2026-12-17"
   }
 ]

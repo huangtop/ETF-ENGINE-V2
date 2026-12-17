@@ -49,10 +49,25 @@
       "count": 3,
       "last_empty": "2026-12-15",
       "until": "2026-12-18"
+    },
+    "US-FYEG": {
+      "count": 1,
+      "last_empty": "2026-12-17",
+      "until": null
+    },
+    "US-JEMP": {
+      "count": 1,
+      "last_empty": "2026-12-17",
+      "until": null
+    },
+    "US-WAGI": {
+      "count": 1,
+      "last_empty": "2026-12-17",
+      "until": null
     }
   },
   "holdings_cooldown": {},
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-17",
   "cursor_by_market": {
     "all": "TW-00866",
     "TW": "TW-00866",
@@ -60,7 +75,7 @@
   },
   "holdings_cursor_by_market": {
     "US": "US-SCHX",
-    "TW": "TW-00778B",
+    "TW": "TW-00842B",
     "all": "TW-00992B"
   },
   "strict_price_cursor": {
@@ -70,17 +85,17 @@
     "all": {
       "missing": {
         "priority": "TW-00984D",
-        "normal": "TW-00982B"
+        "normal": "US-AIBN"
       },
       "populated": {
-        "priority": "US-LYTE",
-        "normal": "TW-00701"
+        "priority": "US-SMH",
+        "normal": "TW-00713"
       }
     }
   },
   "market": "all",
   "limit": 30,
-  "eligible": 1022,
+  "eligible": 1025,
   "cached_before": 1012,
   "attempted_new": [
     "TW-0054",
@@ -92,8 +107,11 @@
     "TW-00766L",
     "TW-00767",
     "TW-00774C",
-    "TW-00866"
+    "TW-00866",
+    "US-FYEG",
+    "US-JEMP",
+    "US-WAGI"
   ],
   "ready_after": 1012,
-  "pending_after": 10
+  "pending_after": 13
 }
