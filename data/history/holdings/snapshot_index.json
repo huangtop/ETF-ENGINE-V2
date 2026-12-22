@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-22T10:35:07.128775Z",
+  "updated_at": "2026-12-22T22:30:34.140997Z",
   "etfs": {
     "TW-00400A": {
       "current": "20261019-123ff3889e38",
@@ -60,12 +60,6 @@
       "current": "20261218-c9d63f2ea60c",
       "previous": "20261211-160924b2b18b",
       "snapshots": [
-        {
-          "snapshot_id": "20260922-2264b5c472d1",
-          "observed_at": "2026-09-22T10:46:16.122097Z",
-          "content_sha256": "2264b5c472d15be6142a4dea75ac5e52ea0cb87c59a8d0938c98b83c4cd63b3c",
-          "path": "snapshots/20260922-2264b5c472d1.json"
-        },
         {
           "snapshot_id": "20260923-bc74d12a00d9",
           "observed_at": "2026-09-23T10:46:38.683793Z",
@@ -2095,12 +2089,6 @@
       "previous": "20261214-5de5a7bb0936",
       "snapshots": [
         {
-          "snapshot_id": "20260922-9b83f654d7e6",
-          "observed_at": "2026-09-22T10:46:22.756286Z",
-          "content_sha256": "9b83f654d7e686ecbd11c5107e77c7302a8f577918fa7edcf35ba1d3e044ee92",
-          "path": "snapshots/20260922-9b83f654d7e6.json"
-        },
-        {
           "snapshot_id": "20260923-9d341daf292d",
           "observed_at": "2026-09-23T10:46:50.534703Z",
           "content_sha256": "9d341daf292dacf549c1fb6e73da6b75dbfa787ad2fe6bb07f9f3a81b182030d",
@@ -2454,12 +2442,6 @@
       "current": "20261221-6341b9b962ad",
       "previous": "20261214-d361b6c41879",
       "snapshots": [
-        {
-          "snapshot_id": "20260922-b19ebcf4d3b4",
-          "observed_at": "2026-09-22T10:46:23.336771Z",
-          "content_sha256": "b19ebcf4d3b4b83cdd7696b42bb57a122867efa84a5c5bff4cea361a26cecbab",
-          "path": "snapshots/20260922-b19ebcf4d3b4.json"
-        },
         {
           "snapshot_id": "20260923-39e80d91c9e6",
           "observed_at": "2026-09-23T10:46:52.204886Z",
@@ -2863,12 +2845,6 @@
       "previous": "20261214-ae22f47ac0dc",
       "snapshots": [
         {
-          "snapshot_id": "20260922-7ec6e96ff720",
-          "observed_at": "2026-09-22T10:46:24.481153Z",
-          "content_sha256": "7ec6e96ff720328cad9ec9f0375ebe4e897567eaf8ead77c7c2e9ca14151a5b1",
-          "path": "snapshots/20260922-7ec6e96ff720.json"
-        },
-        {
           "snapshot_id": "20260923-4a218aae5169",
           "observed_at": "2026-09-23T10:46:53.380774Z",
           "content_sha256": "4a218aae51691b86d6e16f7abd396a3c123fff1d6517acbf1a61ed33c02c14c6",
@@ -3241,12 +3217,6 @@
       "previous": "20261214-9179af74d7fd",
       "snapshots": [
         {
-          "snapshot_id": "20260922-f4665bdcf3e9",
-          "observed_at": "2026-09-22T10:46:25.555256Z",
-          "content_sha256": "f4665bdcf3e938b7d9a865d19a0389d994955a53ae39246676b0069ae62a1f74",
-          "path": "snapshots/20260922-f4665bdcf3e9.json"
-        },
-        {
           "snapshot_id": "20260923-255e55c55aa5",
           "observed_at": "2026-09-23T10:46:54.452518Z",
           "content_sha256": "255e55c55aa5118d7efbd56e827e8b9c0976db0886dd3689c22f098d71ea8a41",
@@ -3618,12 +3588,6 @@
       "current": "20261222-3b9727b5f8a5",
       "previous": "20261215-c9031bcc616e",
       "snapshots": [
-        {
-          "snapshot_id": "20260922-7b40d4a15aa1",
-          "observed_at": "2026-09-22T10:46:29.182085Z",
-          "content_sha256": "7b40d4a15aa198fe0b1e95a7da83ec65de31123f141652502041f9b1bea9ee5b",
-          "path": "snapshots/20260922-7b40d4a15aa1.json"
-        },
         {
           "snapshot_id": "20260923-5e7cfb0e26a0",
           "observed_at": "2026-09-23T10:46:57.856575Z",
@@ -6852,12 +6816,6 @@
       "current": "20261215-4b1dba20077d",
       "previous": "20261211-980b0b76e825",
       "snapshots": [
-        {
-          "snapshot_id": "20260922-8ccaa24fcb05",
-          "observed_at": "2026-09-22T10:46:30.511148Z",
-          "content_sha256": "8ccaa24fcb05e0ff6b91c0457ea9fb674ebb0a01e7ef5499b9abda65e570aa25",
-          "path": "snapshots/20260922-8ccaa24fcb05.json"
-        },
         {
           "snapshot_id": "20260923-192e18eb4359",
           "observed_at": "2026-09-23T10:47:00.115223Z",
@@ -19313,6 +19271,18 @@
           "observed_at": "2026-12-11T10:52:43.421928Z",
           "content_sha256": "fc1373c390458039e2dfffd95d669c2496f715067277ee3fa36eca9c9dc11e6b",
           "path": "snapshots/20261211-fc1373c39045.json"
+        }
+      ]
+    },
+    "US-WBEM": {
+      "current": "20261222-2781f1f3ab14",
+      "previous": null,
+      "snapshots": [
+        {
+          "snapshot_id": "20261222-2781f1f3ab14",
+          "observed_at": "2026-12-22T22:30:23.708070Z",
+          "content_sha256": "2781f1f3ab145734aba66df7325923e7a4ea663d8d26905254c56801d7a14576",
+          "path": "snapshots/20261222-2781f1f3ab14.json"
         }
       ]
     }
