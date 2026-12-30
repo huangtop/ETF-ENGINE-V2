@@ -1,5 +1,5 @@
 {
-  "run_id": "c109a1a12b464dfd9a1fd7234bb5abfe",
+  "run_id": "b9cbee0d4715488db483d9be3dc17177",
   "run_date": "2026-12-30",
   "market": "all",
   "eligible": 1023,
@@ -9,7 +9,7 @@
     "enabled": true,
     "batch_size": 10,
     "prepared_requests": 1015,
-    "download_calls": 191,
+    "download_calls": 174,
     "batch_download_calls": 112
   },
   "trading_calendar": {
@@ -1056,7 +1056,7 @@
     "TW-00866"
   ],
   "price_cooldown_count": 10,
-  "metrics_refreshed": 882,
+  "metrics_refreshed": 883,
   "metrics_refreshed_ids": [
     "TW-00402A",
     "TW-00403A",
@@ -1318,6 +1318,7 @@
     "US-ACHP",
     "US-AFEM",
     "US-AGG",
+    "US-AGII",
     "US-AGIQ",
     "US-AIBF",
     "US-AIBN",
@@ -2074,7 +2075,7 @@
   "bootstrap_attempted": 10,
   "bootstrap_ready": 1013,
   "bootstrap_pending": 10,
-  "metric_rows": 8932,
+  "metric_rows": 8940,
   "holdings_synced": 12,
   "holdings_no_data": [],
   "holdings_cooldown_count": 0,
@@ -2091,54 +2092,54 @@
     "TW-00980D",
     "TW-00981D",
     "TW-00984D",
-    "US-CPSM",
-    "US-CPSN",
-    "US-CPSO",
-    "US-CPSP",
-    "US-CPSR",
-    "US-CPST",
-    "US-CPSU",
-    "US-CPSY",
-    "US-CWEM",
-    "US-DECP",
-    "US-DINK",
-    "US-DQJN",
-    "US-DQSE",
-    "US-EAPR",
-    "US-EBND",
-    "US-EBUF",
-    "US-EJAN",
-    "US-EJUL",
-    "TW-00994A",
-    "TW-00995A",
-    "TW-00996A",
-    "TW-00997A",
-    "TW-00998A",
-    "TW-00999A",
-    "US-AIEQ",
-    "TW-00954",
-    "TW-00955",
-    "TW-00956",
-    "TW-00960",
-    "TW-00961"
+    "US-ELD",
+    "US-EMBD",
+    "US-EMBX",
+    "US-EMFI",
+    "US-EMHC",
+    "US-EOCT",
+    "US-FEBP",
+    "US-FYEG",
+    "US-GLD",
+    "US-IAU",
+    "US-IQEE",
+    "US-ISEM",
+    "US-IVEA",
+    "US-JANP",
+    "US-JBAI",
+    "US-JEMB",
+    "US-JEMP",
+    "US-JULP",
+    "US-ALAI",
+    "US-ARKG",
+    "US-ARKK",
+    "US-ARKQ",
+    "US-ARKX",
+    "US-BAI",
+    "US-BOTZ",
+    "TW-00962",
+    "TW-00963",
+    "TW-00964",
+    "TW-00965",
+    "TW-00971"
   ],
   "holdings_updated": [
-    "TW-00994A",
-    "TW-00995A",
-    "TW-00996A",
-    "TW-00997A",
-    "TW-00998A",
-    "TW-00999A",
-    "US-AIEQ",
-    "TW-00954",
-    "TW-00955",
-    "TW-00956",
-    "TW-00960",
-    "TW-00961"
+    "US-ALAI",
+    "US-ARKG",
+    "US-ARKK",
+    "US-ARKQ",
+    "US-ARKX",
+    "US-BAI",
+    "US-BOTZ",
+    "TW-00962",
+    "TW-00963",
+    "TW-00964",
+    "TW-00965",
+    "TW-00971"
   ],
   "bootstrap_only": false,
-  "published": true,
-  "publication_stage": "validated_local",
+  "published": false,
+  "publication_stage": "update_complete",
   "recovery": {
     "holdings": [],
     "checkpoint": false,
@@ -2796,94 +2797,94 @@
       "error": "ishares: 'TW-00984D'; vaneck: 'TW-00984D'"
     },
     {
-      "etf_id": "US-CPSM",
+      "etf_id": "US-ELD",
       "stage": "holdings",
-      "error": "ishares: 'US-CPSM'; vaneck: 'US-CPSM'"
+      "error": "ishares: 'US-ELD'; vaneck: 'US-ELD'"
     },
     {
-      "etf_id": "US-CPSN",
+      "etf_id": "US-EMBD",
       "stage": "holdings",
-      "error": "ishares: 'US-CPSN'; vaneck: 'US-CPSN'"
+      "error": "ishares: 'US-EMBD'; vaneck: 'US-EMBD'"
     },
     {
-      "etf_id": "US-CPSO",
+      "etf_id": "US-EMBX",
       "stage": "holdings",
-      "error": "ishares: 'US-CPSO'; vaneck: 'US-CPSO'"
+      "error": "ishares: 'US-EMBX'; vaneck: 'US-EMBX'"
     },
     {
-      "etf_id": "US-CPSP",
+      "etf_id": "US-EMFI",
       "stage": "holdings",
-      "error": "ishares: 'US-CPSP'; vaneck: 'US-CPSP'"
+      "error": "ishares: 'US-EMFI'; vaneck: 'US-EMFI'"
     },
     {
-      "etf_id": "US-CPSR",
+      "etf_id": "US-EMHC",
       "stage": "holdings",
-      "error": "ishares: 'US-CPSR'; vaneck: 'US-CPSR'"
+      "error": "ishares: 'US-EMHC'; vaneck: 'US-EMHC'"
     },
     {
-      "etf_id": "US-CPST",
+      "etf_id": "US-EOCT",
       "stage": "holdings",
-      "error": "ishares: 'US-CPST'; vaneck: 'US-CPST'"
+      "error": "ishares: 'US-EOCT'; vaneck: 'US-EOCT'"
     },
     {
-      "etf_id": "US-CPSU",
+      "etf_id": "US-FEBP",
       "stage": "holdings",
-      "error": "ishares: 'US-CPSU'; vaneck: 'US-CPSU'"
+      "error": "ishares: 'US-FEBP'; vaneck: 'US-FEBP'"
     },
     {
-      "etf_id": "US-CPSY",
+      "etf_id": "US-FYEG",
       "stage": "holdings",
-      "error": "ishares: 'US-CPSY'; vaneck: 'US-CPSY'"
+      "error": "ishares: 'US-FYEG'; vaneck: 'US-FYEG'"
     },
     {
-      "etf_id": "US-CWEM",
+      "etf_id": "US-GLD",
       "stage": "holdings",
-      "error": "ishares: 'US-CWEM'; vaneck: 'US-CWEM'; yahoo: No Fund data found."
+      "error": "ishares: 'US-GLD'; vaneck: 'US-GLD'"
     },
     {
-      "etf_id": "US-DECP",
+      "etf_id": "US-IAU",
       "stage": "holdings",
-      "error": "ishares: 'US-DECP'; vaneck: 'US-DECP'"
+      "error": "ishares: 'US-IAU'; vaneck: 'US-IAU'"
     },
     {
-      "etf_id": "US-DINK",
+      "etf_id": "US-IQEE",
       "stage": "holdings",
-      "error": "ishares: 'US-DINK'; vaneck: 'US-DINK'"
+      "error": "ishares: 'US-IQEE'; vaneck: 'US-IQEE'; yahoo: No Fund data found."
     },
     {
-      "etf_id": "US-DQJN",
+      "etf_id": "US-ISEM",
       "stage": "holdings",
-      "error": "ishares: 'US-DQJN'; vaneck: 'US-DQJN'"
+      "error": "ishares: 'US-ISEM'; vaneck: 'US-ISEM'"
     },
     {
-      "etf_id": "US-DQSE",
+      "etf_id": "US-IVEA",
       "stage": "holdings",
-      "error": "ishares: 'US-DQSE'; vaneck: 'US-DQSE'"
+      "error": "ishares: 'US-IVEA'; vaneck: 'US-IVEA'; yahoo: No Fund data found."
     },
     {
-      "etf_id": "US-EAPR",
+      "etf_id": "US-JANP",
       "stage": "holdings",
-      "error": "ishares: 'US-EAPR'; vaneck: 'US-EAPR'"
+      "error": "ishares: 'US-JANP'; vaneck: 'US-JANP'"
     },
     {
-      "etf_id": "US-EBND",
+      "etf_id": "US-JBAI",
       "stage": "holdings",
-      "error": "ishares: 'US-EBND'; vaneck: 'US-EBND'"
+      "error": "ishares: 'US-JBAI'; vaneck: 'US-JBAI'; yahoo: No Fund data found."
     },
     {
-      "etf_id": "US-EBUF",
+      "etf_id": "US-JEMB",
       "stage": "holdings",
-      "error": "ishares: 'US-EBUF'; vaneck: 'US-EBUF'"
+      "error": "ishares: 'US-JEMB'; vaneck: 'US-JEMB'"
     },
     {
-      "etf_id": "US-EJAN",
+      "etf_id": "US-JEMP",
       "stage": "holdings",
-      "error": "ishares: 'US-EJAN'; vaneck: 'US-EJAN'"
+      "error": "ishares: 'US-JEMP'; vaneck: 'US-JEMP'; yahoo: No Fund data found."
     },
     {
-      "etf_id": "US-EJUL",
+      "etf_id": "US-JULP",
       "stage": "holdings",
-      "error": "ishares: 'US-EJUL'; vaneck: 'US-EJUL'"
+      "error": "ishares: 'US-JULP'; vaneck: 'US-JULP'"
     }
   ],
   "holdings_coverage": {
